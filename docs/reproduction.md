@@ -311,6 +311,11 @@ removing one validation job. The [selection rules](validation.md)
 explain how ties can change test performance even when the reported
 validation score is the same.
 
+For the [stronger history comparison](history.md), run
+`python3 -B -m experiments.history --check`. It checks when a pair first
+became minimal, allows a neighborhood to select a previously redundant
+pair and tests a second readout using the learned diagnostic transcript.
+
 ## Independent review checks
 
 ```sh

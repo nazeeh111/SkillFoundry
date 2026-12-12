@@ -62,3 +62,50 @@ observed as single-change minima? Use the 48 training jobs, the 64 jobs
 including validation, the 96 jobs including gates, and all 158 earlier
 dated jobs as separate reference sets. The latter two are audit sets.
 No outcomes from either are used in fitting.
+
+## Results
+
+The [plan](https://github.com/nazeeh111/SkillFoundry/commit/338ad27b8dca4dbaab722ad0195b2f061fd4279a)
+preceded these control runs. The [receipts](../evidence/history/)
+include every validation choice, policy-level gate and usage total.
+One neighbor reproduced the original history rule on validation, all
+32 gate jobs and all 130 evaluation jobs. Both additional controls
+passed their policy-level checks in all four reporting conditions.
+Those checks alone do not authorize installation.
+
+For each entry, the three numbers are correct dated reports, minimum
+repairs among original failures and successful two-change repairs
+on the hard block. The pairs column gives the number of hard reports
+that required two changes. The dated denominator is always 110.
+The failure denominators are 99, 107, 100 and 96, respectively.
+
+| Planner | Pairs | Original retrieval | Tuned retrieval | Retrieval on learned transcript | Learned policy |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Compact | 40 | 58 / 38 / 0 | 58 / 38 / 0 | 66 / 27 / 4 | 65 / 54 / 8 |
+| Qwen strict | 12 | 17 / 11 / 0 | 17 / 8 / 0 | 14 / 11 / 0 | 21 / 10 / 4 |
+| First letter | 18 | 38 / 25 / 0 | 46 / 10 / 4 | 50 / 22 / 10 | 46 / 36 / 10 |
+| One word | 34 | 69 / 47 / 0 | 78 / 15 / 4 | 84 / 33 / 10 | 91 / 28 / 18 |
+
+In every condition the required hard pairs were absent from all earlier
+minimum sets. By the end of validation, each had already solved a native
+failure as a larger-than-necessary repair. Both components of each pair
+had occurred separately as minimum repairs by the end of the earlier
+dated blocks. The audit distinguishes a new minimum from an action
+that has never been tested.
+
+Validation picked one neighbor on compact reports, three with reciprocal
+rank for strict Qwen, six for the first-letter check and ten for the
+word interface. All but the strict condition used equal weighting.
+
+On the compact planner the two decisions on identical learned transcripts
+differed by one completion. The learned rule gained six and lost seven
+relative to retrieval. Its paired difference was −0.91 points with a
+95% date interval of [−8.93, 7.14]. It used 111 changes versus 172
+for the six-neighbor readout. The latter applied larger sets of changes
+and found only half as many minimum repairs. Either procedure can look
+preferable depending on the outcome being measured.
+
+```sh
+python3 -B -m unittest experiments.test_history -v
+python3 -B -m experiments.history --check
+```
