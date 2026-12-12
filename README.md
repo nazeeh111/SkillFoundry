@@ -108,6 +108,12 @@ process. The system learns a small decision tree over reviewed actions and
 verifies each reachable intervention. The [version-tag example](examples/collection.py)
 demonstrates collection, delayed scoring and promotion.
 
+[Test an active policy on unfamiliar inputs](docs/panels.md#test-an-active-policy-on-unfamiliar-inputs)
+with the same callbacks. In a replay of 1,796 real version tags, the
+tree fixed all seven failed catalogs. Applying both changes to every
+catalog also worked. The [receipt](evidence/tags/transfer.json) shows
+which three needed both and where the policy made a redundant edit.
+
 Use `python3 -m skillfoundry upgrade` to test the compact replacement model.
 For your own catalog, run `python3 -m skillfoundry panel upgrade BEFORE.json AFTER.json`.
 The audit covers joint removals, dependent workflows and changes in routing.
@@ -126,7 +132,8 @@ no weights or credentials.
 The study records 19 procedures, including fixed rules, fresh search, history
 retrieval and bounded optimizer combinations. All held-out choices are
 sealed before grading. The matched experiments use a finite procedure menu.
-Separate upstream checks document what could be recomputed, replayed or
+[Exhaustive validation checks](docs/validation.md) expose tied procedures
+that behave differently in use. Separate upstream checks document what could be recomputed, replayed or
 run locally, together with discrepancies and unavailable original runs.
 
 - [SkillOpt](experiments/upstream/skillopt/README.md) covers validation-gated edits and checkpoint transfer.

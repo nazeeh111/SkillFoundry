@@ -1,0 +1,829 @@
+{
+  "candidates": {
+    "compose/00": {
+      "actions": "93172350d3a25d8f5d067a7b3202d7a77c6ebd02f8e43b61a9be2a31ef8ffbcd",
+      "dated": {
+        "cell_edits": 95,
+        "changes": 104,
+        "correct": 72,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 58,
+        "n": 110,
+        "probes": 220,
+        "repaired": 58,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "2d051e9a3a61ff817ff7748dd7bb75622077a8d9bda6a7cfc5acef98f033234a",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 63,
+        "changes": 56,
+        "correct": 22,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 22,
+        "n": 48,
+        "probes": 96,
+        "repaired": 22,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 49,
+        "changes": 12,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 39,
+        "tokens": 5001,
+        "unsolvable": 9
+      }
+    },
+    "conditional/22": {
+      "actions": "a7be860fbde42ebf151f48db0739610d323438fab34e04b8d18e3a8e1f4f1a61",
+      "dated": {
+        "cell_edits": 208,
+        "changes": 111,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 43,
+        "n": 110,
+        "probes": 220,
+        "repaired": 59,
+        "routes": 234,
+        "tokens": 25883,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "6ddff3ca56992c823755bf0848cbfa92a71c3dc245c2c16d31bbd254fdbdaee3",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 202,
+        "changes": 46,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 6,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 94,
+        "tokens": 10400,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 50,
+        "changes": 15,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      }
+    },
+    "conditional/23": {
+      "actions": "fc1471f1cf859d04034d22e9217519f2243a4d2a30f0f624a147a567997fcd84",
+      "dated": {
+        "cell_edits": 133,
+        "changes": 137,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 43,
+        "n": 110,
+        "probes": 220,
+        "repaired": 59,
+        "routes": 252,
+        "tokens": 27877,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "6ddff3ca56992c823755bf0848cbfa92a71c3dc245c2c16d31bbd254fdbdaee3",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 127,
+        "changes": 72,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 6,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 112,
+        "tokens": 12394,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 44,
+        "changes": 20,
+        "correct": 7,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 3,
+        "n": 20,
+        "probes": 40,
+        "repaired": 3,
+        "routes": 44,
+        "tokens": 5633,
+        "unsolvable": 9
+      }
+    },
+    "learner/12": {
+      "actions": "34bc02e1553d9e6f84d24d1131f571e86ccf226b9b1c1cede0cce897ad9e7b58",
+      "dated": {
+        "cell_edits": 83,
+        "changes": 220,
+        "correct": 91,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 28,
+        "lost": 0,
+        "minimal_repairs": 28,
+        "n": 110,
+        "probes": 220,
+        "repaired": 77,
+        "routes": 220,
+        "tokens": 24348,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "becfaa7d9dbc6fee2d7f667ed766bde142f93e58d648db0739c2a145d882f5be",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 77,
+        "changes": 96,
+        "correct": 32,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 18,
+        "lost": 0,
+        "minimal_repairs": 18,
+        "n": 48,
+        "probes": 96,
+        "repaired": 32,
+        "routes": 96,
+        "tokens": 10624,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 39,
+        "changes": 40,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      }
+    },
+    "learner/18": {
+      "actions": "34bc02e1553d9e6f84d24d1131f571e86ccf226b9b1c1cede0cce897ad9e7b58",
+      "dated": {
+        "cell_edits": 83,
+        "changes": 220,
+        "correct": 91,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 28,
+        "lost": 0,
+        "minimal_repairs": 28,
+        "n": 110,
+        "probes": 220,
+        "repaired": 77,
+        "routes": 220,
+        "tokens": 24348,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "becfaa7d9dbc6fee2d7f667ed766bde142f93e58d648db0739c2a145d882f5be",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 77,
+        "changes": 96,
+        "correct": 32,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 18,
+        "lost": 0,
+        "minimal_repairs": 18,
+        "n": 48,
+        "probes": 96,
+        "repaired": 32,
+        "routes": 96,
+        "tokens": 10624,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 39,
+        "changes": 40,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      }
+    }
+  },
+  "decisions": "32b714e65813c63eb498b18904b755297b6e0e8bad4f62285abb51cfae00dc3e",
+  "menus": {
+    "compose": {
+      "budget": 24,
+      "completion": {
+        "max": 72,
+        "mean": 72.0,
+        "min": 72
+      },
+      "distinct_actions": 1,
+      "first": "compose/00",
+      "hard": {
+        "max": 22,
+        "mean": 22.0,
+        "min": 22
+      },
+      "max_points": 1328,
+      "minimum": {
+        "max": 58,
+        "mean": 58.0,
+        "min": 58
+      },
+      "omit_one_changes": 1,
+      "omit_one_winners": [
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/19",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00",
+        "compose/00"
+      ],
+      "passing_policies": 1,
+      "points": {
+        "compose/00": 1328,
+        "compose/01": 1310,
+        "compose/02": 582,
+        "compose/03": 1204,
+        "compose/04": 676,
+        "compose/05": 1210,
+        "compose/06": 582,
+        "compose/07": 1192,
+        "compose/08": 670,
+        "compose/09": 1280,
+        "compose/10": 770,
+        "compose/11": 1222,
+        "compose/12": 764,
+        "compose/13": 1292,
+        "compose/14": 676,
+        "compose/15": 1204,
+        "compose/16": 770,
+        "compose/17": 1210,
+        "compose/18": 858,
+        "compose/19": 1298,
+        "compose/20": 676,
+        "compose/21": 1192,
+        "compose/22": 770,
+        "compose/23": 1204
+      },
+      "ties": [
+        "compose/00"
+      ],
+      "training_tiebreak": "compose/00"
+    },
+    "conditional": {
+      "budget": 24,
+      "completion": {
+        "max": 73,
+        "mean": 73.0,
+        "min": 73
+      },
+      "distinct_actions": 2,
+      "first": "conditional/22",
+      "hard": {
+        "max": 14,
+        "mean": 14.0,
+        "min": 14
+      },
+      "max_points": 1404,
+      "minimum": {
+        "max": 43,
+        "mean": 43.0,
+        "min": 43
+      },
+      "omit_one_changes": 0,
+      "omit_one_winners": [
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22"
+      ],
+      "passing_policies": 2,
+      "points": {
+        "conditional/00": 1386,
+        "conditional/01": 1386,
+        "conditional/02": 1386,
+        "conditional/03": 1386,
+        "conditional/04": 1386,
+        "conditional/05": 1386,
+        "conditional/06": 1298,
+        "conditional/07": 1298,
+        "conditional/08": 1298,
+        "conditional/09": 1298,
+        "conditional/10": 1368,
+        "conditional/11": 1368,
+        "conditional/12": 1380,
+        "conditional/13": 1380,
+        "conditional/14": 1386,
+        "conditional/15": 1386,
+        "conditional/16": 1380,
+        "conditional/17": 1380,
+        "conditional/18": 1386,
+        "conditional/19": 1386,
+        "conditional/20": 1368,
+        "conditional/21": 1368,
+        "conditional/22": 1404,
+        "conditional/23": 1404
+      },
+      "ties": [
+        "conditional/22",
+        "conditional/23"
+      ],
+      "training_tiebreak": "conditional/22"
+    },
+    "learner": {
+      "budget": 24,
+      "completion": {
+        "max": 91,
+        "mean": 91.0,
+        "min": 91
+      },
+      "distinct_actions": 1,
+      "first": "learner/12",
+      "hard": {
+        "max": 32,
+        "mean": 32.0,
+        "min": 32
+      },
+      "max_points": 1408,
+      "minimum": {
+        "max": 28,
+        "mean": 28.0,
+        "min": 28
+      },
+      "omit_one_changes": 3,
+      "omit_one_winners": [
+        "learner/12",
+        "learner/12",
+        "learner/12",
+        "learner/12",
+        "learner/12",
+        "learner/12",
+        "learner/12",
+        "learner/00",
+        "learner/12",
+        "learner/12",
+        "learner/02",
+        "learner/12",
+        "learner/01",
+        "learner/12",
+        "learner/12",
+        "learner/12"
+      ],
+      "passing_policies": 2,
+      "points": {
+        "learner/00": 1386,
+        "learner/01": 1386,
+        "learner/02": 1328,
+        "learner/03": 1328,
+        "learner/04": 1328,
+        "learner/05": 1328,
+        "learner/06": 1368,
+        "learner/07": 1386,
+        "learner/08": 1240,
+        "learner/09": 1328,
+        "learner/10": 1240,
+        "learner/11": 1328,
+        "learner/12": 1408,
+        "learner/13": 1320,
+        "learner/14": 1240,
+        "learner/15": 1328,
+        "learner/16": 1240,
+        "learner/17": 1328,
+        "learner/18": 1408,
+        "learner/19": 1320,
+        "learner/20": 1240,
+        "learner/21": 1328,
+        "learner/22": 1240,
+        "learner/23": 1328
+      },
+      "ties": [
+        "learner/12",
+        "learner/18"
+      ],
+      "training_tiebreak": null
+    },
+    "mixed-native": {
+      "budget": 24,
+      "completion": {
+        "max": 73,
+        "mean": 73.0,
+        "min": 73
+      },
+      "distinct_actions": 1,
+      "first": "conditional/22",
+      "hard": {
+        "max": 14,
+        "mean": 14.0,
+        "min": 14
+      },
+      "max_points": 1404,
+      "minimum": {
+        "max": 43,
+        "mean": 43.0,
+        "min": 43
+      },
+      "omit_one_changes": 2,
+      "omit_one_winners": [
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22",
+        "compose/00",
+        "conditional/22",
+        "compose/00",
+        "conditional/22",
+        "conditional/22",
+        "conditional/22"
+      ],
+      "passing_policies": 1,
+      "points": {
+        "compose/00": 1328,
+        "compose/02": 582,
+        "compose/04": 676,
+        "compose/06": 582,
+        "compose/08": 670,
+        "compose/10": 770,
+        "compose/12": 764,
+        "compose/14": 676,
+        "compose/16": 770,
+        "compose/18": 858,
+        "compose/20": 676,
+        "compose/22": 770,
+        "conditional/00": 1386,
+        "conditional/02": 1386,
+        "conditional/04": 1386,
+        "conditional/06": 1298,
+        "conditional/08": 1298,
+        "conditional/10": 1368,
+        "conditional/12": 1380,
+        "conditional/14": 1386,
+        "conditional/16": 1380,
+        "conditional/18": 1386,
+        "conditional/20": 1368,
+        "conditional/22": 1404
+      },
+      "ties": [
+        "conditional/22"
+      ],
+      "training_tiebreak": "conditional/22"
+    },
+    "mixed-prior": {
+      "budget": 24,
+      "completion": {
+        "max": 73,
+        "mean": 73.0,
+        "min": 73
+      },
+      "distinct_actions": 1,
+      "first": "conditional/23",
+      "hard": {
+        "max": 14,
+        "mean": 14.0,
+        "min": 14
+      },
+      "max_points": 1404,
+      "minimum": {
+        "max": 43,
+        "mean": 43.0,
+        "min": 43
+      },
+      "omit_one_changes": 0,
+      "omit_one_winners": [
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23",
+        "conditional/23"
+      ],
+      "passing_policies": 1,
+      "points": {
+        "compose/01": 1310,
+        "compose/03": 1204,
+        "compose/05": 1210,
+        "compose/07": 1192,
+        "compose/09": 1280,
+        "compose/11": 1222,
+        "compose/13": 1292,
+        "compose/15": 1204,
+        "compose/17": 1210,
+        "compose/19": 1298,
+        "compose/21": 1192,
+        "compose/23": 1204,
+        "conditional/01": 1386,
+        "conditional/03": 1386,
+        "conditional/05": 1386,
+        "conditional/07": 1298,
+        "conditional/09": 1298,
+        "conditional/11": 1368,
+        "conditional/13": 1380,
+        "conditional/15": 1386,
+        "conditional/17": 1380,
+        "conditional/19": 1386,
+        "conditional/21": 1368,
+        "conditional/23": 1404
+      },
+      "ties": [
+        "conditional/23"
+      ],
+      "training_tiebreak": "conditional/23"
+    }
+  },
+  "optimizer_choices": {
+    "gepa": {
+      "chosen": "conditional/00",
+      "gap_points": 18
+    },
+    "gepa+h2": {
+      "chosen": "compose/00",
+      "gap_points": 0
+    },
+    "gepa+skillopt": {
+      "chosen": "conditional/22",
+      "gap_points": 0
+    },
+    "gepa+skillopt+h2": {
+      "chosen": "compose/00",
+      "gap_points": 0
+    },
+    "skillopt": {
+      "chosen": "conditional/22",
+      "gap_points": 0
+    },
+    "skillopt+gepa": {
+      "chosen": "conditional/00",
+      "gap_points": 18
+    },
+    "skillopt+gepa+h2": {
+      "chosen": "compose/00",
+      "gap_points": 0
+    },
+    "skillopt+h2": {
+      "chosen": "compose/00",
+      "gap_points": 0
+    }
+  },
+  "record": "25babfe5070cca2f7e1fb0a7fb910dd7fc36dbe3b47122348fb86776b1908deb"
+}

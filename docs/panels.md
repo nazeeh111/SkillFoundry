@@ -182,3 +182,97 @@ selector failed its gate, the comparison uses the unchanged model. Any
 previously correct case lost through rerouting vetoes retirement, even
 when every forced workflow remains correct. After changing the catalog,
 use a new journal and repeat independent checks before activation.
+
+## Test an active policy on unfamiliar inputs
+
+The [transfer example](../examples/transfer.py) uses the same nine
+calibration and gate cases as the version-tag panel. The test inputs
+contain 1,796 tags from 12 other catalogs. Run it from a checkout.
+
+```sh
+python3 -B -m examples.transfer work/tag-transfer --audit --limit 5
+python3 -B -m examples.transfer work/tag-transfer --audit
+```
+
+The first command stops after five new callback results. The second
+resumes, commits every answer and then runs the remaining configurations
+before allowing any grade. Omitting `--audit` in both commands runs only
+the original and selected configurations. Use a separate directory to
+change the audit setting. The policy for this example is stored under
+`work/tag-transfer/policy`. Rollback disables new trials as well as resume.
+
+For another host, call `evaluate` on the same activated store, reviewed
+catalog and digest interfaces used for calibration. This snippet assumes
+the host has already provided its callbacks and an ordered list of input
+digests called `new_inputs`.
+
+```python
+from skillfoundry import evaluate
+
+receipt = evaluate(
+    "work/transfer", store, catalog, new_inputs,
+    execute=execute, observe=observe, grade=grade,
+)
+print(receipt["summary"])
+```
+
+Each input must be fresh relative to the entire panel and the other
+items in this block. The operator is responsible for deduplication across
+separate evaluations and for ensuring the input falls within scope. The
+library verifies the catalog's digests and field values against the active
+package. The host must pin the real implementations, including probes,
+and verify them before use. The tag example includes the source of
+the two drivers and the reference calculation in its checker digest.
+Changing any of those files invalidates earlier example state. Recreate
+the calibration in a separate directory if the implementation changes.
+Use the same frozen runner throughout the
+experiment. Each observation must be taken on the requested input.
+
+Only the owner may request an exhaustive check by providing
+`audit=execute` or an equivalent trusted runner. This can incur up to
+one execution per menu item and job. Use a disposable local environment
+with side effects disabled. Without a full grid both minimum and
+joint-only counts are null. With a grid they count successful repairs on
+originally failed inputs. A selected action is tested once per case. An
+extra change on a baseline success is still visible in the receipt.
+
+The transfer journal stores only digests, reviewed names, signed diagnostic
+values, grades and commitments. Preserve the artifact store yourself.
+The first commitment covers the policy, original and selected artifact
+hashes, actions and ordered probe answers. The second covers every trial
+hash. Only after both does the grader receive pairs of input and artifact
+digests without action labels. Deduplication is within an input. The policy
+sees no grades, and the evaluation never modifies the active package or
+trains on the new jobs. A pause returns `None`. Callback side effects
+cannot be rolled back if the process crashes before a receipt is written.
+Use one trusted owner and idempotent callbacks for each directory.
+
+## What the public tags show
+
+The [snapshot](../examples/tag-snapshots.json) contains all tag names
+matching `v?[0-9]+[.][0-9]+[.][0-9]+` exactly in each repository's
+public `git ls-remote --tags --refs` response on December 12, 2026.
+We checked the same references independently through the GitHub API.
+The snapshot includes a digest of all sorted tag name and object ID pairs and
+another of just the selected pairs, using canonical JSON. Names are
+sorted lexically and none has a zero-padded field. The task asks for
+the largest three-part version in the snapshot, independent of dates,
+release status and which project produced it. New tags can change a
+fresh lookup. The offline test uses the fixed names.
+
+| Strategy | Correct catalogs | Changes applied | Minimum repairs on seven failures |
+| --- | ---: | ---: | ---: |
+| Unchanged | 5 | 0 | 0 |
+| Remove the prefix | 8 | 12 | 3 |
+| Numeric order | 6 | 12 | 1 |
+| Always do both | 12 | 24 | 3 |
+| Learned tree | 12 | 11 | 7 |
+
+The [full receipt](../evidence/tags/transfer.json) shows both changes
+were necessary for Requests, CPython and SciPy. An isolated prefixed
+tag in pytest prompted a redundant change. Reading the whole catalog
+is cheap in this example. In particular, the ordering probe already
+computes two alternatives. The tree used 24 probes, 20 pre-commit
+executions and 28 additional audit trials. This is evidence about
+action selection and transfer in a narrow domain. It establishes no
+runtime savings over applying both changes.

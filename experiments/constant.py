@@ -54,7 +54,7 @@ def select(prefix, tuned):
     return arms, trace
 
 
-def comparison(slug):
+def calibration(slug):
     folder = ROOT / "evidence" / slug
     if slug == "compact":
         planner, usage = Compact(), {}
@@ -64,8 +64,12 @@ def comparison(slug):
         source = "qwen" if slug == "qwen-first" else slug
         planner, usage = formats.frozen(slug[5:], folder.parent / source / "responses.json")
     prefix = [Record.load(r) for r in study.read_rows(folder / "experience.jsonl.gz")]
-    selected = json.loads((folder / "search.json").read_text())["selector"]
-    policies, search = select(prefix, Strategy(**selected["strategy"]))
+    trace = json.loads((folder / "search.json").read_text())
+    return folder, planner, usage, prefix, trace
+
+
+def replay_controls(folder, planner, usage, policies):
+    """Commit a set of additional fixed policies before looking up the original audit."""
     groups = study._stages()
     cases = {c.uid: c for k in (*STAGES[2:], *study.EVALUATION) for c in groups[k]}
     # No randomized policy in this supplement. Only a public Job crosses the boundary.
@@ -86,6 +90,13 @@ def comparison(slug):
     gated = [[Record.load(r["record"]) for r in rows if r["stage"] == k] for k in STAGES[2:]]
     held = [r for r in rows if r["stage"] in study.EVALUATION]
     dated = [r for r in held if r["stage"] != "independent"]
+    return manifest, seal, proposed, gated, held, dated
+
+
+def comparison(slug):
+    folder, planner, usage, prefix, trace = calibration(slug)
+    policies, search = select(prefix, Strategy(**trace["selector"]["strategy"]))
+    manifest, seal, proposed, gated, held, dated = replay_controls(folder, planner, usage, policies)
     arms = {}
     for key in policies:
         actual = {r.uid: proposed[r.uid][key]["mask"] for block in gated for r in block}

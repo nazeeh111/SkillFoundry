@@ -47,6 +47,13 @@ def probe(tags, probe_id):
     raise ValueError("unknown diagnostic")
 
 
+def checker_id():
+    """Pin the reference implementation and both hosts that can grade a result."""
+    files = ("releases.py", "collection.py", "transfer.py")
+    implementation = {n: Path(__file__).with_name(n).read_text(encoding="utf-8") for n in files}
+    return digest(["exact-tag/2", DATA, implementation])
+
+
 def panel():
     rows = []
     for phase, tags, expected in DATA:
@@ -65,7 +72,7 @@ def panel():
     return {
         "scope": "three-part-tags",
         "model": digest(["native", source]),
-        "checker": digest(["exact-string", DATA]),
+        "checker": checker_id(),
         "actions": [
             {"id": key, "kind": kind, "sha256": digest([key, source]), "requires": []}
             for key, kind in zip(ACTIONS, ("skill", "tool"))

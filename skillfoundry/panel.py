@@ -101,9 +101,7 @@ class Panel:
         data = json.loads(canonical(data))
         if type(data) is not dict or "cases" not in data:
             raise ValueError("a complete scored panel is required")
-        self.menu, self.labels, self.probes = catalog(
-            {k: v for k, v in data.items() if k != "cases"}
-        )
+        self.menu, labels, self.probes = catalog({k: v for k, v in data.items() if k != "cases"})
         rows = {key: [] for key in PHASES}
         prior = -1
         for row in _list(data["cases"]):
@@ -113,12 +111,12 @@ class Panel:
                 raise ValueError("need ordered train, transfer and regression blocks")
             prior = stage
             _strict(row["signs"], self.probes)
-            _strict(row["scores"], self.labels)
+            _strict(row["scores"], labels)
             rows[row["phase"]].append(
                 Observation(
                     _hash(row["input"]),
                     tuple(row["signs"][p] for p in self.probes),
-                    tuple(row["scores"][key] for key in self.labels),
+                    tuple(row["scores"][key] for key in labels),
                 )
             )
         disjoint(*([r.uid for r in rows[k]] for k in PHASES))
@@ -137,13 +135,12 @@ class Panel:
                 and row.wins[action]
                 and all(not ok or sizes[i] >= sizes[action] for i, ok in enumerate(row.wins))
             ):
-                witnessed.setdefault(self.labels[action], row.uid)
-        needed = sorted(self.labels[m] for m in _reachable(self.policy) if m)
+                witnessed.setdefault(labels[action], row.uid)
+        needed = sorted(labels[m] for m in _reachable(self.policy) if m)
         gate["minimum_witnesses"] = witnessed
         gate["unsupported"] = sorted(set(needed) - set(witnessed))
         gate["passed"] = gate["passed"] and not gate["unsupported"]
         self._history = {r.uid: r for group in rows.values() for r in group}
-        self.prior_ids = frozenset(self._history)
         self._manifest = {
             "format": "skillfoundry-panel/1",
             "version": VERSION,
@@ -154,13 +151,21 @@ class Panel:
             "phase_sizes": {k: len(v) for k, v in rows.items()},
             "actions": data["actions"],
             "probes": self.probes,
-            "menu": self.labels,
+            "menu": labels,
             "tree": asdict(self.policy),
             "checks": gate,
             "verify": ["skillfoundry", "panel", "verify"],
             "rollback": ["skillfoundry", "panel", "rollback"],
         }
         self.identity = digest(self._manifest)
+
+    @property
+    def prior_ids(self):
+        return frozenset(self._history)
+
+    @property
+    def labels(self):
+        return self._manifest["menu"]
 
     def manifest(self):
         return json.loads(canonical({**self._manifest, "sha256": self.identity}))
@@ -171,7 +176,12 @@ class Panel:
         if row is None:
             raise ValueError("no completed trial for this input")
         scores = dict(zip(self.labels, row.wins, strict=True))
-        winners = [item for item, ok in zip(self.menu, row.wins, strict=True) if ok]
+        return {"input": case_sha256, "panel": self.identity, **self._audit(scores)}
+
+    def _audit(self, scores):
+        winners = [
+            item for item, label in zip(self.menu, self.labels, strict=True) if scores[label]
+        ]
         size = min(map(len, winners), default=None)
         minima = [item for item in winners if len(item) == size]
         pairs = [
@@ -182,8 +192,6 @@ class Panel:
             and not any(scores.get(k, False) for k in item)
         ]
         return {
-            "input": case_sha256,
-            "panel": self.identity,
             "trials": scores,
             "minimum_size": size,
             "minimum": [list(c) for c in minima],
@@ -256,7 +264,7 @@ class PanelStore:
             raise ValueError("runtime policy differs from checked manifest")
         if not panel._manifest["checks"]["passed"]:
             raise ValueError("policy quarantined; review the failed checks")
-        if _hash(case_sha256) in panel.prior_ids:
+        if _hash(case_sha256) in panel._history:
             raise ValueError("a prior case cannot count as transfer")
         node = panel.policy
         context = {"input": case_sha256, "policy": panel.identity}

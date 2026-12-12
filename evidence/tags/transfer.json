@@ -1,0 +1,520 @@
+{
+  "cases": [
+    {
+      "after": "17943d005e3a5117b31beb73e97ad4623679ff2e0e034a2d7736feec92357677",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          []
+        ],
+        "minimum_size": 0,
+        "trials": {
+          "native": true,
+          "numeric-order": true,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "17943d005e3a5117b31beb73e97ad4623679ff2e0e034a2d7736feec92357677",
+      "changes": [],
+      "input": "06df46118fce76699b71aec6f2794833b3b1ee0777c93259a41ca770cea453c0",
+      "native_passed": true,
+      "original_value": "6.1.4",
+      "probes": [
+        [
+          "tagged",
+          0
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "django/django",
+      "reference": "6.1.4",
+      "selected_passed": true,
+      "selected_value": "6.1.4",
+      "tags": 373
+    },
+    {
+      "after": "7c6a355391596f02e832071b3b0e7020db82939bbf6e4d22dea2bee270856f04",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          [
+            "strip-prefix"
+          ]
+        ],
+        "minimum_size": 1,
+        "trials": {
+          "native": false,
+          "numeric-order": false,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "changes": [
+        "strip-prefix"
+      ],
+      "input": "b00b45ff7d166ee6fffc0569634b8a884d807594c6d551ae8a5aaabdaf4a9a40",
+      "native_passed": false,
+      "original_value": null,
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "numpy/numpy",
+      "reference": "2.5.5",
+      "selected_passed": true,
+      "selected_value": "2.5.5",
+      "tags": 159
+    },
+    {
+      "after": "fb7e77be0607481035b2612916dbb688a675686d9119f2dd21e4e32cdd7d1097",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          []
+        ],
+        "minimum_size": 0,
+        "trials": {
+          "native": true,
+          "numeric-order": true,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "fb7e77be0607481035b2612916dbb688a675686d9119f2dd21e4e32cdd7d1097",
+      "changes": [],
+      "input": "83bb7bfcb15bdbafbee526e79d70498cec0a5f6abeb8461a38aabfc99857b72e",
+      "native_passed": true,
+      "original_value": "8.5.1",
+      "probes": [
+        [
+          "tagged",
+          0
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "pallets/click",
+      "reference": "8.5.1",
+      "selected_passed": true,
+      "selected_value": "8.5.1",
+      "tags": 29
+    },
+    {
+      "after": "9e5dfb2dbd66258a9e8d18414da9d3ad474a0a64dabed286753993a2966b569a",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          []
+        ],
+        "minimum_size": 0,
+        "trials": {
+          "native": true,
+          "numeric-order": true,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "9e5dfb2dbd66258a9e8d18414da9d3ad474a0a64dabed286753993a2966b569a",
+      "changes": [],
+      "input": "ed5a3ea1f18087815024526e9dc9e7426c4ef7a8af47aeaa55792e4e3a2e868a",
+      "native_passed": true,
+      "original_value": "3.1.3",
+      "probes": [
+        [
+          "tagged",
+          0
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "pallets/flask",
+      "reference": "3.1.3",
+      "selected_passed": true,
+      "selected_value": "3.1.3",
+      "tags": 47
+    },
+    {
+      "after": "fce36d48080612438776c5b5df815c8be480bb8ef29a6cc53c67c97b7e5d025f",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          []
+        ],
+        "minimum_size": 0,
+        "trials": {
+          "native": true,
+          "numeric-order": true,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "fce36d48080612438776c5b5df815c8be480bb8ef29a6cc53c67c97b7e5d025f",
+      "changes": [],
+      "input": "55d8cf44aa3470c4d4372af1201764c17a47f6cf82256a6f5dfc676f85dc1e4d",
+      "native_passed": true,
+      "original_value": "3.1.9",
+      "probes": [
+        [
+          "tagged",
+          0
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "pallets/werkzeug",
+      "reference": "3.1.9",
+      "selected_passed": true,
+      "selected_value": "3.1.9",
+      "tags": 86
+    },
+    {
+      "after": "e7e9702c57d964f39f48f37eb937eaa4f277fe04e244332df0363c76824b01cd",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          [
+            "strip-prefix"
+          ]
+        ],
+        "minimum_size": 1,
+        "trials": {
+          "native": false,
+          "numeric-order": false,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "a09e2d94133d00d7d72ce4dcb988afb0adf5e34fc0dd8068f9fd582899d63034",
+      "changes": [
+        "strip-prefix"
+      ],
+      "input": "cb7b1e50dbfbca8f1f4d4d8ba1288a5821563013be014cf28a4a4356a5a2d057",
+      "native_passed": false,
+      "original_value": "0.3.0",
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "pandas-dev/pandas",
+      "reference": "3.1.2",
+      "selected_passed": true,
+      "selected_value": "3.1.2",
+      "tags": 117
+    },
+    {
+      "after": "765aa031d48e6583adbde5a639aa33ca6f89d92bbdd0be5d273cbebc45125b51",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [
+          [
+            "strip-prefix",
+            "numeric-order"
+          ]
+        ],
+        "minimum": [
+          [
+            "strip-prefix",
+            "numeric-order"
+          ]
+        ],
+        "minimum_size": 2,
+        "trials": {
+          "native": false,
+          "numeric-order": false,
+          "strip-prefix": false,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "changes": [
+        "strip-prefix",
+        "numeric-order"
+      ],
+      "input": "a327ee9e6baff6f05232d78908fc0f9ecb89c36a535af119d3872490ddc1cbb3",
+      "native_passed": false,
+      "original_value": null,
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          1
+        ]
+      ],
+      "project": "psf/requests",
+      "reference": "2.34.2",
+      "selected_passed": true,
+      "selected_value": "2.34.2",
+      "tags": 159
+    },
+    {
+      "after": "3fb6597eb27a6399ac80830f01e0311e1570e25e4410006a9f69d83e4e809ef5",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          []
+        ],
+        "minimum_size": 0,
+        "trials": {
+          "native": true,
+          "numeric-order": true,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "3fb6597eb27a6399ac80830f01e0311e1570e25e4410006a9f69d83e4e809ef5",
+      "changes": [
+        "strip-prefix"
+      ],
+      "input": "b929a13ac2bf1b4a19bace5db7ac4986d048aec71705a3b79848de4774415dbb",
+      "native_passed": true,
+      "original_value": "9.2.0",
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "pytest-dev/pytest",
+      "reference": "9.2.0",
+      "selected_passed": true,
+      "selected_value": "9.2.0",
+      "tags": 202
+    },
+    {
+      "after": "9873604816a295fb46a18ea85e64bfe624d2a4f22c0aff69be8b8cdc9907f760",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [
+          [
+            "strip-prefix",
+            "numeric-order"
+          ]
+        ],
+        "minimum": [
+          [
+            "strip-prefix",
+            "numeric-order"
+          ]
+        ],
+        "minimum_size": 2,
+        "trials": {
+          "native": false,
+          "numeric-order": false,
+          "strip-prefix": false,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "changes": [
+        "strip-prefix",
+        "numeric-order"
+      ],
+      "input": "b57de2c26995f5d868df9edcf63d58145e4f619cb41af5a420fffd29bfe278a6",
+      "native_passed": false,
+      "original_value": null,
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          1
+        ]
+      ],
+      "project": "python/cpython",
+      "reference": "3.15.3",
+      "selected_passed": true,
+      "selected_value": "3.15.3",
+      "tags": 277
+    },
+    {
+      "after": "92d4b6b7b6e2027bb7331950d8c9f4f461ef0f359de82bf5d73bf6cef9e0ded0",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          [
+            "numeric-order"
+          ]
+        ],
+        "minimum_size": 1,
+        "trials": {
+          "native": false,
+          "numeric-order": true,
+          "strip-prefix": false,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "c5028d9d78dbad66e91c97dc99249e64132ca6162006911f384cd52736bdee23",
+      "changes": [
+        "numeric-order"
+      ],
+      "input": "9d1f183732bb36fc93d8d0a305a2bcf4251112c01952ca667bacc05068c166d7",
+      "native_passed": false,
+      "original_value": "1.9.1",
+      "probes": [
+        [
+          "tagged",
+          0
+        ],
+        [
+          "ordering",
+          1
+        ]
+      ],
+      "project": "scikit-learn/scikit-learn",
+      "reference": "1.10.0",
+      "selected_passed": true,
+      "selected_value": "1.10.0",
+      "tags": 61
+    },
+    {
+      "after": "8798af1a8fcf95df3511cc40674b122163c823308c3e15bf2d5730dcc443f04c",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [
+          [
+            "strip-prefix",
+            "numeric-order"
+          ]
+        ],
+        "minimum": [
+          [
+            "strip-prefix",
+            "numeric-order"
+          ]
+        ],
+        "minimum_size": 2,
+        "trials": {
+          "native": false,
+          "numeric-order": false,
+          "strip-prefix": false,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "changes": [
+        "strip-prefix",
+        "numeric-order"
+      ],
+      "input": "5ee8694d6f63610ea8c74713f4950d9233eddac51e67a7f122a74a1cfb2a22b3",
+      "native_passed": false,
+      "original_value": null,
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          1
+        ]
+      ],
+      "project": "scipy/scipy",
+      "reference": "1.18.1",
+      "selected_passed": true,
+      "selected_value": "1.18.1",
+      "tags": 99
+    },
+    {
+      "after": "3fb6597eb27a6399ac80830f01e0311e1570e25e4410006a9f69d83e4e809ef5",
+      "audit": {
+        "dependency_constrained": [],
+        "joint_only": [],
+        "minimum": [
+          [
+            "strip-prefix"
+          ]
+        ],
+        "minimum_size": 1,
+        "trials": {
+          "native": false,
+          "numeric-order": false,
+          "strip-prefix": true,
+          "strip-prefix+numeric-order": true
+        }
+      },
+      "before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "changes": [
+        "strip-prefix"
+      ],
+      "input": "d484da7b32e52ab0366045befa3a398154fe9f7947124f81771ef9a8cbe52455",
+      "native_passed": false,
+      "original_value": null,
+      "probes": [
+        [
+          "tagged",
+          1
+        ],
+        [
+          "ordering",
+          0
+        ]
+      ],
+      "project": "sphinx-doc/sphinx",
+      "reference": "9.2.0",
+      "selected_passed": true,
+      "selected_value": "9.2.0",
+      "tags": 187
+    }
+  ],
+  "decisions": "6cbc006606f606414d43d0cf234d2093bde1583b876679f58a49d8c17fc79ec2",
+  "format": "skillfoundry-transfer/1",
+  "policy": "b1784b46d133e6b4df5b1145308f009d3763783c1587122b4f5788e126793f37",
+  "seal": "a17e329c9fd59a4e2c22f1aa189fd7968a0cc04b6b6234801ba6e62db5cb6be9",
+  "snapshot_sha256": "48ecd3ae80b55ee8311da04a779956dc74337fbad818bb56a072bdf57da0c2e0",
+  "summary": {
+    "jobs": 12,
+    "joint_only_repairs": 3,
+    "minimum_repairs": 7,
+    "native": 5,
+    "regressions": 0,
+    "rescued": 7,
+    "selected": 12
+  },
+  "usage": {
+    "additional_trials": 28,
+    "changed_runs": 8,
+    "distinct_grades": 22,
+    "originals": 12,
+    "probes": 24
+  }
+}

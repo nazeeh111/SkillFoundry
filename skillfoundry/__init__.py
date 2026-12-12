@@ -8,6 +8,7 @@ from .panel import Panel, PanelStore
 from .report import Job, Report, execute
 from .router import ChatPlanner, Compact
 from .suite import certify
+from .transfer import evaluate
 from .trials import collect
 from .upgrade import panel_retirement, retirement
 from .words import QwenWords
@@ -28,6 +29,7 @@ __all__ = [
     "certify",
     "collect",
     "decide",
+    "evaluate",
     "execute",
     "explain",
     "fit",

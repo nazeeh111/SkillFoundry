@@ -139,6 +139,19 @@ rows. It cannot estimate time per edit or the time to audit an answer.
 There were no human participants. We reran the two ambiguous “roll up”
 requests with a mean in place of a sum and retained both readings.
 
+## Version-tag transfer
+
+Run the [frozen host example](panels.md#test-an-active-policy-on-unfamiliar-inputs)
+on the public tag snapshots. The first command pauses just after the
+first independent grade. The second resumes and checks the full receipt.
+
+```sh
+mkdir -p work/transfer-example
+python3 -B -m examples.transfer work/transfer-example --audit --limit 73
+python3 -B -m examples.transfer work/transfer-example --audit > work/transfer-example/result.json
+cmp work/transfer-example/result.json evidence/tags/transfer.json
+```
+
 ## External software outcomes
 
 ```sh
@@ -284,6 +297,14 @@ and open the new file. A successful check reports the count in the header
 and console after exercising the four planners, 18 comparisons, all
 16 interventions, task filters, empty search, paging and reading guide.
 The self-test uses trusted local test code and the same public data.
+
+## Ties and complete procedure search
+
+Run `python3 -B -m experiments.ties --check` to replay all validation
+maxima, the two combined 24-procedure panels and the sensitivity to
+removing one validation job. The [selection rules](validation.md)
+explain how ties can change test performance even when the reported
+validation score is the same.
 
 ## Independent review checks
 

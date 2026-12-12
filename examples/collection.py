@@ -21,7 +21,7 @@ def inputs(upgraded=False):
     catalog = {
         "scope": "three-part-tags",
         "model": digest(implementation),
-        "checker": digest(["exact-string", releases.DATA]),
+        "checker": releases.checker_id(),
         "actions": [
             {"id": key, "kind": kind, "sha256": digest([key, source]), "requires": []}
             for key, kind in zip(releases.ACTIONS, ("skill", "tool"), strict=True)
