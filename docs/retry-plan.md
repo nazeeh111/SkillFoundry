@@ -93,3 +93,24 @@ See the [timing methodology](https://arxiv.org/abs/2503.14499v4),
 [1.1 changes](https://metr.org/blog/2026-01-29-time-horizon-1-1/).
 Only aggregate results, instructions and source digests will be published.
 No underlying task, trajectory, participant or per-run data is included.
+
+## Decision commitment
+
+From a fresh checkout, prepare the pinned source and commit the choices.
+
+```sh
+python3 -B -m unittest experiments.test_retry -v
+python3 -B -m experiments.retry --fetch --seal-only
+```
+
+Before scoring, the SHA-256 of canonical JSON without a final newline
+was `488cead5a06d75d3f899ae91845c3b09da0a9d01c8fa7582904d96ecceaa5531`.
+This covers all four models, fitted thresholds, trees, first-attempt
+identifiers and choices on all 91 held-out tasks. The private commitment
+file stays in `work/human/`. The source snapshot has SHA-256
+`609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd`.
+
+Run `python3 -B -m experiments.retry` against that same local directory
+to reconstruct each selection, reject any disagreement and grade the
+completed decisions. Repeating the command with a separate `--work`
+directory and `--fetch` gives an independent copy.
