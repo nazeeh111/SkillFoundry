@@ -96,3 +96,33 @@ class ArchivedTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "malformed"):
             arc_lines(log.replace(b"test=0", b"test=100"), "Seed")
         self.assertEqual(arc_pairs([(0, 1)] * 40)["exact_two_sided_mcnemar_p"], 2**-39)
+
+
+class UpgradeTests(unittest.TestCase):
+    def test_forced_and_chosen_vetoes(self):
+        from experiments.upstream.gepa.upgrade import screen
+
+        needs = {"x": (False, True), "y": (True, True)}
+        strong = {"x": (True, True), "y": (True, True)}
+        only_x = {"x": 1, "y": 0}
+        neither = {"x": 0, "y": 0}
+        paths = {"policy": (only_x, neither)}
+        self.assertTrue(screen(needs, strong, paths)["candidate_for_fresh_withdrawal_trial"])
+        self.assertFalse(screen(strong, strong, paths)["witnessed"])
+        lost = screen(needs, needs, paths)
+        self.assertEqual(lost["workflows"]["switch_native"]["losses"], 0)
+        self.assertEqual(lost["workflows"]["remove_after_switch"]["losses"], 1)
+        self.assertEqual(lost["selected"]["policy"]["switch"]["losses"], 1)
+        # Native keeps both answers after upgrade but the chosen policy switches
+        # a native success to an already failing assisted action.
+        mixed = {"x": (False, True), "y": (True, False)}
+        upgraded = {"x": (True, True), "y": (True, False)}
+        both = {"x": 1, "y": 1}
+        vetoed = screen(mixed, upgraded, {"policy": (only_x, both)})
+        self.assertTrue(vetoed["preserves_forced"])
+        self.assertFalse(vetoed["preserves_selected"])
+        self.assertFalse(vetoed["candidate_for_fresh_withdrawal_trial"])
+        with self.assertRaisesRegex(ValueError, "unpaired"):
+            screen(needs, {"x": (True, True)}, paths)
+        with self.assertRaisesRegex(ValueError, "choices"):
+            screen(needs, strong, {"policy": (only_x, {"x": 1})})

@@ -59,3 +59,11 @@ or fallback path that uses the retiring behavior. Rebuild and requalify
 the policy with the smaller menu. Check every previously successful
 workflow and the actual selection path. This experiment qualifies only
 the tested version task. It removes no user files or installed skills.
+
+## Switching coding agents
+
+The [cross-model screen](coding-upgrade.md) considers removing each
+repository's instructions after a switch from Haiku to Sonnet. The Jinja
+history supports testing withdrawal on fresh issues. Bleve still needs
+the instructions on three issues, and the model switch itself loses a
+native success. These statements concern the archived evaluations.

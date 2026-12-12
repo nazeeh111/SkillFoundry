@@ -1,0 +1,584 @@
+{
+  "archive_inputs_sha256": "f981e3ad548d78df5239cad5b19d32f0bd55de51ff4c2379146d557e1a54ad5f",
+  "from": "haiku",
+  "git_revision": "58cdf89d856f2fbc174991b89076eccdcf68e4ca",
+  "projects": {
+    "blevesearch": {
+      "candidate_for_fresh_withdrawal_trial": false,
+      "choices_sha256": "d51a9e5db038d4206dd67d5674eea39878724569c5d27b04b576bf394dfbebc1",
+      "issues_losing_both_native_switch_and_removal": 1,
+      "original_workflows": 116,
+      "posthoc_excluding_timeouts": {
+        "either": {
+          "candidate_for_fresh_withdrawal_trial": false,
+          "excluded_tasks": 3,
+          "selected": {
+            "fixed_tree": {
+              "new_retries": 21,
+              "old_retries": 25,
+              "remove_after_switch": {
+                "after": 54,
+                "before": 55,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 55
+              },
+              "switch": {
+                "after": 55,
+                "before": 55,
+                "gains": 0,
+                "losses": 0,
+                "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "n": 55
+              },
+              "switch_and_remove": {
+                "after": 54,
+                "before": 55,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 55
+              }
+            },
+            "refitted_tree": {
+              "new_retries": 0,
+              "old_retries": 25,
+              "remove_after_switch": {
+                "after": 54,
+                "before": 54,
+                "gains": 0,
+                "losses": 0,
+                "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "n": 55
+              },
+              "switch": {
+                "after": 54,
+                "before": 55,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 55
+              },
+              "switch_and_remove": {
+                "after": 54,
+                "before": 55,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 55
+              }
+            },
+            "retry_empty": {
+              "new_retries": 1,
+              "old_retries": 10,
+              "remove_after_switch": {
+                "after": 54,
+                "before": 55,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 55
+              },
+              "switch": {
+                "after": 55,
+                "before": 55,
+                "gains": 0,
+                "losses": 0,
+                "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "n": 55
+              },
+              "switch_and_remove": {
+                "after": 54,
+                "before": 55,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 55
+              }
+            }
+          },
+          "tasks": 55,
+          "workflows": {
+            "original_skill_effect": {
+              "after": 55,
+              "before": 45,
+              "gains": 10,
+              "losses": 0,
+              "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "n": 55
+            },
+            "remove_after_switch": {
+              "after": 54,
+              "before": 55,
+              "gains": 0,
+              "losses": 1,
+              "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+              "n": 55
+            },
+            "switch_and_remove_assisted": {
+              "after": 54,
+              "before": 55,
+              "gains": 0,
+              "losses": 1,
+              "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+              "n": 55
+            },
+            "switch_assisted": {
+              "after": 55,
+              "before": 55,
+              "gains": 0,
+              "losses": 0,
+              "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "n": 55
+            },
+            "switch_native": {
+              "after": 54,
+              "before": 45,
+              "gains": 9,
+              "losses": 0,
+              "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "n": 55
+            }
+          }
+        },
+        "sonnet": {
+          "candidate_for_fresh_withdrawal_trial": false,
+          "excluded_tasks": 2,
+          "selected": {
+            "fixed_tree": {
+              "new_retries": 22,
+              "old_retries": 26,
+              "remove_after_switch": {
+                "after": 55,
+                "before": 56,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 56
+              },
+              "switch": {
+                "after": 56,
+                "before": 56,
+                "gains": 0,
+                "losses": 0,
+                "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "n": 56
+              },
+              "switch_and_remove": {
+                "after": 55,
+                "before": 56,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 56
+              }
+            },
+            "refitted_tree": {
+              "new_retries": 0,
+              "old_retries": 26,
+              "remove_after_switch": {
+                "after": 55,
+                "before": 55,
+                "gains": 0,
+                "losses": 0,
+                "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "n": 56
+              },
+              "switch": {
+                "after": 55,
+                "before": 56,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 56
+              },
+              "switch_and_remove": {
+                "after": 55,
+                "before": 56,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 56
+              }
+            },
+            "retry_empty": {
+              "new_retries": 1,
+              "old_retries": 11,
+              "remove_after_switch": {
+                "after": 55,
+                "before": 56,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 56
+              },
+              "switch": {
+                "after": 56,
+                "before": 56,
+                "gains": 0,
+                "losses": 0,
+                "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "n": 56
+              },
+              "switch_and_remove": {
+                "after": 55,
+                "before": 56,
+                "gains": 0,
+                "losses": 1,
+                "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+                "n": 56
+              }
+            }
+          },
+          "tasks": 56,
+          "workflows": {
+            "original_skill_effect": {
+              "after": 56,
+              "before": 45,
+              "gains": 11,
+              "losses": 0,
+              "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "n": 56
+            },
+            "remove_after_switch": {
+              "after": 55,
+              "before": 56,
+              "gains": 0,
+              "losses": 1,
+              "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+              "n": 56
+            },
+            "switch_and_remove_assisted": {
+              "after": 55,
+              "before": 56,
+              "gains": 0,
+              "losses": 1,
+              "lost_ids_sha256": "9f65c3c72923ef9bb3d6696406256aefddcf14bb016063ec4cd83f1b4dddacf9",
+              "n": 56
+            },
+            "switch_assisted": {
+              "after": 56,
+              "before": 56,
+              "gains": 0,
+              "losses": 0,
+              "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "n": 56
+            },
+            "switch_native": {
+              "after": 55,
+              "before": 45,
+              "gains": 10,
+              "losses": 0,
+              "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "n": 56
+            }
+          }
+        },
+        "time_excluding_same_family_timeouts": {
+          "haiku": {
+            "n": 57,
+            "native_seconds": 8209.994,
+            "reduction_pct": 9.074,
+            "skill_seconds": 7465.05
+          },
+          "sonnet": {
+            "n": 56,
+            "native_seconds": 12923.475,
+            "reduction_pct": 35.406,
+            "skill_seconds": 8347.788
+          }
+        }
+      },
+      "preserves_forced": false,
+      "preserves_selected": false,
+      "roster_sha256": "34fb6edc3dea0f684f3d573bf57755188a0a118c904a9d81b7980e83960af377",
+      "selected": {
+        "fixed_tree": {
+          "new_retries": 24,
+          "old_retries": 27,
+          "remove_after_switch": {
+            "after": 55,
+            "before": 58,
+            "gains": 0,
+            "losses": 3,
+            "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+            "n": 58
+          },
+          "switch": {
+            "after": 58,
+            "before": 58,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 58
+          },
+          "switch_and_remove": {
+            "after": 55,
+            "before": 58,
+            "gains": 0,
+            "losses": 3,
+            "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+            "n": 58
+          }
+        },
+        "refitted_tree": {
+          "new_retries": 0,
+          "old_retries": 27,
+          "remove_after_switch": {
+            "after": 55,
+            "before": 55,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 58
+          },
+          "switch": {
+            "after": 55,
+            "before": 58,
+            "gains": 0,
+            "losses": 3,
+            "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+            "n": 58
+          },
+          "switch_and_remove": {
+            "after": 55,
+            "before": 58,
+            "gains": 0,
+            "losses": 3,
+            "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+            "n": 58
+          }
+        },
+        "retry_empty": {
+          "new_retries": 3,
+          "old_retries": 12,
+          "remove_after_switch": {
+            "after": 55,
+            "before": 58,
+            "gains": 0,
+            "losses": 3,
+            "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+            "n": 58
+          },
+          "switch": {
+            "after": 58,
+            "before": 58,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 58
+          },
+          "switch_and_remove": {
+            "after": 55,
+            "before": 58,
+            "gains": 0,
+            "losses": 3,
+            "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+            "n": 58
+          }
+        }
+      },
+      "tasks": 58,
+      "witnessed": true,
+      "workflows": {
+        "original_skill_effect": {
+          "after": 58,
+          "before": 46,
+          "gains": 12,
+          "losses": 0,
+          "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 58
+        },
+        "remove_after_switch": {
+          "after": 55,
+          "before": 58,
+          "gains": 0,
+          "losses": 3,
+          "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+          "n": 58
+        },
+        "switch_and_remove_assisted": {
+          "after": 55,
+          "before": 58,
+          "gains": 0,
+          "losses": 3,
+          "lost_ids_sha256": "41d410707dab04951febf76c9e2766c4fee4dfd6b30ae48f4fa3b3a34417f643",
+          "n": 58
+        },
+        "switch_assisted": {
+          "after": 58,
+          "before": 58,
+          "gains": 0,
+          "losses": 0,
+          "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 58
+        },
+        "switch_native": {
+          "after": 55,
+          "before": 46,
+          "gains": 10,
+          "losses": 1,
+          "lost_ids_sha256": "7a3499aa385633d54e260037f9bd15fb2e5466adc560def7dbcb25a48fa2790a",
+          "n": 58
+        }
+      }
+    },
+    "pallets": {
+      "candidate_for_fresh_withdrawal_trial": true,
+      "choices_sha256": "41c73aa78eca80d1900ee0b0ccbd941167e39092cc3b0756dfc5d25043eea2b3",
+      "issues_losing_both_native_switch_and_removal": 0,
+      "original_workflows": 132,
+      "posthoc_excluding_timeouts": {
+        "time_excluding_same_family_timeouts": {
+          "haiku": {
+            "n": 66,
+            "native_seconds": 11659.211,
+            "reduction_pct": 33.356,
+            "skill_seconds": 7770.19
+          },
+          "sonnet": {
+            "n": 66,
+            "native_seconds": 16774.478,
+            "reduction_pct": 22.292,
+            "skill_seconds": 13035.048
+          }
+        }
+      },
+      "preserves_forced": true,
+      "preserves_selected": true,
+      "roster_sha256": "5702bc3d574fcbf8b97769ced7aa959a434d8eed40bb4ea7f523c48795197e49",
+      "selected": {
+        "fixed_tree": {
+          "new_retries": 17,
+          "old_retries": 17,
+          "remove_after_switch": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          },
+          "switch": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          },
+          "switch_and_remove": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          }
+        },
+        "refitted_tree": {
+          "new_retries": 23,
+          "old_retries": 17,
+          "remove_after_switch": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          },
+          "switch": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          },
+          "switch_and_remove": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          }
+        },
+        "retry_empty": {
+          "new_retries": 0,
+          "old_retries": 4,
+          "remove_after_switch": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          },
+          "switch": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          },
+          "switch_and_remove": {
+            "after": 66,
+            "before": 66,
+            "gains": 0,
+            "losses": 0,
+            "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "n": 66
+          }
+        }
+      },
+      "tasks": 66,
+      "witnessed": true,
+      "workflows": {
+        "original_skill_effect": {
+          "after": 65,
+          "before": 62,
+          "gains": 4,
+          "losses": 1,
+          "lost_ids_sha256": "4c454b9d9dcdbf74bdf89f9bd4581f730f3e9a327c65e375559e7a54abf7b8eb",
+          "n": 66
+        },
+        "remove_after_switch": {
+          "after": 66,
+          "before": 66,
+          "gains": 0,
+          "losses": 0,
+          "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 66
+        },
+        "switch_and_remove_assisted": {
+          "after": 66,
+          "before": 65,
+          "gains": 1,
+          "losses": 0,
+          "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 66
+        },
+        "switch_assisted": {
+          "after": 66,
+          "before": 65,
+          "gains": 1,
+          "losses": 0,
+          "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 66
+        },
+        "switch_native": {
+          "after": 66,
+          "before": 62,
+          "gains": 4,
+          "losses": 0,
+          "lost_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 66
+        }
+      }
+    }
+  },
+  "to": "sonnet"
+}
