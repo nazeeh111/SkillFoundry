@@ -20,6 +20,46 @@ individual rollout results.
 python3 -B -c 'from experiments.upstream.skillopt.stats import table_one; print(table_one())'
 ```
 
+## Denominators and training cost
+
+Run the [independent arithmetic check](published.py) without fetching
+upstream code. Omit `--check` to print its [full output](../../../evidence/upstream/skillopt/published.json).
+
+```sh
+python3 -BS -m experiments.upstream.skillopt.published --check
+```
+
+The six training entries of [Table 6](https://arxiv.org/html/2605.23904v2#S4)
+sum to 526.7 million tokens. Using each benchmark's GPT-5.5 direct
+test gain over no skill in Table 1 gives the following costs. Both
+cost columns are millions of training tokens per percentage point.
+
+| Benchmark | Published | Computed | Range allowing rounding |
+| --- | ---: | ---: | ---: |
+| SearchQA | 37.9 | 22.271 | 22.036–22.511 |
+| SpreadsheetBench | 0.6 | 0.550 | 0.547–0.553 |
+| OfficeQA | 1.1 | 0.533 | 0.531–0.536 |
+| DocVQA | 46.4 | 15.177 | 15.052–15.305 |
+| LiveMath | 3.6 | 0.792 | 0.787–0.796 |
+| ALFWorld | 15.9 | 4.983 | 4.938–5.030 |
+
+Allow each printed percentage and token field to vary by half a last
+digit. The gain can then vary by 0.1 point in either direction. Compare
+the exact interval for the ratio with the interval for the published
+cost. Only SpreadsheetBench overlaps. Section 4.4 explicitly associates
+OfficeQA's 39-point gain with 20.8 million training tokens and 1.1 million
+per point. The ratio of those first two quantities is 0.533. A different
+reference or cost accounting could change a ratio. We have no original
+token ledger that reconciles these columns.
+
+A related check assumes one equally weighted binary grade per LiveMath
+test item. The published direct baseline of 37.6% permits 47/125 and no
+integer count over 124. The direct 66.9% permits 83/124 and no integer
+count over 125. The analogous Claude Code pair fits 51/125 and 70/124.
+Both Codex values fit 125. These arithmetic constraints do not tell us
+which items were run or how results were averaged. Use the paired
+replay below for item-level differences on a common roster.
+
 ## Run the optimization code
 
 Use Python 3.13 and Git. The first command retrieves Git objects, checks

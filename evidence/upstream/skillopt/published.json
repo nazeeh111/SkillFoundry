@@ -1,0 +1,137 @@
+{
+  "compatible_cost_rows": 1,
+  "costs": {
+    "ALFWorld": {
+      "compatible_with_no_skill_denominator": false,
+      "gain_over_no_skill_pp": 11.9,
+      "implied_millions_per_point": 4.98319,
+      "range_allowing_rounding": [
+        4.9375,
+        5.02966
+      ],
+      "reported_millions_per_point": 15.9,
+      "training_millions": 59.3
+    },
+    "DocVQA": {
+      "compatible_with_no_skill_denominator": false,
+      "gain_over_no_skill_pp": 12.4,
+      "implied_millions_per_point": 15.17742,
+      "range_allowing_rounding": [
+        15.052,
+        15.30488
+      ],
+      "reported_millions_per_point": 46.4,
+      "training_millions": 188.2
+    },
+    "LiveMath": {
+      "compatible_with_no_skill_denominator": false,
+      "gain_over_no_skill_pp": 29.3,
+      "implied_millions_per_point": 0.79181,
+      "range_allowing_rounding": [
+        0.78741,
+        0.79623
+      ],
+      "reported_millions_per_point": 3.6,
+      "training_millions": 23.2
+    },
+    "OfficeQA": {
+      "compatible_with_no_skill_denominator": false,
+      "gain_over_no_skill_pp": 39.0,
+      "implied_millions_per_point": 0.53333,
+      "range_allowing_rounding": [
+        0.53069,
+        0.53599
+      ],
+      "reported_millions_per_point": 1.1,
+      "training_millions": 20.8
+    },
+    "SearchQA": {
+      "compatible_with_no_skill_denominator": false,
+      "gain_over_no_skill_pp": 9.6,
+      "implied_millions_per_point": 22.27083,
+      "range_allowing_rounding": [
+        22.03608,
+        22.51053
+      ],
+      "reported_millions_per_point": 37.9,
+      "training_millions": 213.8
+    },
+    "SpreadsheetBench": {
+      "compatible_with_no_skill_denominator": true,
+      "gain_over_no_skill_pp": 38.9,
+      "implied_millions_per_point": 0.55013,
+      "range_allowing_rounding": [
+        0.54744,
+        0.55284
+      ],
+      "reported_millions_per_point": 0.6,
+      "training_millions": 21.4
+    }
+  },
+  "livemath_if_one_binary_grade_per_item": {
+    "claude_code": {
+      "124": {
+        "checkpoint": [
+          70
+        ],
+        "no_skill": []
+      },
+      "125": {
+        "checkpoint": [],
+        "no_skill": [
+          51
+        ]
+      }
+    },
+    "codex": {
+      "124": {
+        "checkpoint": [],
+        "no_skill": []
+      },
+      "125": {
+        "checkpoint": [
+          98
+        ],
+        "no_skill": [
+          44
+        ]
+      }
+    },
+    "direct": {
+      "124": {
+        "checkpoint": [
+          83
+        ],
+        "no_skill": []
+      },
+      "125": {
+        "checkpoint": [],
+        "no_skill": [
+          47
+        ]
+      }
+    }
+  },
+  "macro": {
+    "claude_code": {
+      "benchmarks": 5,
+      "gain_pp": 19.1,
+      "no_skill_pct": 57.8,
+      "skill_pct": 76.9
+    },
+    "codex": {
+      "benchmarks": 5,
+      "gain_pp": 24.8,
+      "no_skill_pct": 54.0,
+      "skill_pct": 78.8
+    },
+    "direct": {
+      "benchmarks": 6,
+      "gain_pp": 23.5,
+      "no_skill_pct": 58.8,
+      "skill_pct": 82.3
+    }
+  },
+  "source": "arXiv:2605.23904v2",
+  "training_millions_across_six": 526.7
+}
