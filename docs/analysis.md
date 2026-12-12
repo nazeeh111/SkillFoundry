@@ -66,3 +66,33 @@ published ledger. Calendar observations repeat across runs, so the
 3,520 dated evaluations cannot be treated as independent measurements.
 This check addresses sensitivity to generation choices within one
 constructed environment. It adds no new language-model calls.
+
+## A single action and a single diagnostic pair
+
+The fixed-strategy arm keeps the hyperparameters constant while still
+learning component frequencies and using diagnostics. The default-question
+arm changes its pair according to the observed symptom. To isolate the
+stronger restriction of a single policy-independent action or identical
+questions on every job, run these additional post hoc controls.
+
+```sh
+python3 -B -m experiments.constant --check
+```
+
+The [control records](../evidence/constant/) keep the original policy
+comparison sealed. All three controls use the earlier 16 validation
+records, choose the first maximum at the original edit penalty, commit
+all decisions and only then open the original grade vectors.
+
+| Control | Search | Compact exact | Minimum repairs |
+| --- | --- | ---: | ---: |
+| Same action everywhere | All 16 configurations | 33 | 4 |
+| Same two questions, default decoder | All 10 pairs | 70 | 37 |
+| Same two questions, shared tuned decoder | 24 original strategies plus 10 pairs | 70 | 37 |
+
+The first two controls fit within the original proposal cap. The third
+has ten extra validation trials after reusing the selected decoder. This
+conditional test uses the same experience but exceeds the primary search
+allowance. On the word-based Qwen condition it selected the delimiter and
+window questions and solved 99 reports. It must remain separate from
+the equal-cap results.

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the software version and identify the planner and evidence directory used."
+title: SkillFoundry
+type: software
+version: 0.1.0
+authors:
+  - name: SkillFoundry contributors
+repository-code: https://github.com/nazeeh111/SkillFoundry
+license: MIT
+keywords:
+  - agent evaluation
+  - active diagnosis
+  - transfer learning
+  - reproducibility

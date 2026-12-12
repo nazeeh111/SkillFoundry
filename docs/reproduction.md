@@ -274,3 +274,18 @@ and open the new file. A successful check reports the count in the header
 and console after exercising the four planners, 18 comparisons, all
 16 interventions, task filters, empty search, paging and reading guide.
 The self-test uses trusted local test code and the same public data.
+
+## Independent review checks
+
+```sh
+python3 -B -m experiments.constant --check
+python3 -B -m experiments.coverage --fetch
+cmp work/swe/coverage.json evidence/software/coverage.json
+```
+
+The first command checks constant interventions and probe pairs. See the
+[comparison definitions](analysis.md#a-single-action-and-a-single-diagnostic-pair).
+The second checks the [effect of four flagged archive gaps](software-sensitivity.md).
+Missing success IDs count as unresolved in the original 500-issue roster.
+The sensitivity analysis refits after omission. Use the same software
+metadata cache without `--fetch` to run it offline.

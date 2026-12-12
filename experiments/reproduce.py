@@ -85,7 +85,12 @@ def check(out, reference):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("model", choices=["compact", "qwen"], nargs="?", default="compact")
+    p.add_argument(
+        "model",
+        choices=["compact", "qwen", "qwen-first", "qwen-words"],
+        nargs="?",
+        default="compact",
+    )
     p.add_argument("--out", type=Path)
     p.add_argument("--native", action="store_true", help="run the pinned optimizers")
     p.add_argument(

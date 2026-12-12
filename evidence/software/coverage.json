@@ -1,0 +1,344 @@
+{
+  "anchor": 500,
+  "counts": {
+    "moatless": {
+      "no_generation": 3,
+      "no_logs": 0,
+      "resolved": 354,
+      "unlisted": 143
+    },
+    "openhands": {
+      "no_generation": 0,
+      "no_logs": 1,
+      "resolved": 352,
+      "unlisted": 147
+    },
+    "swe-agent": {
+      "no_generation": 0,
+      "no_logs": 0,
+      "resolved": 333,
+      "unlisted": 167
+    }
+  },
+  "omit_all_flags": {
+    "by_project": {
+      "adaptive_minus_fixed": {
+        "burden": "crossing",
+        "cluster_ci95_tail_pp": [
+          [
+            -0.8969,
+            4.0115
+          ],
+          [
+            0.0,
+            4.0
+          ],
+          [
+            -1.1561,
+            0.7143
+          ],
+          [
+            -0.7519,
+            0.0
+          ]
+        ],
+        "unresolved_tail_difference": [
+          7,
+          8,
+          -1,
+          -1
+        ]
+      },
+      "adaptive_minus_native": {
+        "burden": "lower",
+        "unresolved_tail_difference": [
+          -18,
+          -12,
+          -3,
+          0
+        ]
+      },
+      "margins": {
+        "adaptive_over_fixed": 16,
+        "fixed_over_adaptive": 23,
+        "lost": 24,
+        "rescued": 42
+      },
+      "population_by_band": [
+        192,
+        259,
+        42,
+        3
+      ],
+      "projects": 12,
+      "resolved": {
+        "adaptive": 340,
+        "fixed": 347,
+        "native": 322
+      },
+      "sealed": "853618e87286c402b4a13b85e18d2d2e9646c55213409f856c532cbc93cfb97f",
+      "tasks": 496,
+      "unresolved": {
+        "adaptive": [
+          33,
+          93,
+          28,
+          2
+        ],
+        "fixed": [
+          34,
+          84,
+          28,
+          3
+        ],
+        "native": [
+          39,
+          102,
+          31,
+          2
+        ]
+      }
+    },
+    "chronological": {
+      "adaptive_minus_fixed": {
+        "burden": "higher",
+        "cluster_ci95_tail_pp": [
+          [
+            -2.1739,
+            12.7273
+          ],
+          [
+            -0.8929,
+            9.0909
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "unresolved_tail_difference": [
+          6,
+          5,
+          0,
+          0
+        ]
+      },
+      "adaptive_minus_native": {
+        "burden": "lower",
+        "unresolved_tail_difference": [
+          -2,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "margins": {
+        "adaptive_over_fixed": 5,
+        "fixed_over_adaptive": 11,
+        "lost": 12,
+        "rescued": 14
+      },
+      "population_by_band": [
+        73,
+        109,
+        17,
+        1
+      ],
+      "projects": 12,
+      "resolved": {
+        "adaptive": 130,
+        "fixed": 136,
+        "native": 128
+      },
+      "sealed": "69c40e3b09aacf7ff0d3bddc2aebfd725eac6ddb6f2e8d3feebe8135dbb6fce0",
+      "tasks": 200,
+      "unresolved": {
+        "adaptive": [
+          13,
+          46,
+          10,
+          1
+        ],
+        "fixed": [
+          12,
+          41,
+          10,
+          1
+        ],
+        "native": [
+          13,
+          47,
+          11,
+          1
+        ]
+      }
+    },
+    "excluded": 4,
+    "excluded_digest": "6a624305a73a0a0468cf5b050f4d35a6a7ebe2251a52e96fd8070ddeaeb51f74"
+  },
+  "omit_missing_log": {
+    "by_project": {
+      "adaptive_minus_fixed": {
+        "burden": "crossing",
+        "cluster_ci95_tail_pp": [
+          [
+            -2.381,
+            1.9391
+          ],
+          [
+            -2.5547,
+            1.1765
+          ],
+          [
+            -2.6316,
+            -0.1739
+          ],
+          [
+            -0.7444,
+            0.0
+          ]
+        ],
+        "unresolved_tail_difference": [
+          2,
+          -2,
+          -4,
+          -1
+        ]
+      },
+      "adaptive_minus_native": {
+        "burden": "lower",
+        "unresolved_tail_difference": [
+          -17,
+          -14,
+          -3,
+          0
+        ]
+      },
+      "margins": {
+        "adaptive_over_fixed": 19,
+        "fixed_over_adaptive": 21,
+        "lost": 23,
+        "rescued": 40
+      },
+      "population_by_band": [
+        193,
+        261,
+        42,
+        3
+      ],
+      "projects": 12,
+      "resolved": {
+        "adaptive": 340,
+        "fixed": 342,
+        "native": 323
+      },
+      "sealed": "e5d878851839271e0716b2a992823b4280c7d6436802c0fc6af9995a070fdc6d",
+      "tasks": 499,
+      "unresolved": {
+        "adaptive": [
+          36,
+          93,
+          28,
+          2
+        ],
+        "fixed": [
+          32,
+          91,
+          31,
+          3
+        ],
+        "native": [
+          39,
+          104,
+          31,
+          2
+        ]
+      }
+    },
+    "chronological": {
+      "adaptive_minus_fixed": {
+        "burden": "higher",
+        "cluster_ci95_tail_pp": [
+          [
+            -2.7174,
+            13.3858
+          ],
+          [
+            -0.4695,
+            9.434
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "unresolved_tail_difference": [
+          6,
+          5,
+          0,
+          0
+        ]
+      },
+      "adaptive_minus_native": {
+        "burden": "lower",
+        "unresolved_tail_difference": [
+          -2,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "margins": {
+        "adaptive_over_fixed": 6,
+        "fixed_over_adaptive": 12,
+        "lost": 13,
+        "rescued": 15
+      },
+      "population_by_band": [
+        73,
+        109,
+        17,
+        1
+      ],
+      "projects": 12,
+      "resolved": {
+        "adaptive": 130,
+        "fixed": 136,
+        "native": 128
+      },
+      "sealed": "92a21c88c47cc485398e907369447f48722eb7d0f55ff878b67c45bced7842f9",
+      "tasks": 200,
+      "unresolved": {
+        "adaptive": [
+          13,
+          46,
+          10,
+          1
+        ],
+        "fixed": [
+          12,
+          41,
+          10,
+          1
+        ],
+        "native": [
+          13,
+          47,
+          11,
+          1
+        ]
+      }
+    },
+    "excluded": 1,
+    "excluded_digest": "8c03f12bb8fb5853e47ae2c0e1e9177241be917c16a0a415bbafa637a6ce91ef"
+  },
+  "revision": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d"
+}

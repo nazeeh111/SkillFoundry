@@ -29,6 +29,7 @@ source-include = [
     "experiments/**/*.txt", "experiments/viewer/*.html", "experiments/viewer/*.js",
     "experiments/viewer/*.css", "experiments/viewer/fonts/*.woff2",
     "paper/*.tex", "paper/*.py", "paper/README.md", "SECURITY.md",
+    "CONTRIBUTING.md", "CITATION.cff", "tools/*.py",
 ]
 
 [tool.ruff]

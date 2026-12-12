@@ -1,19 +1,17 @@
 # SkillFoundry
 
-**Which change would have fixed this agent's last mistake?** SkillFoundry learns
-which diagnostic to try next, selects a small repair and checks it on other work
-before making it reusable. The model stays frozen.
+**Which change would have fixed an agent's last mistake?**
 
-The first executable task is a weekly data report. A field alias and a missing
-page can leave the same empty answer. Adding a dictionary alone still misses
-rows. Merging the pages alone still misses the column. The replay tries all
-16 allowed configurations, identifies the smallest repair, and hands the
-frozen selector a different report.
+SkillFoundry learns which diagnostic questions to ask, picks a small intervention
+and tests whether it transfers to new work. The base model stays fixed. You
+can inspect the full experiment, including the changes that failed.
 
-## Replay in a clean checkout
+[Bring your own agent](docs/panels.md) · [Python API](docs/api.md) · [Codex and GGUF](docs/executors.md) · [Reproduce the studies](docs/reproduction.md)
 
-Python 3.11 or newer is enough for this path. No service or model download is
-required. The offline agent uses a small fixed text classifier.
+## Replay a failure in one command
+
+From a clean checkout, use Python 3.11 or newer. The offline path needs no
+dependencies, account, model download or service.
 
 ```sh
 git clone https://github.com/nazeeh111/SkillFoundry.git
@@ -21,33 +19,53 @@ cd SkillFoundry
 python3 -m skillfoundry replay
 ```
 
-Look for `"pass": true`, the repair `glossary+merge` and the new maximum
-`20.50`. This is an illustrative witness. The full comparison includes failures.
+A weekly report arrives empty. The column uses an unfamiliar station code
+and the readings span two pages. Neither a glossary nor a page merge works
+alone. Of 16 configurations, only `glossary+merge` recovers the weekly sum
+of **25.50**. The frozen policy then encounters a four-day maximum request
+with different readings. The same repair returns **20.50**.
 
-[Bring your own trials](docs/panels.md) · [Python API](docs/api.md) · [Codex and local model adapters](docs/executors.md) · [Experiment protocol](docs/protocol.md)
+Look for `"pass": true` and compare the [full receipt](evidence/compact/replay.json).
+That example proves a particular repair. The complete study asks how often
+the selector makes the right choice.
 
-## Try a different task
+## What transferred?
 
-The [version-tag example](docs/panels.md) uses the generic panel interface.
-It learns when to strip a prefix and when to sort version numbers numerically.
-The input is a history of scored interventions and diagnostic signs from the
-host. The output is a decision tree with independent minimum-repair witnesses.
-The host keeps the implementations and their permissions.
+On the compact planner, learned questions found **more minimum repairs but
+completed fewer reports** than random questions. The decoder, available
+experience and two-question allowance were the same.
 
-## Inspect the decisions
+| Compact planner | Learned questions | Random questions |
+| --- | ---: | ---: |
+| Correct reports across 110 dated jobs | 65 | 72 |
+| Smallest repairs among 99 original failures | 54 | 40 |
+| Successful repairs when two changes were necessary | 14 / 52 | 22 / 52 |
+| Harder reports with new combinations of input changes | 16 / 48 | 24 / 48 |
+
+Across [32 generations of the same calendar](evidence/seeds/summary.json),
+learned questions found more minimum repairs than the average of all ten
+question pairs in 31 runs. They solved fewer hard jobs in 30 runs. For
+strict Qwen3 0.6B both schedules solved 21 of 110 reports. A separate
+word-based prompt with examples raised those counts to 91 and 89.
+The evidence does not establish a general advantage in completion.
+
+[Paired intervals and costs](evidence/compact/accounting.json) · [Analysis notes](docs/analysis.md) · [Independent workload estimates](docs/software-plan.md)
+
+## Inspect the evidence
 
 ```sh
-python3 -m skillfoundry run examples/report.json
-python3 -m skillfoundry library
-python3 -m skillfoundry trials
-python3 -m skillfoundry verify
-python3 -m skillfoundry upgrade
+python3 -m experiments.inspector --out work/trials.html
 ```
 
-To interrupt calibration deliberately, run `python3 -m skillfoundry --state work/demo train --limit 5`
-and repeat without the limit. The SQLite store commits each case. A different
-model or protocol needs a separate state directory. `rollback glossary` disables
-the component and its dependent selector. Resuming does not re-enable them.
+Open the file locally in a recent browser. Select a planner, task block
+and comparison. Choose an outcome group to inspect a disagreement. Each
+cell in the lower triangle opens an actual two-change report beside its
+reference. The diagonal tests individual changes. All data and fonts
+are embedded.
+
+[![Offline trial viewer. Two policies disagree on a report that requires both a field glossary and a page merge.](docs/viewer.png)](docs/reproduction.md#explore-the-evidence-offline)
+
+## Use the library
 
 ```python
 import json
@@ -55,17 +73,68 @@ from pathlib import Path
 from skillfoundry import Job, Library
 
 job = Job.load(json.loads(Path("examples/report.json").read_text()))
-with Library() as library:
+with Library("work/weekly") as library:
     library.train()
+    library.verify()
     print(library.run(job)["after"]["value"])
 ```
 
-Run `python3 -m unittest discover -s tests -v` from the checkout. The
-[protocol](docs/protocol.md) defines the chronological splits and the limits of
-the comparison. [Data provenance](skillfoundry/data/README.md) covers the public
-observations. The [license](LICENSE) covers the original code.
+The reference agent can change a **skill** for reading statistical idioms,
+a **tool** for parsing CSV dialects, **memory** of field aliases, the
+**context** window and **orchestration** across pages. It also chooses
+a **learning strategy** on an earlier validation block. The host fixes the
+available actions, grading code, permissions and search budget.
 
-The system searches a finite set of reviewed behaviors. It cannot write new
-permissions, graders, commands or arbitrary code. Keep the operator process and
-its state trusted. Content digests detect drift and do not authenticate a
-malicious local administrator.
+```sh
+python3 -m skillfoundry --state work/demo train --limit 5
+python3 -m skillfoundry --state work/demo train
+python3 -m skillfoundry --state work/demo library
+python3 -m skillfoundry --state work/demo trials
+python3 -m skillfoundry --state work/demo verify --export evidence/compact/packages.json
+python3 -m skillfoundry --state work/demo rollback glossary
+```
+
+Each completed case is durable. A package needs a win on independent
+transfer work and no lost successes on the transfer or regression panels.
+A failed dependency blocks the selector. Rollback disables its consumers
+and survives restart. A user job never enters the training store.
+
+### For another agent
+
+Use [the host interface](docs/panels.md) to collect scored trials or bring
+an existing panel. Keep your runner, diagnostics and grader in your own
+process. The system learns a small decision tree over reviewed actions and
+verifies each reachable intervention. The [version-tag example](examples/collection.py)
+demonstrates collection, delayed scoring and promotion.
+
+Use `python3 -m skillfoundry upgrade` to test the compact replacement model.
+For your own catalog, run `python3 -m skillfoundry panel upgrade BEFORE.json AFTER.json`.
+The audit covers joint removals, dependent workflows and changes in routing.
+It never deletes anything.
+
+### With Codex or a local language model
+
+The [Codex skill](integrations/codex/skillfoundry) exchanges bound,
+typed requests. The [local worker](docs/executors.md#direct-gguf-inference)
+runs pinned Qwen weights without a provider. A [live learned-policy example](docs/executors.md#use-a-learned-policy-with-live-qwen-requests)
+starts from an empty report and recovers **22.10**. The repository contains
+no weights or credentials.
+
+## Research scope
+
+The study records 19 procedures, including fixed rules, fresh search, history
+retrieval and bounded optimizer combinations. All held-out choices are
+sealed before grading. The matched experiments use a finite procedure menu.
+Separate upstream checks document what could be recomputed, replayed or
+run locally, together with discrepancies and unavailable original runs.
+
+- [SkillOpt](experiments/upstream/skillopt/README.md) covers validation-gated edits and checkpoint transfer.
+- [Harness²](experiments/upstream/harness2/README.md) covers scheduler behavior, task discovery and routing.
+- [DSPy and GEPA](experiments/upstream/gepa/README.md) cover recorded optimizations and published result tables.
+- [Software routing](evidence/software/workload.json) uses 500 archived issues and independent human estimates of implementation difficulty. Actual human review time was not measured. The [coverage analysis](docs/software-sensitivity.md) tests four missing records.
+
+Run `python3 -m unittest discover -s tests -v` for the library checks.
+See [reproduction](docs/reproduction.md) for offline regrading and native
+optimizer runs. Read the [trust boundary](SECURITY.md) before adapting
+the system. [MIT](LICENSE) covers the original code. Separate notices
+cover [public weather data](skillfoundry/data/README.md) and [fonts](experiments/viewer/fonts/README.md).

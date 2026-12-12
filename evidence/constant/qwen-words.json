@@ -1,0 +1,1100 @@
+{
+  "controls": {
+    "constant": {
+      "candidate_total_including_decoder": 16,
+      "dated": {
+        "cell_edits": 352,
+        "changes": 220,
+        "correct": 40,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 5,
+        "lost": 0,
+        "minimal_repairs": 5,
+        "n": 110,
+        "probes": 0,
+        "repaired": 26,
+        "routes": 220,
+        "tokens": 24372,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "41977776dfc899f9a7dbf1898617e7102dd0240f8a30896aca2868f89d56c20b",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "89e6f9c7c42fcc1914250fa68ceaa656d689c1b7cf1b528e0cca0cf45d6a0c05",
+          "losses": [],
+          "passed": 8,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 231,
+        "changes": 96,
+        "correct": 0,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 48,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 96,
+        "tokens": 10632,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 55,
+        "changes": 40,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 20,
+        "probes": 0,
+        "repaired": 2,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      },
+      "search": {
+        "chosen": "glossary+merge",
+        "trials": [
+          {
+            "name": "native",
+            "reward": 3.0,
+            "validation": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "guide",
+            "reward": 3.76,
+            "validation": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "name": "dialect",
+            "reward": 4.7,
+            "validation": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "name": "glossary",
+            "reward": 5.64,
+            "validation": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ]
+          },
+          {
+            "name": "window",
+            "reward": 4.7,
+            "validation": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ]
+          },
+          {
+            "name": "merge",
+            "reward": 4.7,
+            "validation": [
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16
+            ]
+          },
+          {
+            "name": "guide+dialect",
+            "reward": 5.28,
+            "validation": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "name": "guide+glossary",
+            "reward": 6.16,
+            "validation": [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5
+            ]
+          },
+          {
+            "name": "guide+window",
+            "reward": 5.28,
+            "validation": [
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9
+            ]
+          },
+          {
+            "name": "guide+merge",
+            "reward": 6.16,
+            "validation": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ]
+          },
+          {
+            "name": "dialect+glossary",
+            "reward": 7.04,
+            "validation": [
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6
+            ]
+          },
+          {
+            "name": "dialect+window",
+            "reward": 7.04,
+            "validation": [
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10
+            ]
+          },
+          {
+            "name": "dialect+merge",
+            "reward": 6.16,
+            "validation": [
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18
+            ]
+          },
+          {
+            "name": "glossary+window",
+            "reward": 7.04,
+            "validation": [
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12
+            ]
+          },
+          {
+            "name": "glossary+merge",
+            "reward": 7.92,
+            "validation": [
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20,
+              20
+            ]
+          },
+          {
+            "name": "window+merge",
+            "reward": 6.16,
+            "validation": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        ]
+      },
+      "targeted_minus_control": {
+        "ci95": [
+          34.906,
+          56.897
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 46.364,
+        "wins": 51
+      },
+      "within_original_cap": true
+    },
+    "default-pair": {
+      "candidate_total_including_decoder": 10,
+      "dated": {
+        "cell_edits": 94,
+        "changes": 161,
+        "correct": 81,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 17,
+        "lost": 0,
+        "minimal_repairs": 40,
+        "n": 110,
+        "probes": 220,
+        "repaired": 67,
+        "routes": 316,
+        "tokens": 34945,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "6b105c02b41fa417e4a46f2a498e7e03bb8736f3edc5301b9d3e2221aa478f61",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 88,
+        "changes": 82,
+        "correct": 24,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 16,
+        "n": 48,
+        "probes": 96,
+        "repaired": 24,
+        "routes": 144,
+        "tokens": 15928,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 40,
+        "changes": 26,
+        "correct": 8,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 3,
+        "n": 20,
+        "probes": 40,
+        "repaired": 4,
+        "routes": 55,
+        "tokens": 7044,
+        "unsolvable": 9
+      },
+      "search": {
+        "chosen": "guide / merge",
+        "trials": [
+          {
+            "name": "guide / dialect",
+            "reward": 13.16,
+            "validation": [
+              16,
+              4,
+              0,
+              1,
+              0,
+              6,
+              16,
+              17,
+              6,
+              0,
+              6,
+              4,
+              4,
+              8,
+              8,
+              4
+            ]
+          },
+          {
+            "name": "guide / glossary",
+            "reward": 13.1,
+            "validation": [
+              16,
+              6,
+              0,
+              1,
+              0,
+              2,
+              16,
+              17,
+              2,
+              0,
+              2,
+              6,
+              6,
+              8,
+              8,
+              6
+            ]
+          },
+          {
+            "name": "guide / window",
+            "reward": 12.98,
+            "validation": [
+              16,
+              6,
+              0,
+              1,
+              0,
+              6,
+              16,
+              17,
+              6,
+              0,
+              12,
+              6,
+              6,
+              8,
+              8,
+              6
+            ]
+          },
+          {
+            "name": "guide / merge",
+            "reward": 13.86,
+            "validation": [
+              16,
+              6,
+              0,
+              1,
+              0,
+              6,
+              16,
+              17,
+              6,
+              0,
+              6,
+              6,
+              20,
+              8,
+              8,
+              6
+            ]
+          },
+          {
+            "name": "dialect / glossary",
+            "reward": 12.22,
+            "validation": [
+              16,
+              4,
+              1,
+              1,
+              1,
+              2,
+              16,
+              16,
+              2,
+              1,
+              2,
+              4,
+              4,
+              8,
+              8,
+              4
+            ]
+          },
+          {
+            "name": "dialect / window",
+            "reward": 12.98,
+            "validation": [
+              16,
+              4,
+              1,
+              1,
+              1,
+              6,
+              16,
+              16,
+              6,
+              1,
+              10,
+              4,
+              4,
+              8,
+              8,
+              4
+            ]
+          },
+          {
+            "name": "dialect / merge",
+            "reward": 12.98,
+            "validation": [
+              16,
+              4,
+              1,
+              1,
+              1,
+              6,
+              16,
+              16,
+              6,
+              1,
+              6,
+              4,
+              20,
+              8,
+              8,
+              4
+            ]
+          },
+          {
+            "name": "glossary / window",
+            "reward": 12.92,
+            "validation": [
+              16,
+              6,
+              1,
+              1,
+              1,
+              2,
+              16,
+              16,
+              2,
+              1,
+              10,
+              6,
+              6,
+              8,
+              8,
+              6
+            ]
+          },
+          {
+            "name": "glossary / merge",
+            "reward": 12.92,
+            "validation": [
+              16,
+              6,
+              1,
+              1,
+              1,
+              2,
+              16,
+              16,
+              2,
+              1,
+              2,
+              6,
+              20,
+              8,
+              8,
+              6
+            ]
+          },
+          {
+            "name": "window / merge",
+            "reward": 12.8,
+            "validation": [
+              16,
+              6,
+              1,
+              1,
+              1,
+              6,
+              16,
+              16,
+              6,
+              1,
+              12,
+              6,
+              20,
+              8,
+              8,
+              6
+            ]
+          }
+        ]
+      },
+      "targeted_minus_control": {
+        "ci95": [
+          0.971,
+          17.699
+        ],
+        "clusters": 86,
+        "losses": 3,
+        "n": 110,
+        "points": 9.091,
+        "wins": 13
+      },
+      "within_original_cap": true
+    },
+    "shared-decoder-pair": {
+      "candidate_total_including_decoder": 34,
+      "dated": {
+        "cell_edits": 41,
+        "changes": 220,
+        "correct": 99,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 36,
+        "lost": 0,
+        "minimal_repairs": 36,
+        "n": 110,
+        "probes": 220,
+        "repaired": 85,
+        "routes": 220,
+        "tokens": 24348,
+        "unsolvable": 0
+      },
+      "gate": {
+        "accepted": true,
+        "decisions": "956cb579ae19de013aa9f15f6d957a426847fb3a86c9b56f56c9b565620c79c3",
+        "regression": {
+          "baseline": 16,
+          "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": []
+        },
+        "transfer": {
+          "baseline": 2,
+          "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+          "losses": [],
+          "passed": 16,
+          "total": 16,
+          "wins": [
+            "seattle-2013-06-03",
+            "seattle-2013-06-11",
+            "seattle-2013-06-19",
+            "seattle-2013-06-27",
+            "seattle-2013-07-05",
+            "seattle-2013-07-13",
+            "seattle-2013-07-21",
+            "seattle-2013-07-29",
+            "seattle-2013-08-06",
+            "seattle-2013-08-22",
+            "seattle-2013-08-30",
+            "seattle-2013-09-07",
+            "seattle-2013-09-15",
+            "seattle-2013-10-01"
+          ]
+        }
+      },
+      "hard": {
+        "cell_edits": 35,
+        "changes": 96,
+        "correct": 40,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 26,
+        "lost": 0,
+        "minimal_repairs": 26,
+        "n": 48,
+        "probes": 96,
+        "repaired": 40,
+        "routes": 96,
+        "tokens": 10624,
+        "unsolvable": 0
+      },
+      "independent": {
+        "cell_edits": 35,
+        "changes": 40,
+        "correct": 10,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 3,
+        "lost": 0,
+        "minimal_repairs": 3,
+        "n": 20,
+        "probes": 40,
+        "repaired": 6,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      },
+      "search": {
+        "chosen": "dialect / window",
+        "trials": [
+          {
+            "name": "guide / dialect",
+            "reward": 12.32,
+            "validation": [
+              20,
+              12,
+              5,
+              5,
+              5,
+              6,
+              20,
+              17,
+              6,
+              5,
+              6,
+              12,
+              12,
+              12,
+              12,
+              12
+            ]
+          },
+          {
+            "name": "guide / glossary",
+            "reward": 13.2,
+            "validation": [
+              24,
+              6,
+              3,
+              3,
+              3,
+              10,
+              24,
+              17,
+              10,
+              3,
+              10,
+              6,
+              6,
+              10,
+              10,
+              6
+            ]
+          },
+          {
+            "name": "guide / window",
+            "reward": 12.32,
+            "validation": [
+              18,
+              6,
+              3,
+              3,
+              3,
+              6,
+              18,
+              17,
+              6,
+              3,
+              12,
+              6,
+              6,
+              10,
+              10,
+              6
+            ]
+          },
+          {
+            "name": "guide / merge",
+            "reward": 13.2,
+            "validation": [
+              18,
+              6,
+              3,
+              3,
+              3,
+              6,
+              18,
+              17,
+              6,
+              3,
+              6,
+              6,
+              20,
+              10,
+              10,
+              6
+            ]
+          },
+          {
+            "name": "dialect / glossary",
+            "reward": 13.2,
+            "validation": [
+              17,
+              12,
+              9,
+              9,
+              9,
+              10,
+              17,
+              17,
+              10,
+              9,
+              10,
+              12,
+              12,
+              9,
+              9,
+              12
+            ]
+          },
+          {
+            "name": "dialect / window",
+            "reward": 14.08,
+            "validation": [
+              17,
+              20,
+              17,
+              17,
+              17,
+              6,
+              17,
+              17,
+              6,
+              17,
+              10,
+              20,
+              20,
+              9,
+              9,
+              20
+            ]
+          },
+          {
+            "name": "dialect / merge",
+            "reward": 13.2,
+            "validation": [
+              17,
+              12,
+              5,
+              5,
+              5,
+              6,
+              17,
+              17,
+              6,
+              5,
+              6,
+              12,
+              20,
+              9,
+              9,
+              12
+            ]
+          },
+          {
+            "name": "glossary / window",
+            "reward": 13.2,
+            "validation": [
+              17,
+              6,
+              3,
+              3,
+              3,
+              18,
+              17,
+              17,
+              18,
+              3,
+              10,
+              6,
+              6,
+              24,
+              24,
+              6
+            ]
+          },
+          {
+            "name": "glossary / merge",
+            "reward": 14.08,
+            "validation": [
+              17,
+              6,
+              3,
+              3,
+              3,
+              10,
+              17,
+              17,
+              10,
+              3,
+              10,
+              6,
+              20,
+              9,
+              9,
+              6
+            ]
+          },
+          {
+            "name": "window / merge",
+            "reward": 13.2,
+            "validation": [
+              17,
+              6,
+              3,
+              3,
+              3,
+              6,
+              17,
+              17,
+              6,
+              3,
+              12,
+              6,
+              20,
+              9,
+              9,
+              6
+            ]
+          }
+        ]
+      },
+      "targeted_minus_control": {
+        "ci95": [
+          -14.545,
+          -1.786
+        ],
+        "clusters": 86,
+        "losses": 8,
+        "n": 110,
+        "points": -7.273,
+        "wins": 0
+      },
+      "within_original_cap": false
+    }
+  },
+  "decision_seal": "54be1bbbce6fc1621454abaa80f90d95fb8c93da6306ebfcc38ff60028a1c3d8",
+  "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+  "source": "25babfe5070cca2f7e1fb0a7fb910dd7fc36dbe3b47122348fb86776b1908deb"
+}
