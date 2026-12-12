@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "qwen": {
+      "original": {
+        "content": "e76189082e5484ad5b5692877eb9521a49328bf440a50aa420d727826b8d74eb",
+        "input_tokens": 7052,
+        "output_tokens": 362,
+        "receipt": "13b3ab0bec0d707700b310220d6babbe2929da430db0ea0346a648c301b3539e",
+        "seconds": 3956.001823
+      },
+      "rebuild": {
+        "content": "e76189082e5484ad5b5692877eb9521a49328bf440a50aa420d727826b8d74eb",
+        "input_tokens": 7052,
+        "output_tokens": 362,
+        "receipt": "23c72ae36b1a01e5517c1216a80eb1d8a0b922374750475cf4752413da21ec76",
+        "seconds": 4075.271967
+      },
+      "reply_differences": [],
+      "requests": 116,
+      "token_differences": [],
+      "unchanged": 116
+    },
+    "qwen-words": {
+      "original": {
+        "content": "1968573936f5927ff55eeeef84b8196ae3750c609b52c03f7a5560acde3dd7c3",
+        "input_tokens": 12968,
+        "output_tokens": 234,
+        "receipt": "8a4bd7dcf9cd940b75d8d2c6ea3af6ab02bd72b310f83514e0c862345d248f1c",
+        "seconds": 2384.018674
+      },
+      "rebuild": {
+        "content": "1968573936f5927ff55eeeef84b8196ae3750c609b52c03f7a5560acde3dd7c3",
+        "input_tokens": 12968,
+        "output_tokens": 234,
+        "receipt": "d1fbd0dd486404dc1ba84dcdaa2ea53a7b71f183f31d474b5a011b5ea02da11c",
+        "seconds": 2342.809335
+      },
+      "reply_differences": [],
+      "requests": 116,
+      "token_differences": [],
+      "unchanged": 116
+    }
+  },
+  "ignored_fields": [
+    "seconds"
+  ],
+  "reported_binary": "446281fee3ed86b1941d2c98dd77b5fe7eeb865d54c5dbd94e76fe05ce97fe65",
+  "weights": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+  "worker_source": "9da9bafce26c1de021d9a6311659548c31584e972ff2e220d97748f1da8c241a"
+}

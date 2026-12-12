@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -9,6 +10,24 @@ from .runtime.recheck import compare
 
 
 class WorkerComparisonTests(unittest.TestCase):
+    def test_fresh_build_against_both_saved_runs(self):
+        from .infer import WEIGHTS
+
+        folder = Path("evidence/gguf")
+        saved = json.loads((folder / "rebuild.json").read_bytes())
+        worker = Path("integrations/gguf.cpp").read_bytes()
+        self.assertEqual(saved["worker_source"], hashlib.sha256(worker).hexdigest())
+        self.assertEqual(saved["weights"], WEIGHTS)
+        self.assertEqual(saved["ignored_fields"], ["seconds"])
+        for model, name in (("qwen", "letters"), ("qwen-words", "words")):
+            first = folder.parent / model / "responses.json"
+            repeated = folder / f"rebuilt-{name}.json"
+            info = compare(first, repeated)
+            self.assertEqual(info, saved["checks"][model])
+            self.assertEqual(info["unchanged"], info["requests"])
+            self.assertEqual(info["requests"], 116)
+            self.assertNotEqual(info["original"]["receipt"], info["rebuild"]["receipt"])
+
     def test_durations_and_bound_content(self):
         source = Path("evidence/qwen/responses.json")
         data = json.loads(source.read_text())

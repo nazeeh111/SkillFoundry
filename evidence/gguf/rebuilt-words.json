@@ -1,0 +1,827 @@
+{
+  "header": {
+    "context": 1024,
+    "decoding": "greedy; Qwen3 non-thinking prefix; system-only cache",
+    "gpu_layers": 0,
+    "limit": 4,
+    "llama_cpp": "1579b02545274244eb159d204218d8dfab37baf0",
+    "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "system": "Name the statistic the user wants. Reply with one word, without punctuation. Allowed words: sum, mean, minimum, maximum, range, median.\nExamples:\nAdd the observations. -> sum\nGive the arithmetic average. -> mean\nPick the lowest number. -> minimum\nPick the highest number. -> maximum\nHow far apart are the extremes? -> range\nWhich number is in the middle once ordered? -> median",
+    "threads": 1
+  },
+  "rows": [
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly bottom observation.",
+      "seconds": 57.730635834002896,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly minimum.",
+      "seconds": 14.06482566699924,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly lowest.",
+      "seconds": 58.4055401250007,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the median for this period.",
+      "seconds": 14.58380195800055,
+      "text": "median"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the lowest for the requested dates.",
+      "seconds": 21.214918834000855,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the median of the daily readings.",
+      "seconds": 18.118147540997597,
+      "text": "median"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly middle value.",
+      "seconds": 18.7983775419998,
+      "text": "median"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the minimum of the daily readings.",
+      "seconds": 19.876896457997645,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly range.",
+      "seconds": 14.549100665997685,
+      "text": "range"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly central rank.",
+      "seconds": 16.100965833000373,
+      "text": "median"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly median.",
+      "seconds": 14.256964542000787,
+      "text": "median"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the lower envelope for the requested dates.",
+      "seconds": 17.057513332998496,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the minimum for the requested dates.",
+      "seconds": 18.6103498329976,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the summation for this period.",
+      "seconds": 15.874721041000157,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly summation.",
+      "seconds": 15.737683041999844,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the sum for the requested dates.",
+      "seconds": 15.276160167002672,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the middle value for this period.",
+      "seconds": 16.686963000000105,
+      "text": "median"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the smallest for the requested dates.",
+      "seconds": 15.075315499998396,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the range for the requested dates.",
+      "seconds": 17.44744362500205,
+      "text": "range"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Report the distance between extremes for the requested dates.",
+      "seconds": 18.606115167000098,
+      "text": "range"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the top observation of the daily readings.",
+      "seconds": 20.342658665998897,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the maximum of the daily readings.",
+      "seconds": 18.944226083000103,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the upper envelope for this period.",
+      "seconds": 16.99292070899901,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the maximum for this period.",
+      "seconds": 17.678984875001333,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the total for the requested dates.",
+      "seconds": 19.317907458000263,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the largest of the daily readings.",
+      "seconds": 17.720824500000163,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Find the per-day equivalent for this period.",
+      "seconds": 20.783940290999453,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the average for this period.",
+      "seconds": 17.54006012500031,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the ceiling for this period.",
+      "seconds": 19.973376333000488,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the total for this period.",
+      "seconds": 17.055698957999994,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the largest for the requested dates.",
+      "seconds": 18.334252875003585,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly average.",
+      "seconds": 20.405504083002597,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the lowest of the daily readings.",
+      "seconds": 14.59648104200096,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the mean of the daily readings.",
+      "seconds": 20.665906499998528,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the cumulative reading for the requested dates.",
+      "seconds": 19.0320050420014,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 112,
+      "output_tokens": 2,
+      "request": "Please return the equal daily share of the daily readings.",
+      "seconds": 20.833881540998846,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the average of the daily readings.",
+      "seconds": 21.52879679200123,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the arithmetic mean for this period.",
+      "seconds": 19.695322874998965,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly ceiling.",
+      "seconds": 17.02287737500228,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly maximum.",
+      "seconds": 18.9270022089986,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Report the equal daily share for the requested dates.",
+      "seconds": 19.67838933299936,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the average for the requested dates.",
+      "seconds": 24.546708208999917,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the summation for the requested dates.",
+      "seconds": 18.46805029100142,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the highest of the daily readings.",
+      "seconds": 18.475191749999794,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly combined reading.",
+      "seconds": 18.55516466699919,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly sum.",
+      "seconds": 14.917705416999524,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the range for this period.",
+      "seconds": 19.372257125000033,
+      "text": "range"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the mean for this period.",
+      "seconds": 19.948825999999826,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Compute the weekly peak-to-trough gap.",
+      "seconds": 18.439303667000786,
+      "text": "range"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the smallest for this period.",
+      "seconds": 18.14818929199828,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the roll up of the daily readings.",
+      "seconds": 18.795787582999765,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the sum of the daily readings.",
+      "seconds": 22.752718457999435,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the smallest of the daily readings.",
+      "seconds": 19.298324375002267,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the largest for this period.",
+      "seconds": 22.039963332998013,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly largest.",
+      "seconds": 19.76144637499965,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the spread for this period.",
+      "seconds": 17.15106370799913,
+      "text": "range"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly highest.",
+      "seconds": 17.491950916999485,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the arithmetic mean of the daily readings.",
+      "seconds": 18.33989704099804,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the median for the requested dates.",
+      "seconds": 15.272300209002424,
+      "text": "median"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly smallest.",
+      "seconds": 19.933544583000185,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Compute the weekly equal daily share.",
+      "seconds": 17.545975749999343,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the highest for this period.",
+      "seconds": 18.121157832996687,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the combined reading of the daily readings.",
+      "seconds": 20.565727041001082,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Report the per-day equivalent for the requested dates.",
+      "seconds": 17.515684417001466,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Find the equal daily share for this period.",
+      "seconds": 17.56659404200036,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly top observation.",
+      "seconds": 17.043989207999402,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 112,
+      "output_tokens": 2,
+      "request": "Please return the distance between extremes of the daily readings.",
+      "seconds": 20.649803999996948,
+      "text": "range"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the range of the daily readings.",
+      "seconds": 19.08270495800025,
+      "text": "range"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the arithmetic mean for the requested dates.",
+      "seconds": 19.682245167001383,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the cumulative reading of the daily readings.",
+      "seconds": 20.150091459003306,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly lower envelope.",
+      "seconds": 22.875018541999452,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly arithmetic mean.",
+      "seconds": 19.742615166000178,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the full swing of the daily readings.",
+      "seconds": 23.83827545800159,
+      "text": "range"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly roll up.",
+      "seconds": 17.31599366700175,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly mean.",
+      "seconds": 22.69050949999655,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the spread for the requested dates.",
+      "seconds": 21.70896966700093,
+      "text": "range"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the roll up for this period.",
+      "seconds": 18.668968665999273,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Find the sum for this period.",
+      "seconds": 19.841259458000422,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the combined reading for the requested dates.",
+      "seconds": 20.19716845899893,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 106,
+      "output_tokens": 2,
+      "request": "Compute the weekly total.",
+      "seconds": 17.71884004199819,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Compute the weekly middle after sorting.",
+      "seconds": 18.48744408299899,
+      "text": "median"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the highest for the requested dates.",
+      "seconds": 20.64846637500159,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the cumulative reading for this period.",
+      "seconds": 18.848519917002704,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 114,
+      "output_tokens": 4,
+      "request": "Please return the peak-to-trough gap of the daily readings.",
+      "seconds": 32.33218762499746,
+      "text": "peak-to-trough"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the middle value for the requested dates.",
+      "seconds": 20.971521916999336,
+      "text": "median"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the floor of the daily readings.",
+      "seconds": 24.210302250001405,
+      "text": "floor"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the middle value of the daily readings.",
+      "seconds": 23.630876125000214,
+      "text": "median"
+    },
+    {
+      "input_tokens": 111,
+      "output_tokens": 2,
+      "request": "Please return the summation of the daily readings.",
+      "seconds": 25.65340070899765,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the central rank for this period.",
+      "seconds": 18.390276459002052,
+      "text": "median"
+    },
+    {
+      "input_tokens": 107,
+      "output_tokens": 2,
+      "request": "Compute the weekly cumulative reading.",
+      "seconds": 16.665925207998953,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Please return the ceiling of the daily readings.",
+      "seconds": 19.753745041998627,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 112,
+      "output_tokens": 2,
+      "request": "Please return the middle after sorting of the daily readings.",
+      "seconds": 16.791892375000316,
+      "text": "median"
+    },
+    {
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "request": "Report the top observation for the requested dates.",
+      "seconds": 13.337385833998269,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Report the maximum for the requested dates.",
+      "seconds": 15.354453667001508,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 108,
+      "output_tokens": 2,
+      "request": "Compute the weekly evenly shared level.",
+      "seconds": 16.25387795899951,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 109,
+      "output_tokens": 2,
+      "request": "Find the top observation for this period.",
+      "seconds": 15.693767875000049,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 121,
+      "output_tokens": 2,
+      "request": "Please give me the mean for the four days in the log. Include the dated readings with it.",
+      "seconds": 19.996237499999552,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 127,
+      "output_tokens": 2,
+      "request": "How much fell altogether from February 27 through March 2, counting leap day? Show the day-by-day figures too.",
+      "seconds": 24.615305916999205,
+      "text": "range"
+    },
+    {
+      "input_tokens": 123,
+      "output_tokens": 2,
+      "request": "For the greenhouse log I need the lowest overnight temperature we recorded in this stretch, alongside each night's reading.",
+      "seconds": 25.26965145899885,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 127,
+      "output_tokens": 2,
+      "request": "Use only April 3–8. How many degrees apart were the warmest and coolest daily highs? List the readings used.",
+      "seconds": 24.52103258400166,
+      "text": "range"
+    },
+    {
+      "input_tokens": 129,
+      "output_tokens": 2,
+      "request": "Can you put the median wind speed above the daily figures? For an even count I use the midpoint of the two central readings after sorting.",
+      "seconds": 25.393795084000885,
+      "text": "median"
+    },
+    {
+      "input_tokens": 123,
+      "output_tokens": 2,
+      "request": "I need the amount on the wettest day in this period. Please keep the daily amounts in the report.",
+      "seconds": 22.00793191699995,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 119,
+      "output_tokens": 2,
+      "request": "What did the nighttime lows average during this three-night stay? Attach the figures by date.",
+      "seconds": 23.01761175000138,
+      "text": "range"
+    },
+    {
+      "input_tokens": 122,
+      "output_tokens": 2,
+      "request": "Combine both sheets for one rainfall total covering all five dates. Keep a dated breakdown for the water ledger.",
+      "seconds": 24.808121334001044,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 121,
+      "output_tokens": 2,
+      "request": "What was the highest daytime temperature that week? Include all seven readings even if there was a tie.",
+      "seconds": 19.635007208002207,
+      "text": "maximum"
+    },
+    {
+      "input_tokens": 130,
+      "output_tokens": 2,
+      "request": "For December 29 to January 2 inclusive, list the night readings and report the middle value when the five temperatures are put in order.",
+      "seconds": 26.490221459000168,
+      "text": "median"
+    },
+    {
+      "input_tokens": 124,
+      "output_tokens": 2,
+      "request": "For these four dates, give the range in daily wind speed as a single number. Please include the underlying log.",
+      "seconds": 21.950212583000393,
+      "text": "range"
+    },
+    {
+      "input_tokens": 127,
+      "output_tokens": 2,
+      "request": "The site was wet every day. What's the least precipitation we had in a single day? Include the four figures for reference.",
+      "seconds": 24.729369249998854,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 122,
+      "output_tokens": 2,
+      "request": "Please show all three highs in date order and work out their arithmetic mean, giving each day equal weight.",
+      "seconds": 19.465425624999625,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 132,
+      "output_tokens": 2,
+      "request": "For just the week of August 2 through 8, report the median daily rainfall. Leave the dry days in the calculation and show all seven readings.",
+      "seconds": 23.973549415997695,
+      "text": "median"
+    },
+    {
+      "input_tokens": 128,
+      "output_tokens": 2,
+      "request": "Which speed would top a ranking of these daily wind readings from fastest to slowest? Give me that figure and the observations by date.",
+      "seconds": 21.900504624998575,
+      "text": "median"
+    },
+    {
+      "input_tokens": 125,
+      "output_tokens": 2,
+      "request": "The table gives one high per afternoon. Please pull out the smallest of the six and retain the dated list beneath it.",
+      "seconds": 18.11364600000161,
+      "text": "minimum"
+    },
+    {
+      "input_tokens": 124,
+      "output_tokens": 2,
+      "request": "For this three-day rain-only event, add up the daily gauge readings in millimetres and show the breakdown.",
+      "seconds": 16.659750250000798,
+      "text": "sum"
+    },
+    {
+      "input_tokens": 132,
+      "output_tokens": 2,
+      "request": "For the five nights ending March 22, subtract the coldest low from the mildest low. I also need each nightly low with its date.",
+      "seconds": 22.5928695420007,
+      "text": "range"
+    },
+    {
+      "input_tokens": 126,
+      "output_tokens": 2,
+      "request": "What's the average daily wind speed for the four days starting July 9? Print the individual readings used for the calculation.",
+      "seconds": 23.761547707999853,
+      "text": "mean"
+    },
+    {
+      "input_tokens": 137,
+      "output_tokens": 2,
+      "request": "Our irrigation log closes on the 16th. Show each day's rainfall from June 11 through June 16 inclusive and the accumulated amount over those six days.",
+      "seconds": 27.510057499999675,
+      "text": "range"
+    }
+  ],
+  "sha256": "d1fbd0dd486404dc1ba84dcdaa2ea53a7b71f183f31d474b5a011b5ea02da11c"
+}
