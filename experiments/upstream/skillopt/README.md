@@ -108,7 +108,9 @@ owners for one shard or change an assignment while its owner is running.
 A second interruption left 143 committed calls. We matched all of
 their IDs against the logs, checked SQLite integrity, saved a private
 backup and restarted the same four-way partitions for the remaining
-141 requests. The quantities for interrupted requests are unavailable.
+141 requests. A further stop after six new calls led to the same
+procedure at 149. All 135 remaining calls retained the same assignments.
+The quantities for interrupted requests are unavailable.
 They are excluded from the completed-call totals.
 
 After all shards have exited, seal the complete journal, run the original
