@@ -21,3 +21,6 @@ build/
 *.aux
 *.log
 *.out
+
+# Built release artifacts are attached separately.
+/output/

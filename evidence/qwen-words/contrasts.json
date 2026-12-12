@@ -1,0 +1,142 @@
+{
+  "fixed-probes": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -22.43,
+        40.909
+      ],
+      "delta": 9,
+      "per_100": 8.1818
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        1.042,
+        10.0
+      ],
+      "delta": 5,
+      "per_100": 5.2083
+    }
+  },
+  "fresh": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -44.86,
+        24.324
+      ],
+      "delta": -12,
+      "per_100": -10.9091
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        -49.505,
+        -12.871
+      ],
+      "delta": -30,
+      "per_100": -31.25
+    }
+  },
+  "history": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -117.949,
+        5.825
+      ],
+      "delta": -59,
+      "per_100": -53.6364
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        -39.56,
+        -1.0
+      ],
+      "delta": -19,
+      "per_100": -19.7917
+    }
+  },
+  "random": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -21.818,
+        66.364
+      ],
+      "delta": 22,
+      "per_100": 20.0
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        -4.396,
+        11.111
+      ],
+      "delta": 3,
+      "per_100": 3.125
+    }
+  },
+  "rule": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -105.085,
+        18.692
+      ],
+      "delta": -44,
+      "per_100": -40.0
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        -55.056,
+        -15.842
+      ],
+      "delta": -34,
+      "per_100": -35.4167
+    }
+  },
+  "skillopt+gepa+h2": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -44.86,
+        24.324
+      ],
+      "delta": -12,
+      "per_100": -10.9091
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        -49.505,
+        -12.871
+      ],
+      "delta": -30,
+      "per_100": -31.25
+    }
+  },
+  "unprobed": {
+    "edits_among_all": {
+      "cases": 110,
+      "ci95_per_100": [
+        -41.905,
+        25.439
+      ],
+      "delta": -10,
+      "per_100": -9.0909
+    },
+    "minimum_repairs_among_failures": {
+      "cases": 96,
+      "ci95_per_100": [
+        9.901,
+        28.421
+      ],
+      "delta": 18,
+      "per_100": 18.75
+    }
+  }
+}

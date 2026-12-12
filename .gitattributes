@@ -10,3 +10,9 @@
 *.zip binary
 *.gz binary
 *.pdf binary
+
+*.woff2 binary
+*.png binary
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf

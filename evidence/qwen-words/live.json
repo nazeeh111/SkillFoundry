@@ -1,0 +1,78 @@
+{
+  "audit": {
+    "joint_only": [
+      "dialect+glossary"
+    ],
+    "minimum": [
+      "dialect+glossary"
+    ],
+    "trials": {
+      "dialect": false,
+      "dialect+glossary": true,
+      "dialect+merge": false,
+      "dialect+window": false,
+      "glossary": false,
+      "glossary+merge": false,
+      "glossary+window": false,
+      "guide": false,
+      "guide+dialect": false,
+      "guide+glossary": false,
+      "guide+merge": false,
+      "guide+window": false,
+      "merge": false,
+      "native": false,
+      "window": false,
+      "window+merge": false
+    }
+  },
+  "input": "0fe0c193824a934716796223983703a31340d09c11611697ce5360b11907113c",
+  "key": "3ef2243f66901ae41b1fa9a68495cfa526e23bc2cc7bbedbc4b8297703e3ff46",
+  "receipt": {
+    "after": {
+      "entries": [
+        [
+          "2021-08-12",
+          "18.2"
+        ],
+        [
+          "2021-08-13",
+          "21.5"
+        ],
+        [
+          "2021-08-14",
+          "22.1"
+        ],
+        [
+          "2021-08-15",
+          "19.3"
+        ]
+      ],
+      "operation": "max",
+      "value": "22.10"
+    },
+    "before": {
+      "entries": [],
+      "operation": "max",
+      "value": null
+    },
+    "change": "dialect+glossary",
+    "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+    "probes": [
+      [
+        "window",
+        0
+      ],
+      [
+        "merge",
+        0
+      ]
+    ],
+    "symptom": "empty",
+    "usage": {
+      "calls": 1,
+      "input_tokens": 110,
+      "output_tokens": 2,
+      "seconds": 78.45416779100196
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "request": "What is the maximum reading in this report?",
+  "quantity": "temp_max",
+  "start": "2021-08-12",
+  "end": "2021-08-15",
+  "pages": [
+    "date;TMAX\n2021-08-12;18,2\n2021-08-13;21,5\n2021-08-14;22,1\n2021-08-15;19,3\n"
+  ]
+}

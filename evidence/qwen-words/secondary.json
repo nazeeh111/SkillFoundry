@@ -1,0 +1,189 @@
+{
+  "chronological": {
+    "correct": {
+      "empirical_same_queries": 81,
+      "empirical_tree": 73,
+      "positive_same_queries": 22,
+      "targeted": 91
+    },
+    "missed_minimum_to_selected": {
+      "dialect+merge -> glossary+merge": 8,
+      "guide -> glossary+window": 1,
+      "guide+glossary -> dialect+glossary": 2,
+      "window+merge -> guide+merge": 8
+    },
+    "n": 110,
+    "paired_ci": [
+      -5.405,
+      5.514
+    ],
+    "targeted_minus_expected_pp": 0.0,
+    "uniform_expected": 91.0
+  },
+  "continual": {
+    "control": {
+      "candidate": 12,
+      "gain": 0,
+      "loss": 0,
+      "previous": 12,
+      "tasks": 12
+    },
+    "earlier_replay": {
+      "candidate": 23,
+      "gain": 0,
+      "loss": 0,
+      "previous": 23,
+      "tasks": 24
+    },
+    "extra_scored": 24,
+    "gate": {
+      "candidate": 12,
+      "gain": 0,
+      "loss": 0,
+      "previous": 12,
+      "tasks": 12
+    },
+    "later_cases": {
+      "candidate": 12,
+      "gain": 0,
+      "loss": 0,
+      "previous": 12,
+      "tasks": 14
+    },
+    "new_pairs": {
+      "candidate": 40,
+      "gain": 8,
+      "loss": 0,
+      "previous": 32,
+      "tasks": 48
+    },
+    "promoted": false
+  },
+  "hard": {
+    "correct": {
+      "empirical_same_queries": 22,
+      "empirical_tree": 14,
+      "positive_same_queries": 8,
+      "targeted": 32
+    },
+    "missed_minimum_to_selected": {
+      "dialect+merge -> glossary+merge": 8,
+      "window+merge -> guide+merge": 8
+    },
+    "n": 48,
+    "paired_ci": [
+      -18.333,
+      2.083
+    ],
+    "targeted_minus_expected_pp": -7.917,
+    "uniform_expected": 35.8
+  },
+  "independent": {
+    "correct": {
+      "empirical_same_queries": 8,
+      "empirical_tree": 7,
+      "positive_same_queries": 5,
+      "targeted": 9
+    },
+    "missed_minimum_to_selected": {
+      "dialect+merge -> glossary+merge": 1,
+      "unavailable -> dialect+glossary": 6,
+      "unavailable -> glossary+window": 1,
+      "unavailable -> guide+dialect": 1,
+      "unavailable -> guide+merge": 1,
+      "window+merge -> guide+merge": 1
+    },
+    "n": 20,
+    "paired_ci": [
+      -9.0,
+      3.0
+    ],
+    "targeted_minus_expected_pp": -2.5,
+    "uniform_expected": 9.5
+  },
+  "recovery": {
+    "correct": {
+      "empirical_same_queries": 23,
+      "empirical_tree": 23,
+      "positive_same_queries": 5,
+      "targeted": 23
+    },
+    "missed_minimum_to_selected": {
+      "guide+glossary -> dialect+glossary": 1
+    },
+    "n": 24,
+    "paired_ci": [
+      -1.25,
+      15.0
+    ],
+    "targeted_minus_expected_pp": 6.667,
+    "uniform_expected": 21.4
+  },
+  "regression_gate": {
+    "correct": {
+      "empirical_same_queries": 16,
+      "empirical_tree": 16,
+      "positive_same_queries": 16,
+      "targeted": 16
+    },
+    "missed_minimum_to_selected": {},
+    "n": 16,
+    "paired_ci": [
+      0.0,
+      0.0
+    ],
+    "targeted_minus_expected_pp": 0.0,
+    "uniform_expected": 16.0
+  },
+  "retention": {
+    "correct": {
+      "empirical_same_queries": 12,
+      "empirical_tree": 12,
+      "positive_same_queries": 3,
+      "targeted": 12
+    },
+    "missed_minimum_to_selected": {
+      "guide -> glossary+window": 1,
+      "guide+glossary -> dialect+glossary": 1
+    },
+    "n": 14,
+    "paired_ci": [
+      -11.429,
+      15.0
+    ],
+    "targeted_minus_expected_pp": 1.429,
+    "uniform_expected": 11.8
+  },
+  "reuse": {
+    "correct": {
+      "empirical_same_queries": 24,
+      "empirical_tree": 24,
+      "positive_same_queries": 6,
+      "targeted": 24
+    },
+    "missed_minimum_to_selected": {},
+    "n": 24,
+    "paired_ci": [
+      2.083,
+      16.667
+    ],
+    "targeted_minus_expected_pp": 8.333,
+    "uniform_expected": 22.0
+  },
+  "transfer_gate": {
+    "correct": {
+      "empirical_same_queries": 16,
+      "empirical_tree": 16,
+      "positive_same_queries": 2,
+      "targeted": 16
+    },
+    "missed_minimum_to_selected": {},
+    "n": 16,
+    "paired_ci": [
+      0.0,
+      0.0
+    ],
+    "targeted_minus_expected_pp": 0.0,
+    "uniform_expected": 16.0
+  }
+}

@@ -21,7 +21,15 @@ Issues = "https://github.com/nazeeh111/SkillFoundry/issues"
 
 [tool.uv.build-backend]
 module-root = ""
-source-include = ["examples/*.json", "examples/*.py", "tests/*.py", "docs/*.md", "integrations/*.cpp", "integrations/codex/**"]
+source-include = [
+    "examples/*.json", "examples/*.py", "tests/*.py", "docs/*.md", "docs/*.png",
+    "integrations/*.cpp", "integrations/*.sh", "integrations/codex/**",
+    "evidence/**/*.json", "evidence/**/*.jsonl.gz",
+    "experiments/**/*.py", "experiments/**/*.md", "experiments/**/*.json",
+    "experiments/**/*.txt", "experiments/viewer/*.html", "experiments/viewer/*.js",
+    "experiments/viewer/*.css", "experiments/viewer/fonts/*.woff2",
+    "paper/*.tex", "paper/*.py", "paper/README.md", "SECURITY.md",
+]
 
 [tool.ruff]
 line-length = 100

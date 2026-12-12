@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-__SIGNATURE__'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillFoundry · Repair outcomes</title>
+<style>__FONTS__
+__CSS__</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" aria-hidden="true"><path d="M3 5h5c6 0 4 8 10 8h5M3 21h5c6 0 4-8 10-8h5" stroke="currentColor" stroke-width="2.4"/><path d="M1 3h5v4H1zm0 16h5v4H1zm19-9h5v6h-5z" fill="currentColor"/></svg> SkillFoundry</div>
+  <span id="version">Offline report</span>
+  <button id="guide" type="button">Reading guide</button>
+</div></header>
+<main class="wrap">
+  <div class="heading">
+    <div>
+      <h1>Repair outcomes</h1>
+      <p id="summary" aria-live="polite">Comparing sealed trials</p>
+    </div>
+    <div class="options">
+      <label>Planner<select id="planner"></select></label>
+      <label>Tasks<select id="subset"></select></label>
+      <label>Compare with<select id="opponent"></select></label>
+    </div>
+  </div>
+  <noscript>This offline report needs JavaScript to calculate the comparisons. The release also contains JSON ledgers.</noscript>
+  <p id="error" role="alert" hidden></p>
+  <div class="overview">
+    <section class="surface scores" aria-labelledby="outcome-title">
+      <div class="cap"><h2 id="outcome-title">Successful reports</h2><span class="muted small">Eligible tasks</span></div>
+      <div id="key" class="legend"></div>
+      <div id="plot"></div>
+      <div id="effect" class="footnote"></div>
+    </section>
+    <section class="surface breakdown" aria-labelledby="paired-title">
+      <div class="cap"><h2 id="paired-title">Paired outcomes</h2><span class="muted small" id="count"></span></div>
+      <div id="buckets"></div>
+      <button type="button" id="all" class="wide">All tasks</button>
+    </section>
+  </div>
+  <section class="surface drill" aria-labelledby="inspect-title">
+    <div class="toolbar">
+      <h2 id="inspect-title">Inspect a task</h2>
+      <div class="finder"><input type="search" id="search" placeholder="Search tasks" aria-label="Search request, field, city, date or case ID" autocomplete="off">
+      <select id="task" aria-label="Choose a report"></select>
+      <div class="steps"><button type="button" id="prev" aria-label="Previous report">←</button><span class="muted small" id="position"></span><button type="button" id="next" aria-label="Next report">→</button></div></div>
+    </div>
+    <div id="empty" hidden><p>No report matches these filters</p><button type="button" id="clear">Clear filters</button></div>
+    <div id="details">
+      <div id="request"></div>
+      <div class="casegrid">
+        <section><h3>Recorded decisions</h3><div id="decisions"></div><div id="explain"></div></section>
+        <section><h3>All 16 trials</h3><div id="matrix"></div><p class="small muted" id="legend"></p></section>
+        <section><div class="cap"><h3 id="choice">Selected report</h3><span class="small" id="verdict"></span></div><div id="report"></div></section>
+      </div>
+      <details id="sources"><summary>Source pages and diagnostic signs</summary><div id="raw"></div></details>
+    </div>
+  </section>
+  <details class="surface method"><summary id="gate"></summary><div class="prose" id="admission"></div></details>
+  <footer><span>Local snapshot · Weekly report experiment</span>
+    <details><summary>Font notices</summary><pre>__FONT_NOTICE__</pre></details>
+  </footer>
+</main>
+<dialog id="help" aria-labelledby="help-title"><div class="cap"><h2 id="help-title">Reading the trials</h2><button id="close" type="button">Close</button></div>
+  <div class="prose">
+  <p><strong>Choose a planner and a comparison.</strong> The learned policy and the selected alternative run on the same tasks. The original agent is the unchanged configuration. No policy sees a current answer key.</p>
+  <p><strong>Read the denominators.</strong> Correct reports count every task. Minimum repairs count only original failures. Pair-only repairs count original failures that require two changes. An unnecessary edit can preserve correctness and lose credit for minimality.</p>
+  <p><strong>Inspect a disagreement.</strong> The task list opens at the first disagreement when one exists. Choose an outcome group to filter it. Select a report and a cell in the trial matrix. Each cell opens the output that was actually scored. An exact result matches the statistic, every dated value and the final answer.</p>
+  <p><strong>Check the scope.</strong> The 110 chronological jobs use public weather data and constructed export changes. The 20 separately authored tasks are scored apart. Qwen's leading-letter and word settings are exploratory variations. The primary language-model comparison uses a strict letter.</p>
+  <p><strong>Read the interval.</strong> For dated jobs the comparison resamples dates 5,000 times and keeps stations on the same date together. Experimental eligibility and deployment checks appear at the bottom.</p>
+  </div>
+</dialog>
+<script type="application/octet-stream" id="dataset">__DATA__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>

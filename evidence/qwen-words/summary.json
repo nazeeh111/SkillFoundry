@@ -1,0 +1,3093 @@
+{
+  "ceiling": {
+    "all": {
+      "symptom": {
+        "conflicts": [],
+        "five": 121,
+        "indistinguishable_loss": 0,
+        "one": 100,
+        "solvable": 121,
+        "two": 114,
+        "two_probe_cost": 7,
+        "zero": 91
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 121,
+        "indistinguishable_loss": 0,
+        "one": 120,
+        "solvable": 121,
+        "two": 121,
+        "two_probe_cost": 0,
+        "zero": 111
+      }
+    },
+    "chronological": {
+      "symptom": {
+        "conflicts": [],
+        "five": 110,
+        "indistinguishable_loss": 0,
+        "one": 90,
+        "solvable": 110,
+        "two": 103,
+        "two_probe_cost": 7,
+        "zero": 82
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 110,
+        "indistinguishable_loss": 0,
+        "one": 109,
+        "solvable": 110,
+        "two": 110,
+        "two_probe_cost": 0,
+        "zero": 100
+      }
+    },
+    "hard": {
+      "symptom": {
+        "conflicts": [],
+        "five": 48,
+        "indistinguishable_loss": 0,
+        "one": 40,
+        "solvable": 48,
+        "two": 48,
+        "two_probe_cost": 0,
+        "zero": 32
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 48,
+        "indistinguishable_loss": 0,
+        "one": 48,
+        "solvable": 48,
+        "two": 48,
+        "two_probe_cost": 0,
+        "zero": 42
+      }
+    },
+    "independent": {
+      "symptom": {
+        "conflicts": [],
+        "five": 11,
+        "indistinguishable_loss": 0,
+        "one": 10,
+        "solvable": 11,
+        "two": 11,
+        "two_probe_cost": 0,
+        "zero": 9
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 11,
+        "indistinguishable_loss": 0,
+        "one": 11,
+        "solvable": 11,
+        "two": 11,
+        "two_probe_cost": 0,
+        "zero": 11
+      }
+    },
+    "recovery": {
+      "symptom": {
+        "conflicts": [],
+        "five": 24,
+        "indistinguishable_loss": 0,
+        "one": 23,
+        "solvable": 24,
+        "two": 24,
+        "two_probe_cost": 0,
+        "zero": 19
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 24,
+        "indistinguishable_loss": 0,
+        "one": 24,
+        "solvable": 24,
+        "two": 24,
+        "two_probe_cost": 0,
+        "zero": 24
+      }
+    },
+    "retention": {
+      "symptom": {
+        "conflicts": [],
+        "five": 14,
+        "indistinguishable_loss": 0,
+        "one": 13,
+        "solvable": 14,
+        "two": 14,
+        "two_probe_cost": 0,
+        "zero": 11
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 14,
+        "indistinguishable_loss": 0,
+        "one": 14,
+        "solvable": 14,
+        "two": 14,
+        "two_probe_cost": 0,
+        "zero": 14
+      }
+    },
+    "reuse": {
+      "symptom": {
+        "conflicts": [],
+        "five": 24,
+        "indistinguishable_loss": 0,
+        "one": 24,
+        "solvable": 24,
+        "two": 24,
+        "two_probe_cost": 0,
+        "zero": 20
+      },
+      "symptom_words": {
+        "conflicts": [],
+        "five": 24,
+        "indistinguishable_loss": 0,
+        "one": 24,
+        "solvable": 24,
+        "two": 24,
+        "two_probe_cost": 0,
+        "zero": 24
+      }
+    }
+  },
+  "contrasts": {
+    "all": {
+      "fixed-probes": {
+        "ci95": [
+          -0.741,
+          7.031
+        ],
+        "clusters": 106,
+        "losses": 1,
+        "n": 130,
+        "points": 3.077,
+        "wins": 5
+      },
+      "fixed-strategy": {
+        "ci95": [
+          -0.781,
+          19.38
+        ],
+        "clusters": 106,
+        "losses": 9,
+        "n": 130,
+        "points": 9.231,
+        "wins": 21
+      },
+      "fresh": {
+        "ci95": [
+          9.231,
+          25.191
+        ],
+        "clusters": 106,
+        "losses": 1,
+        "n": 130,
+        "points": 16.923,
+        "wins": 23
+      },
+      "history": {
+        "ci95": [
+          11.194,
+          29.078
+        ],
+        "clusters": 106,
+        "losses": 1,
+        "n": 130,
+        "points": 20.0,
+        "wins": 27
+      },
+      "native": {
+        "ci95": [
+          53.543,
+          72.464
+        ],
+        "clusters": 106,
+        "losses": 0,
+        "n": 130,
+        "points": 63.077,
+        "wins": 82
+      },
+      "random": {
+        "ci95": [
+          -4.545,
+          7.634
+        ],
+        "clusters": 106,
+        "losses": 7,
+        "n": 130,
+        "points": 1.538,
+        "wins": 9
+      },
+      "rule": {
+        "ci95": [
+          5.738,
+          23.81
+        ],
+        "clusters": 106,
+        "losses": 3,
+        "n": 130,
+        "points": 14.615,
+        "wins": 22
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          9.231,
+          25.191
+        ],
+        "clusters": 106,
+        "losses": 1,
+        "n": 130,
+        "points": 16.923,
+        "wins": 23
+      },
+      "targeted+h2": {
+        "ci95": [
+          46.377,
+          65.693
+        ],
+        "clusters": 106,
+        "losses": 0,
+        "n": 130,
+        "points": 56.154,
+        "wins": 73
+      },
+      "unprobed": {
+        "ci95": [
+          7.752,
+          22.137
+        ],
+        "clusters": 106,
+        "losses": 0,
+        "n": 130,
+        "points": 14.615,
+        "wins": 19
+      }
+    },
+    "chronological": {
+      "fixed-probes": {
+        "ci95": [
+          0.0,
+          8.257
+        ],
+        "clusters": 86,
+        "losses": 1,
+        "n": 110,
+        "points": 3.636,
+        "wins": 5
+      },
+      "fixed-strategy": {
+        "ci95": [
+          -0.893,
+          22.642
+        ],
+        "clusters": 86,
+        "losses": 8,
+        "n": 110,
+        "points": 10.909,
+        "wins": 20
+      },
+      "fresh": {
+        "ci95": [
+          8.654,
+          26.549
+        ],
+        "clusters": 86,
+        "losses": 1,
+        "n": 110,
+        "points": 17.273,
+        "wins": 20
+      },
+      "history": {
+        "ci95": [
+          10.185,
+          30.275
+        ],
+        "clusters": 86,
+        "losses": 1,
+        "n": 110,
+        "points": 20.0,
+        "wins": 23
+      },
+      "native": {
+        "ci95": [
+          59.459,
+          79.817
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 70.0,
+        "wins": 77
+      },
+      "random": {
+        "ci95": [
+          -5.405,
+          8.929
+        ],
+        "clusters": 86,
+        "losses": 7,
+        "n": 110,
+        "points": 1.818,
+        "wins": 9
+      },
+      "rule": {
+        "ci95": [
+          3.81,
+          23.853
+        ],
+        "clusters": 86,
+        "losses": 3,
+        "n": 110,
+        "points": 13.636,
+        "wins": 18
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          8.654,
+          26.549
+        ],
+        "clusters": 86,
+        "losses": 1,
+        "n": 110,
+        "points": 17.273,
+        "wins": 20
+      },
+      "targeted+h2": {
+        "ci95": [
+          51.429,
+          73.636
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 62.727,
+        "wins": 69
+      },
+      "unprobed": {
+        "ci95": [
+          8.411,
+          25.217
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 16.364,
+        "wins": 18
+      }
+    },
+    "hard": {
+      "fixed-probes": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 0.0,
+        "wins": 0
+      },
+      "fixed-strategy": {
+        "ci95": [
+          -20.833,
+          29.167
+        ],
+        "clusters": 24,
+        "losses": 8,
+        "n": 48,
+        "points": 4.167,
+        "wins": 10
+      },
+      "fresh": {
+        "ci95": [
+          8.333,
+          37.5
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 20.833,
+        "wins": 10
+      },
+      "history": {
+        "ci95": [
+          20.833,
+          58.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 37.5,
+        "wins": 18
+      },
+      "native": {
+        "ci95": [
+          45.833,
+          83.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 66.667,
+        "wins": 32
+      },
+      "random": {
+        "ci95": [
+          -12.5,
+          8.333
+        ],
+        "clusters": 24,
+        "losses": 4,
+        "n": 48,
+        "points": -2.083,
+        "wins": 3
+      },
+      "rule": {
+        "ci95": [
+          20.833,
+          58.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 37.5,
+        "wins": 18
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          8.333,
+          37.5
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 20.833,
+        "wins": 10
+      },
+      "targeted+h2": {
+        "ci95": [
+          29.167,
+          70.833
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 50.0,
+        "wins": 24
+      },
+      "unprobed": {
+        "ci95": [
+          4.167,
+          33.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 48,
+        "points": 16.667,
+        "wins": 8
+      }
+    },
+    "independent": {
+      "fixed-probes": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 0.0,
+        "wins": 0
+      },
+      "fixed-strategy": {
+        "ci95": [
+          -15.0,
+          15.0
+        ],
+        "clusters": 20,
+        "losses": 1,
+        "n": 20,
+        "points": 0.0,
+        "wins": 1
+      },
+      "fresh": {
+        "ci95": [
+          0.0,
+          30.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 15.0,
+        "wins": 3
+      },
+      "history": {
+        "ci95": [
+          5.0,
+          40.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 20.0,
+        "wins": 4
+      },
+      "native": {
+        "ci95": [
+          10.0,
+          45.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 25.0,
+        "wins": 5
+      },
+      "random": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 0.0,
+        "wins": 0
+      },
+      "rule": {
+        "ci95": [
+          5.0,
+          40.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 20.0,
+        "wins": 4
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          0.0,
+          30.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 15.0,
+        "wins": 3
+      },
+      "targeted+h2": {
+        "ci95": [
+          5.0,
+          40.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 20.0,
+        "wins": 4
+      },
+      "unprobed": {
+        "ci95": [
+          0.0,
+          15.0
+        ],
+        "clusters": 20,
+        "losses": 0,
+        "n": 20,
+        "points": 5.0,
+        "wins": 1
+      }
+    },
+    "recovery": {
+      "fixed-probes": {
+        "ci95": [
+          0.0,
+          26.316
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 10.526,
+        "wins": 2
+      },
+      "fixed-strategy": {
+        "ci95": [
+          5.263,
+          42.105
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 21.053,
+        "wins": 4
+      },
+      "fresh": {
+        "ci95": [
+          5.263,
+          42.105
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 21.053,
+        "wins": 4
+      },
+      "history": {
+        "ci95": [
+          0.0,
+          15.789
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 5.263,
+        "wins": 1
+      },
+      "native": {
+        "ci95": [
+          84.211,
+          100.0
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 94.737,
+        "wins": 18
+      },
+      "random": {
+        "ci95": [
+          -10.526,
+          21.053
+        ],
+        "clusters": 19,
+        "losses": 1,
+        "n": 19,
+        "points": 5.263,
+        "wins": 2
+      },
+      "rule": {
+        "ci95": [
+          -15.789,
+          0.0
+        ],
+        "clusters": 19,
+        "losses": 1,
+        "n": 19,
+        "points": -5.263,
+        "wins": 0
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          5.263,
+          42.105
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 21.053,
+        "wins": 4
+      },
+      "targeted+h2": {
+        "ci95": [
+          84.211,
+          100.0
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 94.737,
+        "wins": 18
+      },
+      "unprobed": {
+        "ci95": [
+          5.263,
+          42.105
+        ],
+        "clusters": 19,
+        "losses": 0,
+        "n": 19,
+        "points": 21.053,
+        "wins": 4
+      }
+    },
+    "retention": {
+      "fixed-probes": {
+        "ci95": [
+          -21.429,
+          21.429
+        ],
+        "clusters": 14,
+        "losses": 1,
+        "n": 14,
+        "points": 0.0,
+        "wins": 1
+      },
+      "fixed-strategy": {
+        "ci95": [
+          0.0,
+          35.714
+        ],
+        "clusters": 14,
+        "losses": 0,
+        "n": 14,
+        "points": 14.286,
+        "wins": 2
+      },
+      "fresh": {
+        "ci95": [
+          -14.286,
+          28.571
+        ],
+        "clusters": 14,
+        "losses": 1,
+        "n": 14,
+        "points": 7.143,
+        "wins": 2
+      },
+      "history": {
+        "ci95": [
+          -14.286,
+          28.571
+        ],
+        "clusters": 14,
+        "losses": 1,
+        "n": 14,
+        "points": 7.143,
+        "wins": 2
+      },
+      "native": {
+        "ci95": [
+          35.714,
+          85.714
+        ],
+        "clusters": 14,
+        "losses": 0,
+        "n": 14,
+        "points": 64.286,
+        "wins": 9
+      },
+      "random": {
+        "ci95": [
+          -28.571,
+          28.571
+        ],
+        "clusters": 14,
+        "losses": 2,
+        "n": 14,
+        "points": 0.0,
+        "wins": 2
+      },
+      "rule": {
+        "ci95": [
+          -35.714,
+          0.0
+        ],
+        "clusters": 14,
+        "losses": 2,
+        "n": 14,
+        "points": -14.286,
+        "wins": 0
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          -14.286,
+          28.571
+        ],
+        "clusters": 14,
+        "losses": 1,
+        "n": 14,
+        "points": 7.143,
+        "wins": 2
+      },
+      "targeted+h2": {
+        "ci95": [
+          35.714,
+          85.714
+        ],
+        "clusters": 14,
+        "losses": 0,
+        "n": 14,
+        "points": 64.286,
+        "wins": 9
+      },
+      "unprobed": {
+        "ci95": [
+          0.0,
+          35.714
+        ],
+        "clusters": 14,
+        "losses": 0,
+        "n": 14,
+        "points": 14.286,
+        "wins": 2
+      }
+    },
+    "reuse": {
+      "fixed-probes": {
+        "ci95": [
+          0.0,
+          20.833
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 8.333,
+        "wins": 2
+      },
+      "fixed-strategy": {
+        "ci95": [
+          4.167,
+          33.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 16.667,
+        "wins": 4
+      },
+      "fresh": {
+        "ci95": [
+          4.167,
+          33.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 16.667,
+        "wins": 4
+      },
+      "history": {
+        "ci95": [
+          0.0,
+          20.833
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 8.333,
+        "wins": 2
+      },
+      "native": {
+        "ci95": [
+          58.333,
+          91.667
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 75.0,
+        "wins": 18
+      },
+      "random": {
+        "ci95": [
+          0.0,
+          20.833
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 8.333,
+        "wins": 2
+      },
+      "rule": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 0.0,
+        "wins": 0
+      },
+      "skillopt+gepa+h2": {
+        "ci95": [
+          4.167,
+          33.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 16.667,
+        "wins": 4
+      },
+      "targeted+h2": {
+        "ci95": [
+          58.333,
+          91.667
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 75.0,
+        "wins": 18
+      },
+      "unprobed": {
+        "ci95": [
+          4.167,
+          33.333
+        ],
+        "clusters": 24,
+        "losses": 0,
+        "n": 24,
+        "points": 16.667,
+        "wins": 4
+      }
+    }
+  },
+  "draws": 5000,
+  "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+  "replay": {
+    "unchanged": 24
+  },
+  "scores": {
+    "all": {
+      "fixed-probes": {
+        "cell_edits": 112,
+        "changes": 260,
+        "correct": 96,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 25,
+        "lost": 0,
+        "minimal_repairs": 25,
+        "n": 130,
+        "probes": 260,
+        "repaired": 78,
+        "routes": 302,
+        "tokens": 34240,
+        "unsolvable": 9
+      },
+      "fixed-strategy": {
+        "cell_edits": 125,
+        "changes": 127,
+        "correct": 88,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 18,
+        "lost": 0,
+        "minimal_repairs": 70,
+        "n": 130,
+        "probes": 260,
+        "repaired": 70,
+        "routes": 258,
+        "tokens": 29218,
+        "unsolvable": 9
+      },
+      "fresh": {
+        "cell_edits": 144,
+        "changes": 116,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 9,
+        "lost": 0,
+        "minimal_repairs": 60,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 279,
+        "tokens": 31563,
+        "unsolvable": 9
+      },
+      "gepa": {
+        "cell_edits": 180,
+        "changes": 160,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 32,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 269,
+        "tokens": 30446,
+        "unsolvable": 9
+      },
+      "gepa+h2": {
+        "cell_edits": 144,
+        "changes": 116,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 9,
+        "lost": 0,
+        "minimal_repairs": 60,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 279,
+        "tokens": 31563,
+        "unsolvable": 9
+      },
+      "gepa+skillopt": {
+        "cell_edits": 258,
+        "changes": 126,
+        "correct": 79,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 45,
+        "n": 130,
+        "probes": 260,
+        "repaired": 61,
+        "routes": 274,
+        "tokens": 31001,
+        "unsolvable": 9
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 144,
+        "changes": 116,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 9,
+        "lost": 0,
+        "minimal_repairs": 60,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 279,
+        "tokens": 31563,
+        "unsolvable": 9
+      },
+      "history": {
+        "cell_edits": 191,
+        "changes": 133,
+        "correct": 74,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 5,
+        "lost": 0,
+        "minimal_repairs": 48,
+        "n": 130,
+        "probes": 260,
+        "repaired": 56,
+        "routes": 282,
+        "tokens": 31941,
+        "unsolvable": 9
+      },
+      "native": {
+        "cell_edits": 708,
+        "changes": 0,
+        "correct": 18,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 130,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 130,
+        "tokens": 14745,
+        "unsolvable": 9
+      },
+      "random": {
+        "cell_edits": 96,
+        "changes": 260,
+        "correct": 98,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 27,
+        "lost": 0,
+        "minimal_repairs": 27,
+        "n": 130,
+        "probes": 260,
+        "repaired": 80,
+        "routes": 305,
+        "tokens": 34503,
+        "unsolvable": 9
+      },
+      "rule": {
+        "cell_edits": 177,
+        "changes": 122,
+        "correct": 81,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 12,
+        "lost": 0,
+        "minimal_repairs": 63,
+        "n": 130,
+        "probes": 260,
+        "repaired": 63,
+        "routes": 294,
+        "tokens": 33242,
+        "unsolvable": 9
+      },
+      "shuffled": {
+        "cell_edits": 100,
+        "changes": 260,
+        "correct": 92,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 23,
+        "lost": 0,
+        "minimal_repairs": 23,
+        "n": 130,
+        "probes": 260,
+        "repaired": 74,
+        "routes": 327,
+        "tokens": 37108,
+        "unsolvable": 9
+      },
+      "skillopt": {
+        "cell_edits": 258,
+        "changes": 126,
+        "correct": 79,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 45,
+        "n": 130,
+        "probes": 260,
+        "repaired": 61,
+        "routes": 274,
+        "tokens": 31001,
+        "unsolvable": 9
+      },
+      "skillopt+gepa": {
+        "cell_edits": 180,
+        "changes": 160,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 32,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 269,
+        "tokens": 30446,
+        "unsolvable": 9
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 144,
+        "changes": 116,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 9,
+        "lost": 0,
+        "minimal_repairs": 60,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 279,
+        "tokens": 31563,
+        "unsolvable": 9
+      },
+      "skillopt+h2": {
+        "cell_edits": 144,
+        "changes": 116,
+        "correct": 78,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 9,
+        "lost": 0,
+        "minimal_repairs": 60,
+        "n": 130,
+        "probes": 260,
+        "repaired": 60,
+        "routes": 279,
+        "tokens": 31563,
+        "unsolvable": 9
+      },
+      "targeted": {
+        "cell_edits": 122,
+        "changes": 260,
+        "correct": 100,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 30,
+        "lost": 0,
+        "minimal_repairs": 30,
+        "n": 130,
+        "probes": 260,
+        "repaired": 82,
+        "routes": 260,
+        "tokens": 29466,
+        "unsolvable": 9
+      },
+      "targeted+h2": {
+        "cell_edits": 636,
+        "changes": 39,
+        "correct": 27,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 9,
+        "lost": 0,
+        "minimal_repairs": 9,
+        "n": 130,
+        "probes": 260,
+        "repaired": 9,
+        "routes": 159,
+        "tokens": 18016,
+        "unsolvable": 9
+      },
+      "unprobed": {
+        "cell_edits": 134,
+        "changes": 260,
+        "correct": 81,
+        "failed_natively": 112,
+        "joint_only": 50,
+        "joint_repaired": 11,
+        "lost": 0,
+        "minimal_repairs": 11,
+        "n": 130,
+        "probes": 0,
+        "repaired": 63,
+        "routes": 260,
+        "tokens": 29466,
+        "unsolvable": 9
+      }
+    },
+    "chronological": {
+      "fixed-probes": {
+        "cell_edits": 74,
+        "changes": 220,
+        "correct": 87,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 23,
+        "lost": 0,
+        "minimal_repairs": 23,
+        "n": 110,
+        "probes": 220,
+        "repaired": 73,
+        "routes": 254,
+        "tokens": 28102,
+        "unsolvable": 0
+      },
+      "fixed-strategy": {
+        "cell_edits": 84,
+        "changes": 111,
+        "correct": 79,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 16,
+        "lost": 0,
+        "minimal_repairs": 65,
+        "n": 110,
+        "probes": 220,
+        "repaired": 65,
+        "routes": 220,
+        "tokens": 24352,
+        "unsolvable": 0
+      },
+      "fresh": {
+        "cell_edits": 95,
+        "changes": 104,
+        "correct": 72,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 58,
+        "n": 110,
+        "probes": 220,
+        "repaired": 58,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "gepa": {
+        "cell_edits": 133,
+        "changes": 142,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 32,
+        "n": 110,
+        "probes": 220,
+        "repaired": 59,
+        "routes": 231,
+        "tokens": 25570,
+        "unsolvable": 0
+      },
+      "gepa+h2": {
+        "cell_edits": 95,
+        "changes": 104,
+        "correct": 72,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 58,
+        "n": 110,
+        "probes": 220,
+        "repaired": 58,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "gepa+skillopt": {
+        "cell_edits": 208,
+        "changes": 111,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 43,
+        "n": 110,
+        "probes": 220,
+        "repaired": 59,
+        "routes": 234,
+        "tokens": 25883,
+        "unsolvable": 0
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 95,
+        "changes": 104,
+        "correct": 72,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 58,
+        "n": 110,
+        "probes": 220,
+        "repaired": 58,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "history": {
+        "cell_edits": 142,
+        "changes": 116,
+        "correct": 69,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 5,
+        "lost": 0,
+        "minimal_repairs": 47,
+        "n": 110,
+        "probes": 220,
+        "repaired": 55,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "native": {
+        "cell_edits": 631,
+        "changes": 0,
+        "correct": 14,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 110,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 110,
+        "tokens": 12186,
+        "unsolvable": 0
+      },
+      "random": {
+        "cell_edits": 61,
+        "changes": 220,
+        "correct": 89,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 25,
+        "lost": 0,
+        "minimal_repairs": 25,
+        "n": 110,
+        "probes": 220,
+        "repaired": 75,
+        "routes": 261,
+        "tokens": 28881,
+        "unsolvable": 0
+      },
+      "rule": {
+        "cell_edits": 127,
+        "changes": 108,
+        "correct": 76,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 12,
+        "lost": 0,
+        "minimal_repairs": 62,
+        "n": 110,
+        "probes": 220,
+        "repaired": 62,
+        "routes": 253,
+        "tokens": 27989,
+        "unsolvable": 0
+      },
+      "shuffled": {
+        "cell_edits": 64,
+        "changes": 220,
+        "correct": 83,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 21,
+        "lost": 0,
+        "minimal_repairs": 21,
+        "n": 110,
+        "probes": 220,
+        "repaired": 69,
+        "routes": 274,
+        "tokens": 30327,
+        "unsolvable": 0
+      },
+      "skillopt": {
+        "cell_edits": 208,
+        "changes": 111,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 43,
+        "n": 110,
+        "probes": 220,
+        "repaired": 59,
+        "routes": 234,
+        "tokens": 25883,
+        "unsolvable": 0
+      },
+      "skillopt+gepa": {
+        "cell_edits": 133,
+        "changes": 142,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 32,
+        "n": 110,
+        "probes": 220,
+        "repaired": 59,
+        "routes": 231,
+        "tokens": 25570,
+        "unsolvable": 0
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 95,
+        "changes": 104,
+        "correct": 72,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 58,
+        "n": 110,
+        "probes": 220,
+        "repaired": 58,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "skillopt+h2": {
+        "cell_edits": 95,
+        "changes": 104,
+        "correct": 72,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 58,
+        "n": 110,
+        "probes": 220,
+        "repaired": 58,
+        "routes": 240,
+        "tokens": 26562,
+        "unsolvable": 0
+      },
+      "targeted": {
+        "cell_edits": 83,
+        "changes": 220,
+        "correct": 91,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 28,
+        "lost": 0,
+        "minimal_repairs": 28,
+        "n": 110,
+        "probes": 220,
+        "repaired": 77,
+        "routes": 220,
+        "tokens": 24348,
+        "unsolvable": 0
+      },
+      "targeted+h2": {
+        "cell_edits": 567,
+        "changes": 34,
+        "correct": 22,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 110,
+        "probes": 220,
+        "repaired": 8,
+        "routes": 136,
+        "tokens": 15067,
+        "unsolvable": 0
+      },
+      "unprobed": {
+        "cell_edits": 93,
+        "changes": 220,
+        "correct": 73,
+        "failed_natively": 96,
+        "joint_only": 46,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 10,
+        "n": 110,
+        "probes": 0,
+        "repaired": 59,
+        "routes": 220,
+        "tokens": 24348,
+        "unsolvable": 0
+      }
+    },
+    "hard": {
+      "fixed-probes": {
+        "cell_edits": 48,
+        "changes": 96,
+        "correct": 32,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 18,
+        "lost": 0,
+        "minimal_repairs": 18,
+        "n": 48,
+        "probes": 96,
+        "repaired": 32,
+        "routes": 104,
+        "tokens": 11510,
+        "unsolvable": 0
+      },
+      "fixed-strategy": {
+        "cell_edits": 50,
+        "changes": 64,
+        "correct": 30,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 16,
+        "lost": 0,
+        "minimal_repairs": 30,
+        "n": 48,
+        "probes": 96,
+        "repaired": 30,
+        "routes": 96,
+        "tokens": 10632,
+        "unsolvable": 0
+      },
+      "fresh": {
+        "cell_edits": 63,
+        "changes": 56,
+        "correct": 22,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 22,
+        "n": 48,
+        "probes": 96,
+        "repaired": 22,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "gepa": {
+        "cell_edits": 127,
+        "changes": 64,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 6,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 96,
+        "tokens": 10638,
+        "unsolvable": 0
+      },
+      "gepa+h2": {
+        "cell_edits": 63,
+        "changes": 56,
+        "correct": 22,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 22,
+        "n": 48,
+        "probes": 96,
+        "repaired": 22,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "gepa+skillopt": {
+        "cell_edits": 202,
+        "changes": 46,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 6,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 94,
+        "tokens": 10400,
+        "unsolvable": 0
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 63,
+        "changes": 56,
+        "correct": 22,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 22,
+        "n": 48,
+        "probes": 96,
+        "repaired": 22,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "history": {
+        "cell_edits": 127,
+        "changes": 56,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 12,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "native": {
+        "cell_edits": 328,
+        "changes": 0,
+        "correct": 0,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 48,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 48,
+        "tokens": 5316,
+        "unsolvable": 0
+      },
+      "random": {
+        "cell_edits": 38,
+        "changes": 96,
+        "correct": 33,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 19,
+        "lost": 0,
+        "minimal_repairs": 19,
+        "n": 48,
+        "probes": 96,
+        "repaired": 33,
+        "routes": 111,
+        "tokens": 12293,
+        "unsolvable": 0
+      },
+      "rule": {
+        "cell_edits": 127,
+        "changes": 48,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 112,
+        "tokens": 12400,
+        "unsolvable": 0
+      },
+      "shuffled": {
+        "cell_edits": 50,
+        "changes": 96,
+        "correct": 30,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 16,
+        "lost": 0,
+        "minimal_repairs": 16,
+        "n": 48,
+        "probes": 96,
+        "repaired": 30,
+        "routes": 112,
+        "tokens": 12392,
+        "unsolvable": 0
+      },
+      "skillopt": {
+        "cell_edits": 202,
+        "changes": 46,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 6,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 94,
+        "tokens": 10400,
+        "unsolvable": 0
+      },
+      "skillopt+gepa": {
+        "cell_edits": 127,
+        "changes": 64,
+        "correct": 14,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 6,
+        "n": 48,
+        "probes": 96,
+        "repaired": 14,
+        "routes": 96,
+        "tokens": 10638,
+        "unsolvable": 0
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 63,
+        "changes": 56,
+        "correct": 22,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 22,
+        "n": 48,
+        "probes": 96,
+        "repaired": 22,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "skillopt+h2": {
+        "cell_edits": 63,
+        "changes": 56,
+        "correct": 22,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 22,
+        "n": 48,
+        "probes": 96,
+        "repaired": 22,
+        "routes": 104,
+        "tokens": 11518,
+        "unsolvable": 0
+      },
+      "targeted": {
+        "cell_edits": 77,
+        "changes": 96,
+        "correct": 32,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 18,
+        "lost": 0,
+        "minimal_repairs": 18,
+        "n": 48,
+        "probes": 96,
+        "repaired": 32,
+        "routes": 96,
+        "tokens": 10624,
+        "unsolvable": 0
+      },
+      "targeted+h2": {
+        "cell_edits": 264,
+        "changes": 24,
+        "correct": 8,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 8,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 48,
+        "probes": 96,
+        "repaired": 8,
+        "routes": 64,
+        "tokens": 7090,
+        "unsolvable": 0
+      },
+      "unprobed": {
+        "cell_edits": 59,
+        "changes": 96,
+        "correct": 24,
+        "failed_natively": 48,
+        "joint_only": 34,
+        "joint_repaired": 10,
+        "lost": 0,
+        "minimal_repairs": 10,
+        "n": 48,
+        "probes": 0,
+        "repaired": 24,
+        "routes": 96,
+        "tokens": 10624,
+        "unsolvable": 0
+      }
+    },
+    "independent": {
+      "fixed-probes": {
+        "cell_edits": 38,
+        "changes": 40,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 48,
+        "tokens": 6138,
+        "unsolvable": 9
+      },
+      "fixed-strategy": {
+        "cell_edits": 41,
+        "changes": 16,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 5,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 38,
+        "tokens": 4866,
+        "unsolvable": 9
+      },
+      "fresh": {
+        "cell_edits": 49,
+        "changes": 12,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 39,
+        "tokens": 5001,
+        "unsolvable": 9
+      },
+      "gepa": {
+        "cell_edits": 47,
+        "changes": 18,
+        "correct": 5,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 20,
+        "probes": 40,
+        "repaired": 1,
+        "routes": 38,
+        "tokens": 4876,
+        "unsolvable": 9
+      },
+      "gepa+h2": {
+        "cell_edits": 49,
+        "changes": 12,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 39,
+        "tokens": 5001,
+        "unsolvable": 9
+      },
+      "gepa+skillopt": {
+        "cell_edits": 50,
+        "changes": 15,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 49,
+        "changes": 12,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 39,
+        "tokens": 5001,
+        "unsolvable": 9
+      },
+      "history": {
+        "cell_edits": 49,
+        "changes": 17,
+        "correct": 5,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 20,
+        "probes": 40,
+        "repaired": 1,
+        "routes": 42,
+        "tokens": 5379,
+        "unsolvable": 9
+      },
+      "native": {
+        "cell_edits": 77,
+        "changes": 0,
+        "correct": 4,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 20,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 20,
+        "tokens": 2559,
+        "unsolvable": 9
+      },
+      "random": {
+        "cell_edits": 35,
+        "changes": 40,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 44,
+        "tokens": 5622,
+        "unsolvable": 9
+      },
+      "rule": {
+        "cell_edits": 50,
+        "changes": 14,
+        "correct": 5,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 20,
+        "probes": 40,
+        "repaired": 1,
+        "routes": 41,
+        "tokens": 5253,
+        "unsolvable": 9
+      },
+      "shuffled": {
+        "cell_edits": 36,
+        "changes": 40,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 53,
+        "tokens": 6781,
+        "unsolvable": 9
+      },
+      "skillopt": {
+        "cell_edits": 50,
+        "changes": 15,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      },
+      "skillopt+gepa": {
+        "cell_edits": 47,
+        "changes": 18,
+        "correct": 5,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 20,
+        "probes": 40,
+        "repaired": 1,
+        "routes": 38,
+        "tokens": 4876,
+        "unsolvable": 9
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 49,
+        "changes": 12,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 39,
+        "tokens": 5001,
+        "unsolvable": 9
+      },
+      "skillopt+h2": {
+        "cell_edits": 49,
+        "changes": 12,
+        "correct": 6,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 2,
+        "routes": 39,
+        "tokens": 5001,
+        "unsolvable": 9
+      },
+      "targeted": {
+        "cell_edits": 39,
+        "changes": 40,
+        "correct": 9,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 20,
+        "probes": 40,
+        "repaired": 5,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      },
+      "targeted+h2": {
+        "cell_edits": 69,
+        "changes": 5,
+        "correct": 5,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 20,
+        "probes": 40,
+        "repaired": 1,
+        "routes": 23,
+        "tokens": 2949,
+        "unsolvable": 9
+      },
+      "unprobed": {
+        "cell_edits": 41,
+        "changes": 40,
+        "correct": 8,
+        "failed_natively": 16,
+        "joint_only": 4,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 20,
+        "probes": 0,
+        "repaired": 4,
+        "routes": 40,
+        "tokens": 5118,
+        "unsolvable": 9
+      }
+    },
+    "recovery": {
+      "fixed-probes": {
+        "cell_edits": 11,
+        "changes": 48,
+        "correct": 21,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 24,
+        "probes": 48,
+        "repaired": 16,
+        "routes": 58,
+        "tokens": 6408,
+        "unsolvable": 0
+      },
+      "fixed-strategy": {
+        "cell_edits": 14,
+        "changes": 19,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 49,
+        "tokens": 5413,
+        "unsolvable": 0
+      },
+      "fresh": {
+        "cell_edits": 14,
+        "changes": 19,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "gepa": {
+        "cell_edits": 2,
+        "changes": 31,
+        "correct": 23,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 11,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "gepa+h2": {
+        "cell_edits": 14,
+        "changes": 19,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "gepa+skillopt": {
+        "cell_edits": 2,
+        "changes": 26,
+        "correct": 23,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 15,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 55,
+        "tokens": 6075,
+        "unsolvable": 0
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 14,
+        "changes": 19,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "history": {
+        "cell_edits": 3,
+        "changes": 27,
+        "correct": 22,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 3,
+        "lost": 0,
+        "minimal_repairs": 13,
+        "n": 24,
+        "probes": 48,
+        "repaired": 17,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "native": {
+        "cell_edits": 119,
+        "changes": 0,
+        "correct": 5,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 24,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 24,
+        "tokens": 2654,
+        "unsolvable": 0
+      },
+      "random": {
+        "cell_edits": 6,
+        "changes": 48,
+        "correct": 22,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 3,
+        "lost": 0,
+        "minimal_repairs": 3,
+        "n": 24,
+        "probes": 48,
+        "repaired": 17,
+        "routes": 60,
+        "tokens": 6620,
+        "unsolvable": 0
+      },
+      "rule": {
+        "cell_edits": 0,
+        "changes": 24,
+        "correct": 24,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 5,
+        "lost": 0,
+        "minimal_repairs": 19,
+        "n": 24,
+        "probes": 48,
+        "repaired": 19,
+        "routes": 55,
+        "tokens": 6073,
+        "unsolvable": 0
+      },
+      "shuffled": {
+        "cell_edits": 7,
+        "changes": 48,
+        "correct": 20,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 24,
+        "probes": 48,
+        "repaired": 15,
+        "routes": 63,
+        "tokens": 6958,
+        "unsolvable": 0
+      },
+      "skillopt": {
+        "cell_edits": 2,
+        "changes": 26,
+        "correct": 23,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 15,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 55,
+        "tokens": 6075,
+        "unsolvable": 0
+      },
+      "skillopt+gepa": {
+        "cell_edits": 2,
+        "changes": 31,
+        "correct": 23,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 11,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 14,
+        "changes": 19,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "skillopt+h2": {
+        "cell_edits": 14,
+        "changes": 19,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 53,
+        "tokens": 5856,
+        "unsolvable": 0
+      },
+      "targeted": {
+        "cell_edits": 2,
+        "changes": 48,
+        "correct": 23,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 4,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 48,
+        "tokens": 5302,
+        "unsolvable": 0
+      },
+      "targeted+h2": {
+        "cell_edits": 119,
+        "changes": 4,
+        "correct": 5,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 24,
+        "probes": 48,
+        "repaired": 0,
+        "routes": 28,
+        "tokens": 3094,
+        "unsolvable": 0
+      },
+      "unprobed": {
+        "cell_edits": 14,
+        "changes": 48,
+        "correct": 19,
+        "failed_natively": 19,
+        "joint_only": 5,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 24,
+        "probes": 0,
+        "repaired": 14,
+        "routes": 48,
+        "tokens": 5302,
+        "unsolvable": 0
+      }
+    },
+    "retention": {
+      "fixed-probes": {
+        "cell_edits": 5,
+        "changes": 28,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 34,
+        "tokens": 3790,
+        "unsolvable": 0
+      },
+      "fixed-strategy": {
+        "cell_edits": 8,
+        "changes": 10,
+        "correct": 10,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 7,
+        "n": 14,
+        "probes": 28,
+        "repaired": 7,
+        "routes": 27,
+        "tokens": 3013,
+        "unsolvable": 0
+      },
+      "fresh": {
+        "cell_edits": 6,
+        "changes": 11,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "gepa": {
+        "cell_edits": 4,
+        "changes": 17,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 5,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 30,
+        "tokens": 3345,
+        "unsolvable": 0
+      },
+      "gepa+h2": {
+        "cell_edits": 6,
+        "changes": 11,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "gepa+skillopt": {
+        "cell_edits": 4,
+        "changes": 14,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 7,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 6,
+        "changes": 11,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "history": {
+        "cell_edits": 6,
+        "changes": 12,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 7,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "native": {
+        "cell_edits": 68,
+        "changes": 0,
+        "correct": 3,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 14,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 14,
+        "tokens": 1566,
+        "unsolvable": 0
+      },
+      "random": {
+        "cell_edits": 4,
+        "changes": 28,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 35,
+        "tokens": 3905,
+        "unsolvable": 0
+      },
+      "rule": {
+        "cell_edits": 0,
+        "changes": 14,
+        "correct": 14,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 3,
+        "lost": 0,
+        "minimal_repairs": 11,
+        "n": 14,
+        "probes": 28,
+        "repaired": 11,
+        "routes": 32,
+        "tokens": 3569,
+        "unsolvable": 0
+      },
+      "shuffled": {
+        "cell_edits": 5,
+        "changes": 28,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 1,
+        "lost": 0,
+        "minimal_repairs": 1,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 36,
+        "tokens": 4022,
+        "unsolvable": 0
+      },
+      "skillopt": {
+        "cell_edits": 4,
+        "changes": 14,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 7,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "skillopt+gepa": {
+        "cell_edits": 4,
+        "changes": 17,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 5,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 30,
+        "tokens": 3345,
+        "unsolvable": 0
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 6,
+        "changes": 11,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "skillopt+h2": {
+        "cell_edits": 6,
+        "changes": 11,
+        "correct": 11,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 8,
+        "n": 14,
+        "probes": 28,
+        "repaired": 8,
+        "routes": 31,
+        "tokens": 3457,
+        "unsolvable": 0
+      },
+      "targeted": {
+        "cell_edits": 4,
+        "changes": 28,
+        "correct": 12,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 14,
+        "probes": 28,
+        "repaired": 9,
+        "routes": 28,
+        "tokens": 3130,
+        "unsolvable": 0
+      },
+      "targeted+h2": {
+        "cell_edits": 68,
+        "changes": 2,
+        "correct": 3,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 14,
+        "probes": 28,
+        "repaired": 0,
+        "routes": 16,
+        "tokens": 1792,
+        "unsolvable": 0
+      },
+      "unprobed": {
+        "cell_edits": 8,
+        "changes": 28,
+        "correct": 10,
+        "failed_natively": 11,
+        "joint_only": 3,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 14,
+        "probes": 0,
+        "repaired": 7,
+        "routes": 28,
+        "tokens": 3130,
+        "unsolvable": 0
+      }
+    },
+    "reuse": {
+      "fixed-probes": {
+        "cell_edits": 10,
+        "changes": 48,
+        "correct": 22,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 24,
+        "probes": 48,
+        "repaired": 16,
+        "routes": 58,
+        "tokens": 6394,
+        "unsolvable": 0
+      },
+      "fixed-strategy": {
+        "cell_edits": 12,
+        "changes": 18,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 48,
+        "tokens": 5294,
+        "unsolvable": 0
+      },
+      "fresh": {
+        "cell_edits": 12,
+        "changes": 18,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "gepa": {
+        "cell_edits": 0,
+        "changes": 30,
+        "correct": 24,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 10,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "gepa+h2": {
+        "cell_edits": 12,
+        "changes": 18,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "gepa+skillopt": {
+        "cell_edits": 0,
+        "changes": 25,
+        "correct": 24,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 15,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 54,
+        "tokens": 5951,
+        "unsolvable": 0
+      },
+      "gepa+skillopt+h2": {
+        "cell_edits": 12,
+        "changes": 18,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "history": {
+        "cell_edits": 6,
+        "changes": 21,
+        "correct": 22,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 15,
+        "n": 24,
+        "probes": 48,
+        "repaired": 16,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "native": {
+        "cell_edits": 116,
+        "changes": 0,
+        "correct": 6,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 24,
+        "probes": 0,
+        "repaired": 0,
+        "routes": 24,
+        "tokens": 2650,
+        "unsolvable": 0
+      },
+      "random": {
+        "cell_edits": 13,
+        "changes": 48,
+        "correct": 22,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 24,
+        "probes": 48,
+        "repaired": 16,
+        "routes": 55,
+        "tokens": 6063,
+        "unsolvable": 0
+      },
+      "rule": {
+        "cell_edits": 0,
+        "changes": 22,
+        "correct": 24,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 18,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 54,
+        "tokens": 5947,
+        "unsolvable": 0
+      },
+      "shuffled": {
+        "cell_edits": 2,
+        "changes": 48,
+        "correct": 22,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 2,
+        "lost": 0,
+        "minimal_repairs": 2,
+        "n": 24,
+        "probes": 48,
+        "repaired": 16,
+        "routes": 63,
+        "tokens": 6955,
+        "unsolvable": 0
+      },
+      "skillopt": {
+        "cell_edits": 0,
+        "changes": 25,
+        "correct": 24,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 15,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 54,
+        "tokens": 5951,
+        "unsolvable": 0
+      },
+      "skillopt+gepa": {
+        "cell_edits": 0,
+        "changes": 30,
+        "correct": 24,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 10,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "skillopt+gepa+h2": {
+        "cell_edits": 12,
+        "changes": 18,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "skillopt+h2": {
+        "cell_edits": 12,
+        "changes": 18,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 14,
+        "n": 24,
+        "probes": 48,
+        "repaired": 14,
+        "routes": 52,
+        "tokens": 5731,
+        "unsolvable": 0
+      },
+      "targeted": {
+        "cell_edits": 0,
+        "changes": 48,
+        "correct": 24,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 4,
+        "lost": 0,
+        "minimal_repairs": 4,
+        "n": 24,
+        "probes": 48,
+        "repaired": 18,
+        "routes": 48,
+        "tokens": 5292,
+        "unsolvable": 0
+      },
+      "targeted+h2": {
+        "cell_edits": 116,
+        "changes": 4,
+        "correct": 6,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 24,
+        "probes": 48,
+        "repaired": 0,
+        "routes": 28,
+        "tokens": 3091,
+        "unsolvable": 0
+      },
+      "unprobed": {
+        "cell_edits": 12,
+        "changes": 48,
+        "correct": 20,
+        "failed_natively": 18,
+        "joint_only": 4,
+        "joint_repaired": 0,
+        "lost": 0,
+        "minimal_repairs": 0,
+        "n": 24,
+        "probes": 0,
+        "repaired": 14,
+        "routes": 48,
+        "tokens": 5292,
+        "unsolvable": 0
+      }
+    }
+  }
+}

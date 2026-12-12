@@ -15,6 +15,7 @@ from .router import Compact
 from .suite import SPLITS, cases, trial_reports
 from .upgrade import panel_retirement, retirement
 from .wire import loads
+from .words import QwenWords
 
 
 def _read(path):
@@ -33,6 +34,11 @@ def _parser():
     p.add_argument(
         "--state", type=Path, default=Path(".skillfoundry"), help="project-local state directory"
     )
+    p.add_argument(
+        "--word-table",
+        type=Path,
+        help="use the verified Qwen word recording with its own state directory",
+    )
     cmd = p.add_subparsers(dest="action", required=True)
     cmd.add_parser("replay", help="replay a failure, smallest repair, and unfamiliar report")
     train = cmd.add_parser("train", help="start or resume public calibration")
@@ -43,8 +49,13 @@ def _parser():
     verify = cmd.add_parser("verify", help="re-execute calibration and check an optional export")
     verify.add_argument("--export", type=Path)
     cmd.add_parser("rollback", help="disable a package and its consumers").add_argument("package")
-    cmd.add_parser("run", help="run one job without learning").add_argument("job", type=Path)
-    cmd.add_parser("upgrade", help="test single and joint retirement on compact v2")
+    execute = cmd.add_parser("run", help="run one job without learning")
+    execute.add_argument("job", type=Path)
+    execute.add_argument(
+        "--binary", type=Path, help="trusted local GGUF worker for a fresh Qwen job"
+    )
+    execute.add_argument("--weights", type=Path, help="Qwen3 0.6B weights for this worker")
+    cmd.add_parser("upgrade", help="test replacement with compact v2 or the supplied Qwen planner")
     cmd.add_parser("request", help="prepare a minimal planner handoff").add_argument(
         "job", type=Path
     )
@@ -118,6 +129,15 @@ def main(argv=None):
     args = _parser().parse_args(argv)
     action = args.action
     try:
+        if args.word_table and action in ("panel", "request", "trial", "replay"):
+            raise ValueError("--word-table applies to library operations, run and upgrade")
+        planner = QwenWords(args.word_table) if args.word_table else None
+        if (
+            action == "run"
+            and (args.binary or args.weights)
+            and not (args.binary and args.weights and planner)
+        ):
+            raise ValueError("live execution requires --word-table, --binary and --weights")
         if action == "panel":
             from .panel import command
 
@@ -138,9 +158,11 @@ def main(argv=None):
         elif action == "trial":
             result = _trial(args)
         elif action == "upgrade":
-            result = retirement(tuple(c for s in SPLITS for c in cases(s)), Compact(), Compact(2))
+            result = retirement(
+                tuple(c for s in SPLITS for c in cases(s)), Compact(), planner or Compact(2)
+            )
         else:
-            with Library(args.state) as lib:
+            with Library(args.state, planner=planner) as lib:
                 if action == "replay":
                     result = replay(lib)
                 elif action == "train":
@@ -156,7 +178,13 @@ def main(argv=None):
                 elif action == "rollback":
                     result = {"disabled": lib.rollback(args.package)}
                 elif action == "run":
-                    result = lib.run(Job.load(_read(args.job)))
+                    job = Job.load(_read(args.job))
+                    lib.selector()  # Fail before starting the worker for inactive deployments.
+                    if args.binary:
+                        with planner.live(args.binary, args.weights) as usage:
+                            result = {**lib.run(job), "usage": usage, "model": planner.model_id}
+                    else:
+                        result = lib.run(job)
         print(json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2))
         return int(action == "replay" and not result["pass"])
     except (OSError, ValueError, KeyError, sqlite3.Error, TypeError, RuntimeError) as error:

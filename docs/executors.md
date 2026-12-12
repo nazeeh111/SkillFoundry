@@ -106,3 +106,68 @@ One frozen request identifies a mean, and the dialect reader repairs the
 missing rows. To repeat it with the worker, use the earlier GGUF command
 with `evidence/gguf/request.json` and `evidence/gguf/key.json`. These are
 functional examples. They were excluded from the comparative results.
+
+## Use a learned policy with live Qwen requests
+
+The primary letter experiment failed a component gate. A separate
+[one-word protocol](format-plan.md) passed the selector check and all five
+component checks. It includes one example per operation. The published
+recording fixes calibration for this protocol. It contains public prompt
+responses and timing only. Keep this library separate from the compact run.
+
+```sh
+record=evidence/qwen-words/responses.json
+state=work/word-library
+python3 -m skillfoundry --state "$state" --word-table "$record" train --limit 3
+python3 -m skillfoundry --state "$state" --word-table "$record" train
+python3 -m skillfoundry --state "$state" --word-table "$record" verify \
+  --export evidence/qwen-words/packages.json
+```
+
+No worker is needed for those commands or for the recorded workflow
+comparison below. The recording is content-pinned and cannot be swapped
+for the primary experiment or a different model.
+
+```sh
+python3 -m skillfoundry --word-table "$record" upgrade
+```
+
+Build the worker as above to ask a new question with the checked policy.
+Pass both the worker and the weight file explicitly. The planner sends
+only the request text, even on a miss. It keeps the responses in memory
+for the current job and uses no remote fallback. The live mode recomputes
+the requested answer even for a known question. The offline mode rejects
+unseen text.
+
+```sh
+python3 -m skillfoundry --state "$state" --word-table "$record" run \
+  examples/word-report.json --binary work/bin/sf-gguf --weights "$WEIGHTS"
+```
+
+The [saved live trial](../evidence/qwen-words/live.json) started with an
+empty report. The two questions ruled out a lookback row and a new page.
+The learned policy proposed dialect detection plus the glossary. Both
+were necessary for a maximum of 22.10. The [answer key](../examples/word-key.json)
+was opened after inference. This example was outside the scored cohorts.
+
+```python
+import json
+from pathlib import Path
+import os
+from skillfoundry import Job, Library, QwenWords
+
+binary, weights = "work/bin/sf-gguf", os.environ["WEIGHTS"]
+planner = QwenWords("evidence/qwen-words/responses.json")
+job = Job.load(json.loads(Path("examples/word-report.json").read_text()))
+with Library("work/word-library", planner=planner) as library:
+    library.train()
+    library.verify()
+    with planner.live(binary, weights) as usage:
+        result = library.run(job)
+    print(result["after"], usage)
+```
+
+One live context is for one job. Use separate contexts for further jobs.
+For an active deployment, roll back with the same state and table, for
+example `python3 -m skillfoundry --state "$state" --word-table "$record" rollback dialect`.
+Reopening that library keeps the selector disabled.

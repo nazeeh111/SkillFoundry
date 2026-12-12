@@ -1,0 +1,454 @@
+{
+  "dialect": {
+    "applies_to": "Daily decimal CSV exports, ISO dates, reviewed station fields",
+    "checks": {
+      "accepted": true,
+      "command": "skillfoundry verify",
+      "decisions": "503c7cc6b69401894d5e199c5f1dc7fe1488734fdcc1993c16bf67b68ca2993f",
+      "regression": {
+        "baseline": 16,
+        "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": []
+      },
+      "transfer": {
+        "baseline": 2,
+        "digest": "3082a0e2722ebe0486f171ec9fcd74ad7a08359e69cebf16691d4d8b6bb15ea4",
+        "losses": [],
+        "passed": 5,
+        "total": 16,
+        "wins": [
+          "seattle-2013-06-03",
+          "seattle-2013-06-19",
+          "seattle-2013-08-30"
+        ]
+      }
+    },
+    "dependencies": [],
+    "description": "Detect semicolon or tab separators and normalize decimal commas.",
+    "kind": "tool",
+    "name": "dialect",
+    "payload": {
+      "action": "dialect"
+    },
+    "provenance": {
+      "experience": "8fa64a6aca5ece7902c979e8f2fb49b721aba769e9cdb8e00949a58d3e8c1a07",
+      "gate_inputs": "d0023d897c4572e0ff0fe3216e69d999ee96924ba646526c5b6a87205f679d80",
+      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+      "protocol": "weekly-report/1",
+      "seed": 17,
+      "source": "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
+    },
+    "rollback": [
+      "skillfoundry",
+      "rollback",
+      "dialect"
+    ],
+    "scope": "weekly-report/1",
+    "sha256": "08a2671bbd14479ecc916a969912583f34a0e9259fe90fa91ace25766061cf87",
+    "version": "0.1.0"
+  },
+  "glossary": {
+    "applies_to": "Daily decimal CSV exports, ISO dates, reviewed station fields",
+    "checks": {
+      "accepted": true,
+      "command": "skillfoundry verify",
+      "decisions": "938e188ec91d298076c650199e12c4506065dd92dcde8e3166ac943309dba369",
+      "regression": {
+        "baseline": 16,
+        "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": []
+      },
+      "transfer": {
+        "baseline": 2,
+        "digest": "82d2e4dfa5b823bd9a4b988fb4973a19ff4095e187e87fe6a4b42a87b4a949e1",
+        "losses": [],
+        "passed": 5,
+        "total": 16,
+        "wins": [
+          "seattle-2013-07-29",
+          "seattle-2013-08-06",
+          "seattle-2013-08-22"
+        ]
+      }
+    },
+    "dependencies": [],
+    "description": "Consult the station code dictionary for absent column names.",
+    "kind": "memory",
+    "name": "glossary",
+    "payload": {
+      "action": "glossary"
+    },
+    "provenance": {
+      "experience": "8fa64a6aca5ece7902c979e8f2fb49b721aba769e9cdb8e00949a58d3e8c1a07",
+      "gate_inputs": "d0023d897c4572e0ff0fe3216e69d999ee96924ba646526c5b6a87205f679d80",
+      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+      "protocol": "weekly-report/1",
+      "seed": 17,
+      "source": "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
+    },
+    "rollback": [
+      "skillfoundry",
+      "rollback",
+      "glossary"
+    ],
+    "scope": "weekly-report/1",
+    "sha256": "f6baa50fbfda5a012ae6cb4ec15279ec226f945913e7e59b70d798e2896403eb",
+    "version": "0.1.0"
+  },
+  "guide": {
+    "applies_to": "Daily decimal CSV exports, ISO dates, reviewed station fields",
+    "checks": {
+      "accepted": true,
+      "command": "skillfoundry verify",
+      "decisions": "5dd78b14f768a10a73d6939add17bf6931df07992829a4bd4dd305f8b4de83fe",
+      "regression": {
+        "baseline": 16,
+        "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": []
+      },
+      "transfer": {
+        "baseline": 2,
+        "digest": "fff1ff7357cb260b077481d5871f18c016bff1b635f49fbeeea0d623e9f316c5",
+        "losses": [],
+        "passed": 4,
+        "total": 16,
+        "wins": [
+          "seattle-2013-06-11",
+          "seattle-2013-07-13"
+        ]
+      }
+    },
+    "dependencies": [],
+    "description": "Rewrite idioms for the statistic planner using the weekly report guide.",
+    "kind": "skill",
+    "name": "guide",
+    "payload": {
+      "action": "guide"
+    },
+    "provenance": {
+      "experience": "8fa64a6aca5ece7902c979e8f2fb49b721aba769e9cdb8e00949a58d3e8c1a07",
+      "gate_inputs": "d0023d897c4572e0ff0fe3216e69d999ee96924ba646526c5b6a87205f679d80",
+      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+      "protocol": "weekly-report/1",
+      "seed": 17,
+      "source": "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
+    },
+    "rollback": [
+      "skillfoundry",
+      "rollback",
+      "guide"
+    ],
+    "scope": "weekly-report/1",
+    "sha256": "110a5d6f4b5361fa4c787890e1b33fb2bd23c2c7832a154d8226c2dc93567091",
+    "version": "0.1.0"
+  },
+  "merge": {
+    "applies_to": "Daily decimal CSV exports, ISO dates, reviewed station fields",
+    "checks": {
+      "accepted": true,
+      "command": "skillfoundry verify",
+      "decisions": "38fb71a6c9179e813a8b9d816705af7f3d1dbe32ebc0a6b2ac487c2dce839950",
+      "regression": {
+        "baseline": 16,
+        "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": []
+      },
+      "transfer": {
+        "baseline": 2,
+        "digest": "42face4b7cb0eb9579c62b13ffba2b76c6548064090925add80730bded89d016",
+        "losses": [],
+        "passed": 5,
+        "total": 16,
+        "wins": [
+          "seattle-2013-06-27",
+          "seattle-2013-07-05",
+          "seattle-2013-10-01"
+        ]
+      }
+    },
+    "dependencies": [],
+    "description": "Read every export in order and keep the last value per date.",
+    "kind": "orchestration",
+    "name": "merge",
+    "payload": {
+      "action": "merge"
+    },
+    "provenance": {
+      "experience": "8fa64a6aca5ece7902c979e8f2fb49b721aba769e9cdb8e00949a58d3e8c1a07",
+      "gate_inputs": "d0023d897c4572e0ff0fe3216e69d999ee96924ba646526c5b6a87205f679d80",
+      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+      "protocol": "weekly-report/1",
+      "seed": 17,
+      "source": "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
+    },
+    "rollback": [
+      "skillfoundry",
+      "rollback",
+      "merge"
+    ],
+    "scope": "weekly-report/1",
+    "sha256": "e5389e85fa041ac3928d5b35b71e5ca2df1fa7d5f58f40ef6c1068e85661e3c6",
+    "version": "0.1.0"
+  },
+  "selector": {
+    "applies_to": "Daily decimal CSV exports, ISO dates, reviewed station fields",
+    "checks": {
+      "accepted": true,
+      "blocked_by": [],
+      "command": "skillfoundry verify",
+      "decisions": "becfaa7d9dbc6fee2d7f667ed766bde142f93e58d648db0739c2a145d882f5be",
+      "regression": {
+        "baseline": 16,
+        "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": []
+      },
+      "transfer": {
+        "baseline": 2,
+        "digest": "7a570ae0b744818f33dca737e1afea7df5cae38db6f4010039ffe504eb31879f",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": [
+          "seattle-2013-06-03",
+          "seattle-2013-06-11",
+          "seattle-2013-06-19",
+          "seattle-2013-06-27",
+          "seattle-2013-07-05",
+          "seattle-2013-07-13",
+          "seattle-2013-07-21",
+          "seattle-2013-07-29",
+          "seattle-2013-08-06",
+          "seattle-2013-08-22",
+          "seattle-2013-08-30",
+          "seattle-2013-09-07",
+          "seattle-2013-09-15",
+          "seattle-2013-10-01"
+        ]
+      }
+    },
+    "dependencies": [
+      "guide",
+      "dialect",
+      "glossary",
+      "window",
+      "merge"
+    ],
+    "description": "Select queries and changes with the validated diagnostic policy.",
+    "kind": "strategy",
+    "name": "selector",
+    "payload": {
+      "menu": [
+        "native",
+        "guide",
+        "dialect",
+        "glossary",
+        "window",
+        "merge",
+        "guide+dialect",
+        "guide+glossary",
+        "guide+window",
+        "guide+merge",
+        "dialect+glossary",
+        "dialect+window",
+        "dialect+merge",
+        "glossary+window",
+        "glossary+merge",
+        "window+merge"
+      ],
+      "priors": {
+        "*": {
+          "dialect": 0.22,
+          "glossary": 0.3,
+          "guide": 0.1,
+          "merge": 0.28,
+          "window": 0.22
+        },
+        "complete": {
+          "dialect": 0.08333333333333333,
+          "glossary": 0.08333333333333333,
+          "guide": 0.4166666666666667,
+          "merge": 0.08333333333333333,
+          "window": 0.08333333333333333
+        },
+        "empty": {
+          "dialect": 0.4230769230769231,
+          "glossary": 0.5769230769230769,
+          "guide": 0.038461538461538464,
+          "merge": 0.19230769230769232,
+          "window": 0.23076923076923078
+        },
+        "long": {
+          "dialect": 0.14285714285714285,
+          "glossary": 0.14285714285714285,
+          "guide": 0.14285714285714285,
+          "merge": 0.14285714285714285,
+          "window": 0.8571428571428571
+        },
+        "short": {
+          "dialect": 0.09090909090909091,
+          "glossary": 0.09090909090909091,
+          "guide": 0.09090909090909091,
+          "merge": 0.9090909090909091,
+          "window": 0.09090909090909091
+        }
+      },
+      "signs_if_absent_present": {
+        "dialect": [
+          [
+            0.024390243902439025,
+            0.9512195121951219,
+            0.024390243902439025
+          ],
+          [
+            0.07692307692307693,
+            0.07692307692307693,
+            0.8461538461538461
+          ]
+        ],
+        "glossary": [
+          [
+            0.02702702702702703,
+            0.9459459459459459,
+            0.02702702702702703
+          ],
+          [
+            0.058823529411764705,
+            0.058823529411764705,
+            0.8823529411764706
+          ]
+        ],
+        "guide": [
+          [
+            0.02127659574468085,
+            0.9574468085106383,
+            0.02127659574468085
+          ],
+          [
+            0.14285714285714285,
+            0.14285714285714285,
+            0.7142857142857143
+          ]
+        ],
+        "merge": [
+          [
+            0.02631578947368421,
+            0.9473684210526315,
+            0.02631578947368421
+          ],
+          [
+            0.0625,
+            0.0625,
+            0.875
+          ]
+        ],
+        "window": [
+          [
+            0.024390243902439025,
+            0.9512195121951219,
+            0.024390243902439025
+          ],
+          [
+            0.07692307692307693,
+            0.07692307692307693,
+            0.8461538461538461
+          ]
+        ]
+      },
+      "solvable": 48,
+      "strategy": {
+        "acquisition": "value",
+        "exact": 0.0,
+        "prior": 1.0
+      },
+      "unsolved": 0
+    },
+    "provenance": {
+      "experience": "8fa64a6aca5ece7902c979e8f2fb49b721aba769e9cdb8e00949a58d3e8c1a07",
+      "gate_inputs": "d0023d897c4572e0ff0fe3216e69d999ee96924ba646526c5b6a87205f679d80",
+      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+      "protocol": "weekly-report/1",
+      "seed": 17,
+      "source": "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
+    },
+    "rollback": [
+      "skillfoundry",
+      "rollback",
+      "selector"
+    ],
+    "scope": "weekly-report/1",
+    "sha256": "c90087f8d3d8c52d10d4802ab1e02b0e80b48dbf19ef5771c842deb6a33e07db",
+    "version": "0.1.0"
+  },
+  "window": {
+    "applies_to": "Daily decimal CSV exports, ISO dates, reviewed station fields",
+    "checks": {
+      "accepted": true,
+      "command": "skillfoundry verify",
+      "decisions": "f8283305f6651479c76b1830b88861bf37a470925457c74e31f0c1f85bb63972",
+      "regression": {
+        "baseline": 16,
+        "digest": "9010037429e9fe4ec0248ebfb2ce3756511a4fbdd1d6cfe54d4f616134932767",
+        "losses": [],
+        "passed": 16,
+        "total": 16,
+        "wins": []
+      },
+      "transfer": {
+        "baseline": 2,
+        "digest": "aca6f519488b944ae649dbad83afb105a865c2de36bcc1a5583cfaeb59a69e08",
+        "losses": [],
+        "passed": 5,
+        "total": 16,
+        "wins": [
+          "seattle-2013-07-21",
+          "seattle-2013-09-07",
+          "seattle-2013-09-15"
+        ]
+      }
+    },
+    "dependencies": [],
+    "description": "Limit dated rows to the inclusive requested interval.",
+    "kind": "context",
+    "name": "window",
+    "payload": {
+      "action": "window"
+    },
+    "provenance": {
+      "experience": "8fa64a6aca5ece7902c979e8f2fb49b721aba769e9cdb8e00949a58d3e8c1a07",
+      "gate_inputs": "d0023d897c4572e0ff0fe3216e69d999ee96924ba646526c5b6a87205f679d80",
+      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "model": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa/words-acde8a18c3df138d3a197a38e66895678ee2076cb2678b8ed4ee301af4d12d54",
+      "protocol": "weekly-report/1",
+      "seed": 17,
+      "source": "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
+    },
+    "rollback": [
+      "skillfoundry",
+      "rollback",
+      "window"
+    ],
+    "scope": "weekly-report/1",
+    "sha256": "5637ce08efe84267488ee72dbf209ec23f95027edd5bf772f3c0e687196cd595",
+    "version": "0.1.0"
+  }
+}

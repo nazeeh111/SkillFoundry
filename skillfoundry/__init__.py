@@ -9,6 +9,7 @@ from .router import ChatPlanner, Compact
 from .suite import certify
 from .trials import collect
 from .upgrade import panel_retirement, retirement
+from .words import QwenWords
 
 __all__ = [
     "ChatPlanner",
@@ -17,6 +18,7 @@ __all__ = [
     "Library",
     "Panel",
     "PanelStore",
+    "QwenWords",
     "Record",
     "Report",
     "Selector",

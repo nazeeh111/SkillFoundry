@@ -231,3 +231,46 @@ python3 -B -u -m experiments.formats generate \
 Pass `--limit 3` to checkpoint the first three, then repeat without the
 limit. The word experiment reuses only the system instructions between
 requests. Each row includes logical input length even on a cache hit.
+
+Replay the word condition and the 32-seed compact sensitivity check with
+
+```sh
+python3 -B -m experiments.reproduce qwen-words
+python3 -B -m experiments.seeds --limit 1
+python3 -B -m experiments.seeds
+cmp work/seeds/summary.json evidence/seeds/summary.json
+```
+
+The seed runner first reconstructs seed 17 and checks 142 gate and
+evaluation assignments for each of five policies against the main
+record. Its journal then checkpoints each new seed before and after
+grading. The [released series](../evidence/seeds/summary.json) contains
+every seed, eligibility, pre-score digest and count. The calendar is
+shared across all runs. Derivations and limitations are in the
+[analysis notes](analysis.md).
+
+The [additional Qwen export](../evidence/qwen-words/packages.json) has a
+separate CLI verification and a [live inference example](executors.md#use-a-learned-policy-with-live-qwen-requests).
+Only the one-word and compact selectors passed their full dependency
+checks. A successful trial by a quarantined policy does not activate it.
+
+## Explore the evidence offline
+
+```sh
+python3 -B -m experiments.inspector --out work/viewer/skillfoundry.html
+```
+
+Open the resulting local HTML file in a recent browser with gzip stream
+support. It embeds its observations, reports and [font notices](../experiments/viewer/fonts/README.md).
+It makes no network requests. Select a planner, a task block and a control.
+The outcome groups filter the reports. The first disagreement opens
+automatically. In the trial matrix, the diagonal holds single changes
+and each cell below it tests a pair. Choose a cell to compare the exact
+output with its independent reference. The disclosure below shows the
+public CSV pages and every sign from the post-score audit.
+
+To test the controls, add `--self-test --out work/viewer/check.html`
+and open the new file. A successful check reports the count in the header
+and console after exercising the four planners, 18 comparisons, all
+16 interventions, task filters, empty search, paging and reading guide.
+The self-test uses trusted local test code and the same public data.
