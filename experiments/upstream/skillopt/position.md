@@ -68,4 +68,8 @@ The first command refuses a missing receipt and reads no benchmark
 answer key. The last compares the current journal with the saved
 commitment and writes `work/skillopt/position.json`. A journal includes
 measured times. Fresh calls have their own commitment even if the
-predicted labels match. The analysis needs no new inference.
+predicted labels match. The analysis needs no new inference. For an offline check, the public
+report includes frequencies of the shuffled answer positions across all
+125 keys. Together with each prediction histogram and observed number
+correct they determine the entire permutation calculation. There are no
+per-task records, key sequences, prompts or model answers in these data.

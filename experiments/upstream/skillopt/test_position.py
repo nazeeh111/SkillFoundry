@@ -81,3 +81,58 @@ class PositionTests(unittest.TestCase):
                     )
                 with self.assertRaisesRegex(ValueError, "changed the sealed journal"):
                     seal(work)
+
+
+class PublicSummaryTests(unittest.TestCase):
+    def test_margins_are_sufficient(self):
+        from . import audit, stats
+
+        grades = stats.paired([(1, 1), (0, 1), (1, 0), (0, 0)])
+        detail = {
+            "test_tasks": 4,
+            "key_position_counts": {"A": 2, "B": 1, "D": 1},
+            "transitions": {
+                "same_valid": 1,
+                "became_valid": 1,
+                "became_invalid": 1,
+                "both_invalid": 1,
+            },
+            "by_condition": {
+                "no_skill": describe(list("A-B-"), list("AABD")),
+                "checkpoint": describe(list("AA--"), list("AABD")),
+            },
+        }
+        checks = {
+            arm: {
+                "final_tag": 0,
+                "invalid_native_labels": 2,
+                "final_tag_correct": 0,
+                "at_token_cap": 0,
+            }
+            for arm in ("no_skill", "checkpoint")
+        }
+        audit.verify_position(detail, grades, checks)
+        detail["by_condition"]["no_skill"]["at_least_observed"] = 0
+        with self.assertRaisesRegex(ValueError, "diagnostic"):
+            audit.verify_position(detail, grades, checks)
+        with self.assertRaisesRegex(ValueError, "impossible"):
+            audit.position.reference(list("AAAA"), list("ABCD"), 2)
+
+    def test_costs_bind_both_arms(self):
+        from .audit import verify_campaign
+
+        closure = {"calls": 2, "records_sha256": "receipt"}
+        timing = {"calls": 1, "seconds": 3.01, "input_tokens": 50, "output_tokens": 4}
+        shard = {k: [timing.copy()] for k in ("no_skill", "checkpoint")}
+        phase = {"calls": 2, "streams_per_condition": 1, "completed": shard}
+        campaign = {
+            "records_sha256": "receipt",
+            "counted_calls": 2,
+            "all_earlier_receipts_unchanged": True,
+            "stages": [phase],
+        }
+        totals = {k: timing for k in shard}
+        verify_campaign(campaign, totals, closure)
+        shard["no_skill"][0]["input_tokens"] += 1
+        with self.assertRaisesRegex(ValueError, "wrong per-condition"):
+            verify_campaign(campaign, totals, closure)

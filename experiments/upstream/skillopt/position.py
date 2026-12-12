@@ -52,8 +52,15 @@ def distribution(answers: list[str], truth: list[str]) -> list[int]:
 
 
 def describe(answers, truth):
-    law = distribution(answers, truth)
     observed = sum(x == y for x, y in zip(answers, truth, strict=True))
+    return reference(answers, truth, observed)
+
+
+def reference(answers, truth, observed):
+    """Recompute the null law from unordered counts and the reported number correct."""
+    law = distribution(answers, truth)
+    if type(observed) is not int or not 0 <= observed < len(law) or not law[observed]:
+        raise ValueError("impossible hit count for these margins")
     size = sum(law)
 
     def quantile(j):
@@ -170,6 +177,7 @@ def analyze(closure, calls, report):
     return {
         "closure": closure,
         "test_tasks": len(truth),
+        "key_position_counts": dict(sorted(Counter(truth).items())),
         "by_condition": {k: describe(v, truth) for k, v in answers.items()},
         "transitions": dict(sorted(transitions.items())),
     }
