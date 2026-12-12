@@ -1,0 +1,256 @@
+{
+  "human_test_records_with_version": 0,
+  "measured_test_jobs_without_any_maximum_score": 11,
+  "models": {
+    "claude_opus_4_5_inspect": {
+      "continuous": {
+        "delta": 0.00099038,
+        "keep_mean": 0.82764067,
+        "tree_mean": 0.82863105
+      },
+      "decisions_sha256": "af71d518c3beea4dcda66c0b1c6f1e5fa90b3c1ccc204026977ec4ccda656218",
+      "full_credit": {
+        "completion_gain": {
+          "families": 35,
+          "percentile_95": [
+            -0.00574713,
+            0.0
+          ],
+          "rate": -0.0018315,
+          "tasks": 91
+        },
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0,
+          "tasks": 59
+        },
+        "minutes_weighted": {
+          "keep": 2963.5345,
+          "longest": 2963.5345,
+          "matched_random": 2963.5345,
+          "oracle": 2795.004,
+          "replace": 2963.5345,
+          "tree": 2963.5345
+        },
+        "successes": {
+          "keep": 58.25,
+          "longest": 58.08333333,
+          "matched_random": 58.25,
+          "oracle": 59.33333333,
+          "replace": 58.25,
+          "tree": 58.08333333
+        },
+        "unresolved_timed": {
+          "keep": 15.5,
+          "longest": 15.5,
+          "matched_random": 15.5,
+          "oracle": 14.66666667,
+          "replace": 15.5,
+          "tree": 15.5
+        }
+      },
+      "threshold_0.99": {
+        "gain_pp": 0.09157509,
+        "weighted_minutes": 121.064
+      },
+      "threshold_and_full_credit": {
+        "binary_0_full_0": 76,
+        "binary_1_full_0": 55,
+        "binary_1_full_1": 233
+      }
+    },
+    "gemini_3_pro": {
+      "continuous": {
+        "delta": -0.00205841,
+        "keep_mean": 0.81840323,
+        "tree_mean": 0.81634482
+      },
+      "decisions_sha256": "e3e3eaf381cfce4734dd818ef92ce100969bab6fd5ff49933859b1bb1dfcbefc",
+      "full_credit": {
+        "completion_gain": {
+          "families": 35,
+          "percentile_95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0,
+          "tasks": 91
+        },
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0,
+          "tasks": 59
+        },
+        "minutes_weighted": {
+          "keep": 2900.72775,
+          "longest": 2900.72775,
+          "matched_random": 2900.72775,
+          "oracle": 2812.37416667,
+          "replace": 2900.72775,
+          "tree": 2900.72775
+        },
+        "successes": {
+          "keep": 58.25,
+          "longest": 58.25,
+          "matched_random": 58.25,
+          "oracle": 60.16666667,
+          "replace": 58.25,
+          "tree": 58.25
+        },
+        "unresolved_timed": {
+          "keep": 15.25,
+          "longest": 15.25,
+          "matched_random": 15.25,
+          "oracle": 14.16666667,
+          "replace": 15.25,
+          "tree": 15.25
+        }
+      },
+      "threshold_0.99": {
+        "gain_pp": 0.18315018,
+        "weighted_minutes": 41.30566667
+      },
+      "threshold_and_full_credit": {
+        "binary_0_full_0": 85,
+        "binary_1_full_0": 46,
+        "binary_1_full_1": 233
+      }
+    },
+    "gpt_4o_inspect": {
+      "continuous": {
+        "delta": 0.01652966,
+        "keep_mean": 0.27647933,
+        "tree_mean": 0.293009
+      },
+      "decisions_sha256": "83e3751055bf5ee7cae3825109efd295a99da9169364e0aaa645b307e1aba4e6",
+      "full_credit": {
+        "completion_gain": {
+          "families": 35,
+          "percentile_95": [
+            0.0047619,
+            0.03252033
+          ],
+          "rate": 0.01739927,
+          "tasks": 91
+        },
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            -0.00303379,
+            0.01581327
+          ],
+          "rate": 0.00377148,
+          "tasks": 59
+        },
+        "minutes_weighted": {
+          "keep": 3984.6955,
+          "longest": 3986.714,
+          "matched_random": 3984.6955,
+          "oracle": 3831.27716667,
+          "replace": 3984.6955,
+          "tree": 3968.09925
+        },
+        "successes": {
+          "keep": 23.25,
+          "longest": 23.16666667,
+          "matched_random": 23.25,
+          "oracle": 30.66666667,
+          "replace": 23.25,
+          "tree": 24.83333333
+        },
+        "unresolved_timed": {
+          "keep": 40.75,
+          "longest": 40.91666667,
+          "matched_random": 40.75,
+          "oracle": 34.66666667,
+          "replace": 40.75,
+          "tree": 39.58333333
+        }
+      },
+      "threshold_0.99": {
+        "gain_pp": 1.73992674,
+        "weighted_minutes": 16.59625
+      },
+      "threshold_and_full_credit": {
+        "binary_0_full_0": 270,
+        "binary_1_full_0": 1,
+        "binary_1_full_1": 93
+      }
+    },
+    "o1_inspect": {
+      "continuous": {
+        "delta": 0.00159273,
+        "keep_mean": 0.5859998,
+        "tree_mean": 0.58759253
+      },
+      "decisions_sha256": "ba1aea34ddc1b1e8f17f6dc805242d2083af848272be2d317c09cbfe4209ad0a",
+      "full_credit": {
+        "completion_gain": {
+          "families": 35,
+          "percentile_95": [
+            -0.01020408,
+            0.01754386
+          ],
+          "rate": 0.00274725,
+          "tasks": 91
+        },
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            -0.02039891,
+            0.05526718
+          ],
+          "rate": 0.01214201,
+          "tasks": 59
+        },
+        "minutes_weighted": {
+          "keep": 3378.316,
+          "longest": 3393.73608333,
+          "matched_random": 3378.316,
+          "oracle": 3117.24966667,
+          "replace": 3378.316,
+          "tree": 3324.88558333
+        },
+        "successes": {
+          "keep": 45.0,
+          "longest": 44.66666667,
+          "matched_random": 45.0,
+          "oracle": 49.16666667,
+          "replace": 45.0,
+          "tree": 45.25
+        },
+        "unresolved_timed": {
+          "keep": 23.75,
+          "longest": 24.08333333,
+          "matched_random": 23.75,
+          "oracle": 19.83333333,
+          "replace": 23.75,
+          "tree": 23.5
+        }
+      },
+      "threshold_0.99": {
+        "gain_pp": 0.27472527,
+        "weighted_minutes": 53.43041667
+      },
+      "threshold_and_full_credit": {
+        "binary_0_full_0": 158,
+        "binary_1_full_0": 26,
+        "binary_1_full_1": 180
+      }
+    }
+  },
+  "original_commitment": "488cead5a06d75d3f899ae91845c3b09da0a9d01c8fa7582904d96ecceaa5531",
+  "source": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd",
+  "test_tasks_with_different_versions_across_models": 4,
+  "timed_positive_human_successes": 216,
+  "timed_positive_human_successes_below_one": 19,
+  "timed_tasks_with_different_versions_across_models": 0
+}

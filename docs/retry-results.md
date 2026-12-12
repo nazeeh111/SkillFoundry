@@ -93,13 +93,47 @@ the primary results. It uses the same split and changes no primary choice.
 The apparent winner changes with the available measurements. No policy
 from this experiment has a deployment gate or a release manifest.
 
+## What an archived success means
+
+The primary outcome is METR's `score_binarized`. Some HCAST tasks
+have a [task-specific success threshold on a continuous score](https://arxiv.org/abs/2503.17354v1).
+A passing run need not receive the maximum score. The following
+[additional check](../evidence/human/credit.json) holds all policy
+decisions fixed, including the training cutoffs and the answers replaced.
+The test runs contain 128 binary successes below 1 out of 867 binary
+successes. The last column reports the change in the mean continuous
+score on a scale from 0 to 1.
+
+| Model setting | Below 1 among binary successes | Binary gain, pp | Gain at 0.99, pp | Gain at 1, pp | Continuous change |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Claude Opus 4.5 | 55 / 288 | +0.09 | +0.09 | −0.18 | +0.0010 |
+| Gemini 3 Pro | 46 / 279 | −0.09 | +0.18 | 0.00 | −0.0021 |
+| GPT-4o | 1 / 94 | +1.65 | +1.74 | +1.74 | +0.0165 |
+| o1 | 26 / 206 | +0.18 | +0.27 | +0.27 | +0.0016 |
+
+At exactly 1, the weighted changes for Claude and Gemini become zero.
+At 0.99 they remain 121.06 and 41.31 minutes. The GPT-4o and o1 changes
+remain 16.60 and 53.43 minutes at both alternative thresholds. These
+checks reuse the published weights. The weights do not estimate time
+to attain a score of 1. Among all human and agent runs in this extract,
+11 of the 59 timed test tasks have no score of 1. Of 216 positive-duration
+human successes on the timed test jobs, 19 also scored below 1.
+
+Four held-out tasks have different task versions across model settings.
+None is in the timed subgroup. Within a model and task, all four runs
+have the same recorded version and scaffold. Human-run versions are
+absent. Task IDs link work across these sources, without confirming
+identical versions for the human and agent implementations.
+
 ## Reproduce
 
 ```sh
-python3 -B -m unittest experiments.test_retry -v
+python3 -B -m unittest experiments.test_retry experiments.test_credit -v
 python3 -B -m experiments.retry --fetch --seal-only
 python3 -B -m experiments.retry
 python3 -B -m experiments.elapsed
+python3 -B -m experiments.credit
+cmp work/human/credit.json evidence/human/credit.json
 cmp work/human/retry.json evidence/human/retry.json
 cmp work/human/elapsed.json evidence/human/elapsed.json
 ```
