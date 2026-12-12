@@ -133,6 +133,7 @@ run locally, together with discrepancies and unavailable original runs.
 - [Harness²](experiments/upstream/harness2/README.md) covers scheduler behavior, task discovery and routing.
 - [DSPy and GEPA](experiments/upstream/gepa/README.md) cover recorded optimizations and published result tables.
 - [Software routing](evidence/software/workload.json) uses 500 archived issues and independent human estimates of implementation difficulty. Actual human review time was not measured. The [coverage analysis](docs/software-sensitivity.md) tests four missing records.
+- [Retry decisions](docs/retry-results.md) use 2,512 archived attempts across four fixed model settings. The work left on 59 timed tasks uses independent human baselines. All four workload intervals include zero improvement.
 
 Run `python3 -m unittest discover -s tests -v` for the library checks.
 See [reproduction](docs/reproduction.md) for offline regrading and native

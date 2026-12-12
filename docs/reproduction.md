@@ -200,6 +200,14 @@ Chronologically, the learned router leaves 69 issues and the fixed router
 64. Both leave 11 rated at least an hour. These are original estimates
 of implementation difficulty. No one timed the review of the patches.
 
+## A fresh attempt and independent human timings
+
+Follow the [restart study](retry-results.md#reproduce) to repeat the
+held-family analysis of 157 HCAST tasks from a pinned public metadata
+file. It verifies the pre-scoring commitment, exact randomization test,
+additional attempts, residual baseline durations and the post hoc
+sensitivity to elapsed time. No task execution or new human study is required.
+
 ## Additional analyses
 
 [The analysis plan](analysis.md) separates the learned choice of questions

@@ -1,0 +1,1034 @@
+{
+  "attempts_total": 2512,
+  "bootstrap": {
+    "cluster": "family",
+    "draws": 5000,
+    "seed": 1701
+  },
+  "fit_roster": "3c4555facc839add658d5016f41068a70dbaad573e629daf9b8cda014ad48c13",
+  "human_check": {
+    "archived_human_runs": 399,
+    "baseline_tasks": 94,
+    "estimate_tasks_excluded": 63,
+    "median_absolute_relative_difference": 0.02092176,
+    "nonpositive_duration": 4,
+    "positive_successes": 286,
+    "reconstructed_tasks": 93,
+    "successful": 289,
+    "within_five_percent": 62
+  },
+  "models": {
+    "claude_opus_4_5_inspect": {
+      "chance": {
+        "allocations": "65536",
+        "extreme_allocations": "65536",
+        "numerator": 1,
+        "pair_denominator": 1092,
+        "two_sided_probability": 1.0
+      },
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          -0.005,
+          0.00862069
+        ],
+        "rate": 0.00091575,
+        "tasks": 91
+      },
+      "decisions_sha256": "af71d518c3beea4dcda66c0b1c6f1e5fa90b3c1ccc204026977ec4ccda656218",
+      "fit": {
+        "limits": [
+          [
+            22662.333333333332,
+            255498.33333333334
+          ],
+          [
+            2581.6066666666666,
+            10575.809666666666
+          ],
+          [
+            4.857364662165582,
+            67.35521489078306
+          ]
+        ],
+        "tree": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [],
+                "fallback": 1,
+                "query": null
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 0,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 0,
+          "query": 1
+        }
+      },
+      "held_out": {
+        "keep": {
+          "correct": 72.0,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 0.0,
+          "retries": 0.0,
+          "score": 0.79120879,
+          "seconds": 517713.81625,
+          "tokens": 98508875.0
+        },
+        "longest": {
+          "correct": 71.66666667,
+          "lost": 0.91666667,
+          "observations": 91.0,
+          "rescued": 0.58333333,
+          "retries": 12.75,
+          "score": 0.78754579,
+          "seconds": 676323.62575,
+          "tokens": 141187367.75
+        },
+        "matched_random": {
+          "correct": 72.0,
+          "lost": 1.31318681,
+          "observations": 0.0,
+          "rescued": 1.31318681,
+          "retries": 59.75,
+          "score": 0.79120879,
+          "seconds": 857641.29450206,
+          "tokens": 163189152.8159341
+        },
+        "oracle": {
+          "correct": 74.0,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 2.0,
+          "retries": 91.0,
+          "score": 0.81318681,
+          "seconds": 1035427.6325,
+          "tokens": 197017750.0
+        },
+        "replace": {
+          "correct": 72.0,
+          "lost": 2.0,
+          "observations": 0.0,
+          "rescued": 2.0,
+          "retries": 91.0,
+          "score": 0.79120879,
+          "seconds": 1035427.6325,
+          "tokens": 197017750.0
+        },
+        "tree": {
+          "correct": 72.08333333,
+          "lost": 1.41666667,
+          "observations": 142.25,
+          "rescued": 1.5,
+          "retries": 59.75,
+          "score": 0.79212454,
+          "seconds": 777151.83016667,
+          "tokens": 163211038.5
+        }
+      },
+      "improved_tasks": 1,
+      "published_baselines": {
+        "all_baseline_minutes": 4400.458,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            0.0,
+            0.08666309
+          ],
+          "rate": 0.02751168,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 1371.0485,
+          "longest": 1451.75783333,
+          "matched_random": 1371.0485,
+          "oracle": 994.45,
+          "replace": 1371.0485,
+          "tree": 1249.9845
+        },
+        "unresolved": {
+          "keep": 6.5,
+          "longest": 6.66666667,
+          "matched_random": 6.5,
+          "oracle": 5.0,
+          "replace": 6.5,
+          "tree": 6.25
+        }
+      },
+      "timestamp_sensitivity": {
+        "all_baseline_minutes": 4373.14275503,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            0.0,
+            0.0872089
+          ],
+          "rate": 0.02766889,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 1368.4845402,
+          "longest": 1449.15120687,
+          "matched_random": 1368.4845402,
+          "oracle": 992.59298974,
+          "replace": 1368.4845402,
+          "tree": 1247.4845402
+        },
+        "unresolved": {
+          "keep": 6.5,
+          "longest": 6.66666667,
+          "matched_random": 6.5,
+          "oracle": 5.0,
+          "replace": 6.5,
+          "tree": 6.25
+        }
+      },
+      "unchanged_score_tasks": 89,
+      "worsened_tasks": 1
+    },
+    "gemini_3_pro": {
+      "chance": {
+        "allocations": "27518828544",
+        "extreme_allocations": "27518828544",
+        "numerator": -1,
+        "pair_denominator": 1092,
+        "two_sided_probability": 1.0
+      },
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          -0.00892857,
+          0.00446429
+        ],
+        "rate": -0.00091575,
+        "tasks": 91
+      },
+      "decisions_sha256": "e3e3eaf381cfce4734dd818ef92ce100969bab6fd5ff49933859b1bb1dfcbefc",
+      "fit": {
+        "limits": [
+          [
+            38562.0,
+            257353.0
+          ],
+          [
+            9947.988666666666,
+            22517.698
+          ],
+          [
+            2.8524868702614037,
+            16.22035666736703
+          ]
+        ],
+        "tree": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 1
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 0,
+                "query": 1
+              }
+            ]
+          ],
+          "fallback": 0,
+          "query": 0
+        }
+      },
+      "held_out": {
+        "keep": {
+          "correct": 69.75,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 0.0,
+          "retries": 0.0,
+          "score": 0.76648352,
+          "seconds": 1875097.0035,
+          "tokens": 78209648.0
+        },
+        "longest": {
+          "correct": 69.75,
+          "lost": 1.33333333,
+          "observations": 91.0,
+          "rescued": 1.33333333,
+          "retries": 41.75,
+          "score": 0.76648352,
+          "seconds": 3153943.38866667,
+          "tokens": 121266416.91666667
+        },
+        "matched_random": {
+          "correct": 69.75,
+          "lost": 2.23260073,
+          "observations": 0.0,
+          "rescued": 2.23260073,
+          "retries": 46.0,
+          "score": 0.76648352,
+          "seconds": 2822948.23603846,
+          "tokens": 117744195.34065934
+        },
+        "oracle": {
+          "correct": 74.16666667,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 4.41666667,
+          "retries": 91.0,
+          "score": 0.81501832,
+          "seconds": 3750194.007,
+          "tokens": 156419296.0
+        },
+        "replace": {
+          "correct": 69.75,
+          "lost": 4.41666667,
+          "observations": 0.0,
+          "rescued": 4.41666667,
+          "retries": 91.0,
+          "score": 0.76648352,
+          "seconds": 3750194.007,
+          "tokens": 156419296.0
+        },
+        "tree": {
+          "correct": 69.66666667,
+          "lost": 1.58333333,
+          "observations": 182.0,
+          "rescued": 1.5,
+          "retries": 46.0,
+          "score": 0.76556777,
+          "seconds": 2949613.83516667,
+          "tokens": 122317326.58333333
+        }
+      },
+      "improved_tasks": 1,
+      "published_baselines": {
+        "all_baseline_minutes": 4400.458,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            0.0,
+            0.02223439
+          ],
+          "rate": 0.00938667,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 1926.89625,
+          "longest": 1926.89625,
+          "matched_random": 1926.89625,
+          "oracle": 1419.48916667,
+          "replace": 1926.89625,
+          "tree": 1885.59058333
+        },
+        "unresolved": {
+          "keep": 8.25,
+          "longest": 8.25,
+          "matched_random": 8.25,
+          "oracle": 5.5,
+          "replace": 8.25,
+          "tree": 8.08333333
+        }
+      },
+      "timestamp_sensitivity": {
+        "all_baseline_minutes": 4373.14275503,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            0.0,
+            0.02231701
+          ],
+          "rate": 0.00941252,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 1922.75045097,
+          "longest": 1922.75045097,
+          "matched_random": 1922.75045097,
+          "oracle": 1416.85375918,
+          "replace": 1922.75045097,
+          "tree": 1881.5881705
+        },
+        "unresolved": {
+          "keep": 8.25,
+          "longest": 8.25,
+          "matched_random": 8.25,
+          "oracle": 5.5,
+          "replace": 8.25,
+          "tree": 8.08333333
+        }
+      },
+      "unchanged_score_tasks": 89,
+      "worsened_tasks": 1
+    },
+    "gpt_4o_inspect": {
+      "chance": {
+        "allocations": "2188749418902061056",
+        "extreme_allocations": "63972445878484992",
+        "numerator": 18,
+        "pair_denominator": 1092,
+        "two_sided_probability": 0.029227852821350098
+      },
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          0.0037037,
+          0.0316092
+        ],
+        "rate": 0.01648352,
+        "tasks": 91
+      },
+      "decisions_sha256": "83e3751055bf5ee7cae3825109efd295a99da9169364e0aaa645b307e1aba4e6",
+      "fit": {
+        "limits": [
+          [
+            12270.0,
+            76542.66666666667
+          ],
+          [
+            480.8543333333333,
+            27222.755333333334
+          ],
+          [
+            4.467718928252177,
+            34.131303217814526
+          ]
+        ],
+        "tree": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 0,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 0,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 1,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 0,
+          "query": 2
+        }
+      },
+      "held_out": {
+        "keep": {
+          "correct": 23.5,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 0.0,
+          "retries": 0.0,
+          "score": 0.25824176,
+          "seconds": 1111757.70475,
+          "tokens": 35933113.25
+        },
+        "longest": {
+          "correct": 23.41666667,
+          "lost": 3.0,
+          "observations": 91.0,
+          "rescued": 2.91666667,
+          "retries": 29.5,
+          "score": 0.25732601,
+          "seconds": 1905108.71258333,
+          "tokens": 42977694.0
+        },
+        "matched_random": {
+          "correct": 23.5,
+          "lost": 4.35989011,
+          "observations": 0.0,
+          "rescued": 4.35989011,
+          "retries": 51.75,
+          "score": 0.25824176,
+          "seconds": 1743993.54234135,
+          "tokens": 56367603.47733516
+        },
+        "oracle": {
+          "correct": 31.16666667,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 7.66666667,
+          "retries": 91.0,
+          "score": 0.34249084,
+          "seconds": 2223515.4095,
+          "tokens": 71866226.5
+        },
+        "replace": {
+          "correct": 23.5,
+          "lost": 7.66666667,
+          "observations": 0.0,
+          "rescued": 7.66666667,
+          "retries": 91.0,
+          "score": 0.25824176,
+          "seconds": 2223515.4095,
+          "tokens": 71866226.5
+        },
+        "tree": {
+          "correct": 25.0,
+          "lost": 2.5,
+          "observations": 152.5,
+          "rescued": 4.0,
+          "retries": 51.75,
+          "score": 0.27472527,
+          "seconds": 1697407.02975,
+          "tokens": 64553968.16666666
+        }
+      },
+      "improved_tasks": 12,
+      "published_baselines": {
+        "all_baseline_minutes": 4400.458,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            -0.00303379,
+            0.01581327
+          ],
+          "rate": 0.00377148,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 3984.6955,
+          "longest": 3986.714,
+          "matched_random": 3984.6955,
+          "oracle": 3831.27716667,
+          "replace": 3984.6955,
+          "tree": 3968.09925
+        },
+        "unresolved": {
+          "keep": 40.75,
+          "longest": 40.91666667,
+          "matched_random": 40.75,
+          "oracle": 34.66666667,
+          "replace": 40.75,
+          "tree": 39.58333333
+        }
+      },
+      "timestamp_sensitivity": {
+        "all_baseline_minutes": 4373.14275503,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            -0.00317675,
+            0.01561844
+          ],
+          "rate": 0.00364469,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 3965.5450307,
+          "longest": 3967.51685793,
+          "matched_random": 3965.5450307,
+          "oracle": 3813.39198249,
+          "replace": 3965.5450307,
+          "tree": 3949.60630287
+        },
+        "unresolved": {
+          "keep": 40.75,
+          "longest": 40.91666667,
+          "matched_random": 40.75,
+          "oracle": 34.66666667,
+          "replace": 40.75,
+          "tree": 39.58333333
+        }
+      },
+      "unchanged_score_tasks": 75,
+      "worsened_tasks": 4
+    },
+    "o1_inspect": {
+      "chance": {
+        "allocations": "200385994162176",
+        "extreme_allocations": "200385994162176",
+        "numerator": 2,
+        "pair_denominator": 1092,
+        "two_sided_probability": 1.0
+      },
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          -0.01111111,
+          0.01666667
+        ],
+        "rate": 0.0018315,
+        "tasks": 91
+      },
+      "decisions_sha256": "ba1aea34ddc1b1e8f17f6dc805242d2083af848272be2d317c09cbfe4209ad0a",
+      "fit": {
+        "limits": [
+          [
+            127234.0,
+            480004.3333333333
+          ],
+          [
+            18193.574666666667,
+            169455.12966666665
+          ],
+          [
+            3.2385888669522527,
+            14.407767437115481
+          ]
+        ],
+        "tree": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 1
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 0,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 1
+              }
+            ]
+          ],
+          "fallback": 0,
+          "query": 0
+        }
+      },
+      "held_out": {
+        "keep": {
+          "correct": 51.5,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 0.0,
+          "retries": 0.0,
+          "score": 0.56593407,
+          "seconds": 10267133.60625,
+          "tokens": 170035917.5
+        },
+        "longest": {
+          "correct": 50.91666667,
+          "lost": 3.08333333,
+          "observations": 91.0,
+          "rescued": 2.5,
+          "retries": 30.25,
+          "score": 0.55952381,
+          "seconds": 15159585.57766666,
+          "tokens": 222674430.58333334
+        },
+        "matched_random": {
+          "correct": 51.5,
+          "lost": 2.81868132,
+          "observations": 0.0,
+          "rescued": 2.81868132,
+          "retries": 42.75,
+          "score": 0.56593407,
+          "seconds": 15090429.88830701,
+          "tokens": 249915428.19368133
+        },
+        "oracle": {
+          "correct": 57.5,
+          "lost": 0.0,
+          "observations": 0.0,
+          "rescued": 6.0,
+          "retries": 91.0,
+          "score": 0.63186813,
+          "seconds": 20534267.2125,
+          "tokens": 340071835.0
+        },
+        "replace": {
+          "correct": 51.5,
+          "lost": 6.0,
+          "observations": 0.0,
+          "rescued": 6.0,
+          "retries": 91.0,
+          "score": 0.56593407,
+          "seconds": 20534267.2125,
+          "tokens": 340071835.0
+        },
+        "tree": {
+          "correct": 51.66666667,
+          "lost": 3.33333333,
+          "observations": 182.0,
+          "rescued": 3.5,
+          "retries": 42.75,
+          "score": 0.56776557,
+          "seconds": 15623793.91983333,
+          "tokens": 232485425.0
+        }
+      },
+      "improved_tasks": 9,
+      "published_baselines": {
+        "all_baseline_minutes": 4400.458,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            -0.02039891,
+            0.05526718
+          ],
+          "rate": 0.01214201,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 3096.38025,
+          "longest": 3111.80033333,
+          "matched_random": 3096.38025,
+          "oracle": 2718.14466667,
+          "replace": 3096.38025,
+          "tree": 3042.94983333
+        },
+        "unresolved": {
+          "keep": 20.0,
+          "longest": 20.33333333,
+          "matched_random": 20.0,
+          "oracle": 15.33333333,
+          "replace": 20.0,
+          "tree": 19.75
+        }
+      },
+      "timestamp_sensitivity": {
+        "all_baseline_minutes": 4373.14275503,
+        "fraction_saved": {
+          "families": 24,
+          "percentile_95": [
+            -0.02020517,
+            0.05545492
+          ],
+          "rate": 0.01229694,
+          "tasks": 59
+        },
+        "minutes_unresolved": {
+          "keep": 3086.40815431,
+          "longest": 3101.4324397,
+          "matched_random": 3086.40815431,
+          "oracle": 2710.27232831,
+          "replace": 3086.40815431,
+          "tree": 3032.63190107
+        },
+        "unresolved": {
+          "keep": 20.0,
+          "longest": 20.33333333,
+          "matched_random": 20.0,
+          "oracle": 15.33333333,
+          "replace": 20.0,
+          "tree": 19.75
+        }
+      },
+      "unchanged_score_tasks": 76,
+      "worsened_tasks": 6
+    }
+  },
+  "seal": "488cead5a06d75d3f899ae91845c3b09da0a9d01c8fa7582904d96ecceaa5531",
+  "source": {
+    "commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+    "path": "reports/time-horizon-1-1/data/raw/runs.jsonl",
+    "repo": "METR/eval-analysis-public",
+    "sha256": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd"
+  },
+  "test": {
+    "attempts_per_model": 364,
+    "families": 35,
+    "tasks": 91
+  },
+  "test_roster": "95592e8a18f8136ae2d2d5db7dec5ad0282e6c379fc2d897dca1d8618a9aa4bc",
+  "training": {
+    "attempts_per_model": 264,
+    "families": 34,
+    "tasks": 66
+  }
+}

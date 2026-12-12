@@ -7,7 +7,7 @@ import unittest
 from itertools import combinations, product
 from pathlib import Path
 
-from . import retry
+from . import elapsed, retry
 
 
 class RetryTests(unittest.TestCase):
@@ -43,6 +43,26 @@ class RetryTests(unittest.TestCase):
                 self.assertEqual(metrics["tree"]["retries"], metrics["matched_random"]["retries"])
                 self.assertEqual(metrics["tree"]["observations"], 12)
                 self.assertLessEqual(metrics["tree"]["correct"], metrics["oracle"]["correct"])
+
+    def test_token_only_tree_ignores_elapsed_time(self):
+        training = list(range(14))
+
+        def inputs(scale):
+            return {
+                t: [
+                    retry.Run(f"{t}/{i}", r.tokens, (i + 1) ** scale)
+                    for i, r in enumerate(self.runs)
+                ]
+                for t in range(15)
+            }
+
+        original = inputs(1)
+        prior = {r.identity: r.tokens < 250 for t in training for r in original[t]}
+        fit = elapsed.token_only(original, training, [14], prior)
+        self.assertEqual(fit, elapsed.token_only(inputs(5), training, [14], prior))
+        # Both cut values are in the middle bin. The actions tie in that bin.
+        self.assertEqual(fit["cuts"], [200.0, 300.0])
+        self.assertEqual(fit["test"][14], [0, 0, 0, 1])
 
     def test_permutation_distribution_against_direct_assignment(self):
         terms = [(2, 2, 0), (3, 1, 0), (1, 1, 1), (0, 3, 0)]
@@ -81,7 +101,7 @@ class RetryTests(unittest.TestCase):
 
     def test_only_timed_successes_contribute_to_alternate_measure(self):
         entries = []
-        for key, source, success, elapsed in [
+        for key, source, success, duration in [
             ("a", "baseline", 1, 1),
             ("a", "baseline", 1, 4),
             ("a", "baseline", 1, -1),
@@ -98,7 +118,7 @@ class RetryTests(unittest.TestCase):
                     "human_minutes": 2.0,
                     "human_source": source,
                     "started_at": 100,
-                    "completed_at": 100 + elapsed * 60000,
+                    "completed_at": 100 + duration * 60000,
                     "score_binarized": success,
                 }
             )

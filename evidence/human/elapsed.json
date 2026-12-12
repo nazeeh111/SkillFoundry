@@ -1,0 +1,303 @@
+{
+  "models": {
+    "claude_opus_4_5_inspect": {
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          -0.01282051,
+          0.005
+        ],
+        "rate": -0.00274725,
+        "tasks": 91
+      },
+      "correct": 71.75,
+      "first_attempts_routed_differently": 132,
+      "lost": 0.75,
+      "original": 72.0,
+      "policy": {
+        "children": [
+          [
+            -1,
+            {
+              "children": [],
+              "fallback": 0,
+              "query": null
+            }
+          ],
+          [
+            0,
+            {
+              "children": [],
+              "fallback": 1,
+              "query": null
+            }
+          ],
+          [
+            1,
+            {
+              "children": [],
+              "fallback": 0,
+              "query": null
+            }
+          ]
+        ],
+        "fallback": 0,
+        "query": 0
+      },
+      "rescued": 0.5,
+      "retries": 32.25,
+      "seconds": {
+        "fit": {
+          "attempts": 264,
+          "maximum_seconds": 54409.805,
+          "median_seconds": 9447.1535,
+          "over_one_day": 0
+        },
+        "test": {
+          "attempts": 364,
+          "maximum_seconds": 29408.751,
+          "median_seconds": 4756.456,
+          "over_one_day": 0
+        }
+      },
+      "token_limits": [
+        22662.333333333332,
+        255498.33333333334
+      ],
+      "workload_fraction_saved": {
+        "families": 24,
+        "percentile_95": [
+          -0.12670234,
+          0.00611165
+        ],
+        "rate": -0.05094155,
+        "tasks": 59
+      }
+    },
+    "gemini_3_pro": {
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          -0.02805281,
+          0.00099206
+        ],
+        "rate": -0.01190476,
+        "tasks": 91
+      },
+      "correct": 68.66666666666667,
+      "first_attempts_routed_differently": 168,
+      "lost": 2.4166666666666665,
+      "original": 69.75,
+      "policy": {
+        "children": [
+          [
+            -1,
+            {
+              "children": [],
+              "fallback": 1,
+              "query": null
+            }
+          ],
+          [
+            0,
+            {
+              "children": [],
+              "fallback": 1,
+              "query": null
+            }
+          ],
+          [
+            1,
+            {
+              "children": [],
+              "fallback": 0,
+              "query": null
+            }
+          ]
+        ],
+        "fallback": 0,
+        "query": 0
+      },
+      "rescued": 1.3333333333333333,
+      "retries": 63.5,
+      "seconds": {
+        "fit": {
+          "attempts": 264,
+          "maximum_seconds": 65602.838,
+          "median_seconds": 14671.346,
+          "over_one_day": 0
+        },
+        "test": {
+          "attempts": 364,
+          "maximum_seconds": 45479.638,
+          "median_seconds": 21364.757,
+          "over_one_day": 0
+        }
+      },
+      "token_limits": [
+        38562.0,
+        257353.0
+      ],
+      "workload_fraction_saved": {
+        "families": 24,
+        "percentile_95": [
+          -0.05461161,
+          0.0
+        ],
+        "rate": -0.02434587,
+        "tasks": 59
+      }
+    },
+    "gpt_4o_inspect": {
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          -0.01724138,
+          0.00411523
+        ],
+        "rate": -0.00641026,
+        "tasks": 91
+      },
+      "correct": 22.916666666666668,
+      "first_attempts_routed_differently": 130,
+      "lost": 2.25,
+      "original": 23.5,
+      "policy": {
+        "children": [
+          [
+            -1,
+            {
+              "children": [],
+              "fallback": 0,
+              "query": null
+            }
+          ],
+          [
+            0,
+            {
+              "children": [],
+              "fallback": 0,
+              "query": null
+            }
+          ],
+          [
+            1,
+            {
+              "children": [],
+              "fallback": 1,
+              "query": null
+            }
+          ]
+        ],
+        "fallback": 0,
+        "query": 0
+      },
+      "rescued": 1.6666666666666667,
+      "retries": 41.25,
+      "seconds": {
+        "fit": {
+          "attempts": 264,
+          "maximum_seconds": 72589.311,
+          "median_seconds": 1958.92,
+          "over_one_day": 0
+        },
+        "test": {
+          "attempts": 364,
+          "maximum_seconds": 60312.932,
+          "median_seconds": 3518.322,
+          "over_one_day": 0
+        }
+      },
+      "token_limits": [
+        12270.0,
+        76542.66666666667
+      ],
+      "workload_fraction_saved": {
+        "families": 24,
+        "percentile_95": [
+          -0.01576455,
+          0.00061772
+        ],
+        "rate": -0.00453063,
+        "tasks": 59
+      }
+    },
+    "o1_inspect": {
+      "completion_gain": {
+        "families": 35,
+        "percentile_95": [
+          0.00471698,
+          0.02902622
+        ],
+        "rate": 0.01648352,
+        "tasks": 91
+      },
+      "correct": 53.0,
+      "first_attempts_routed_differently": 164,
+      "lost": 3.0833333333333335,
+      "original": 51.5,
+      "policy": {
+        "children": [
+          [
+            -1,
+            {
+              "children": [],
+              "fallback": 1,
+              "query": null
+            }
+          ],
+          [
+            0,
+            {
+              "children": [],
+              "fallback": 0,
+              "query": null
+            }
+          ],
+          [
+            1,
+            {
+              "children": [],
+              "fallback": 1,
+              "query": null
+            }
+          ]
+        ],
+        "fallback": 0,
+        "query": 0
+      },
+      "rescued": 4.583333333333333,
+      "retries": 63.75,
+      "seconds": {
+        "fit": {
+          "attempts": 264,
+          "maximum_seconds": 237951.6,
+          "median_seconds": 56030.8945,
+          "over_one_day": 112
+        },
+        "test": {
+          "attempts": 364,
+          "maximum_seconds": 249188.691,
+          "median_seconds": 101477.174,
+          "over_one_day": 203
+        }
+      },
+      "token_limits": [
+        127234.0,
+        480004.3333333333
+      ],
+      "workload_fraction_saved": {
+        "families": 24,
+        "percentile_95": [
+          0.00361236,
+          0.06528804
+        ],
+        "rate": 0.0275699,
+        "tasks": 59
+      }
+    }
+  },
+  "original_commitment": "488cead5a06d75d3f899ae91845c3b09da0a9d01c8fa7582904d96ecceaa5531",
+  "posthoc_commitment": "51af93149d9f5f5b6ee190680732035f68971268c0a8150ec351ee6cbe43eadc",
+  "source": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd"
+}
