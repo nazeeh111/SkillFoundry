@@ -1,0 +1,94 @@
+{
+  "binary_sha256": "1ba8a0ed0a2f6e4db8bfcf0a25946d332dd87b3c48e4132e65cbf58c9b5f4897",
+  "calls": 400,
+  "composition_vs_control": {
+    "base1": {
+      "area_bootstrap_95_pp": [
+        3.7,
+        15.74
+      ],
+      "delta_pp": 10.0,
+      "gains": 12,
+      "losses": 2
+    },
+    "dom1": {
+      "area_bootstrap_95_pp": [
+        8.26,
+        22.64
+      ],
+      "delta_pp": 15.0,
+      "gains": 16,
+      "losses": 1
+    },
+    "inv1": {
+      "area_bootstrap_95_pp": [
+        0.0,
+        5.61
+      ],
+      "delta_pp": 2.0,
+      "gains": 2,
+      "losses": 0
+    },
+    "vote": {
+      "area_bootstrap_95_pp": [
+        7.41,
+        16.98
+      ],
+      "delta_pp": 12.0,
+      "gains": 12,
+      "losses": 0
+    }
+  },
+  "correct": {
+    "agg1": 53,
+    "base1": 43,
+    "dom1": 38,
+    "inv1": 51,
+    "vote": 41
+  },
+  "cpu_threads": 1,
+  "distinct_prompts": 99,
+  "editor_stages": 300,
+  "first_word_correct": 49,
+  "first_word_is_label": 57,
+  "gold_counts": {
+    "analyze": 38,
+    "draft": 35,
+    "research": 4,
+    "review": 23
+  },
+  "inference_seconds": 15871.828,
+  "invalid": {
+    "agg1": 0,
+    "base1": 2,
+    "dom1": 0,
+    "inv1": 0,
+    "vote": 0
+  },
+  "order_sha256": "6c040bbc9fa5dac90f9128944cfe765f0bc5fb5d546b6da79c4a3ace37f304d7",
+  "practice_areas": 24,
+  "prediction_sha256": "b74f02a489e9db485c4a7f1f90d4bbf3aed128d1e7540bcde1b44f9ad7a6d8d9",
+  "source": "6868817518876de8fd170c6a8354daca273b6191",
+  "split": "c98a168014412c2333fca635cdcc0c6c901c0ade",
+  "study": "LAB identifier routing only, Harness\u00b2 k=1 scripted editors, no library",
+  "tasks": 100,
+  "tokens": {
+    "agg1": {
+      "input": 7850,
+      "output": 200
+    },
+    "base1": {
+      "input": 5694,
+      "output": 207
+    },
+    "dom1": {
+      "input": 8694,
+      "output": 200
+    },
+    "inv1": {
+      "input": 7280,
+      "output": 200
+    }
+  },
+  "weights_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa"
+}

@@ -1,0 +1,97 @@
+{
+  "first_word_is_label": {
+    "comparisons": {
+      "base1": {
+        "composition_gains": 12,
+        "composition_losses": 2
+      },
+      "inv1": {
+        "composition_gains": 0,
+        "composition_losses": 0
+      },
+      "word_or_base": {
+        "composition_gains": 1,
+        "composition_losses": 25
+      },
+      "word_or_composition": {
+        "composition_gains": 1,
+        "composition_losses": 25
+      }
+    },
+    "correct": {
+      "agg1": 25,
+      "base1": 15,
+      "dom1": 10,
+      "inv1": 25,
+      "vote": 13,
+      "word_only": 49,
+      "word_or_base": 49,
+      "word_or_composition": 49
+    },
+    "identifiers": 57
+  },
+  "other_titles": {
+    "comparisons": {
+      "base1": {
+        "composition_gains": 0,
+        "composition_losses": 0
+      },
+      "inv1": {
+        "composition_gains": 2,
+        "composition_losses": 0
+      },
+      "word_or_base": {
+        "composition_gains": 0,
+        "composition_losses": 0
+      },
+      "word_or_composition": {
+        "composition_gains": 0,
+        "composition_losses": 0
+      }
+    },
+    "correct": {
+      "agg1": 28,
+      "base1": 28,
+      "dom1": 28,
+      "inv1": 26,
+      "vote": 28,
+      "word_only": 0,
+      "word_or_base": 28,
+      "word_or_composition": 28
+    },
+    "identifiers": 43
+  },
+  "overall": {
+    "comparisons": {
+      "base1": {
+        "composition_gains": 12,
+        "composition_losses": 2
+      },
+      "inv1": {
+        "composition_gains": 2,
+        "composition_losses": 0
+      },
+      "word_or_base": {
+        "composition_gains": 1,
+        "composition_losses": 25
+      },
+      "word_or_composition": {
+        "composition_gains": 1,
+        "composition_losses": 25
+      }
+    },
+    "correct": {
+      "agg1": 53,
+      "base1": 43,
+      "dom1": 38,
+      "inv1": 51,
+      "vote": 41,
+      "word_only": 49,
+      "word_or_base": 77,
+      "word_or_composition": 77
+    },
+    "identifiers": 100
+  },
+  "posthoc_decisions": "15f3e8613ea1867f6ca6e9ab496a4cd0a6b13af7b072e043428325da1888dc83",
+  "prediction_sha256": "b74f02a489e9db485c4a7f1f90d4bbf3aed128d1e7540bcde1b44f9ad7a6d8d9"
+}

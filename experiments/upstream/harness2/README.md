@@ -50,3 +50,59 @@ Use the local model worker with a matching GGUF weight digest. Each successful c
 ```sh
 python3 -BS experiments/upstream/harness2/routing.py work/bin/sf-gguf "$WEIGHTS" > work/harness2/routing.json
 ```
+
+## Recorded routing results
+
+The [saved run](../../../evidence/upstream/harness2/routing.json) used 400
+model calls for 100 identifiers. Two base responses did not conform. All
+other stages produced valid labels. One pair of identifiers shared a
+prompt. The 300 editor stages were scripted, and the model used 29,518
+input and 807 output tokens in 15,871.828 seconds summed over requests.
+
+| Stage | Correct out of 100 | Composition minus stage, points | 95% interval by practice area |
+| --- | ---: | ---: | ---: |
+| Base | 43 | +10 | [3.70, 15.74] |
+| Generic proposal | 51 | +2 | [0.00, 5.61] |
+| Domain proposal | 38 | +15 | [8.26, 22.64] |
+| Vote | 41 | +12 | [7.41, 16.98] |
+| Composition | 53 | 0 | — |
+
+The vote uses the first three model calls. The composition needs all
+four. These are comparisons within one run. A separate reconstruction
+of the 400 saved labels and accounting receipts matched the selection
+digest, vote, disagreements, all four resampling intervals and costs.
+
+### A title shortcut
+
+A [post hoc check](../../../evidence/upstream/harness2/shortcut.json)
+splits the identifiers by the first word in the title. Here a valid label
+means one of analyze, draft, research or review.
+
+| Title group | Base | Generic | Domain | Vote | Composition | First word or base |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Starts with a label, 57 | 15 | 25 | 10 | 13 | 25 | 49 |
+| Other titles, 43 | 28 | 26 | 28 | 28 | 28 | 28 |
+| Total | 43 | 51 | 38 | 41 | 53 | 77 |
+
+The entire gain over the base comes from the first group. In the
+second group no paired correctness outcome changed between the base
+and composition. Returning the opening word where available and
+falling back to the base otherwise could use only 43 calls. The
+77 successes are a retrospective calculation using the existing calls,
+with no new inference. There is no basis for extrapolating this
+shortcut or any of these gains to professional task completion.
+
+After producing a local routing run, replay its selections and this
+contrast without loading a model.
+
+```sh
+python3 -BS experiments/upstream/harness2/shortcut.py \
+  work/harness2/routing.json > work/harness2/shortcut.json
+cmp work/harness2/shortcut.json evidence/upstream/harness2/shortcut.json
+```
+
+The check reads only completed local answer files whose ordered digest
+matches the supplied run. New inference on different hardware may give
+different predictions. The comparison with our aggregate then detects
+that change. Raw upstream identifiers, work products and calls stay
+out of the archive.
