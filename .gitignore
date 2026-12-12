@@ -1,0 +1,23 @@
+# Local runs, research checkouts, review packets and release staging are private.
+work/
+.stackplus-review/
+.skillfoundry/
+.venv*/
+.env*
+*.pem
+*.key
+*.gguf
+*.safetensors
+*.db
+*.sqlite*
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.coverage
+.*_cache/
+.DS_Store
+*.aux
+*.log
+*.out

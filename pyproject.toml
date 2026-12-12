@@ -1,0 +1,29 @@
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[project]
+name = "skillfoundry"
+version = "0.1.0"
+description = "Learn and test small, reversible repairs for frozen agents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+skillfoundry = "skillfoundry.cli:main"
+
+[project.urls]
+Repository = "https://github.com/nazeeh111/SkillFoundry"
+Issues = "https://github.com/nazeeh111/SkillFoundry/issues"
+
+[tool.uv.build-backend]
+module-root = ""
+source-include = ["examples/*.json", "tests/*.py", "docs/*.md", "integrations/*.cpp"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["work"]

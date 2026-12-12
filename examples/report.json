@@ -1,0 +1,10 @@
+{
+  "request": "Find the maximum for this period.",
+  "quantity": "temp_max",
+  "start": "2020-03-01",
+  "end": "2020-03-04",
+  "pages": [
+    "date,TMAX\n2020-03-01,12.0\n2020-03-02,16.0\n",
+    "date,TMAX\n2020-03-02,16.0\n2020-03-03,20.5\n2020-03-04,15.0\n"
+  ]
+}
