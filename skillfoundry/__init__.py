@@ -3,26 +3,32 @@
 from .core import Record, Signal, decide, name, parse
 from .learn import Selector, Strategy, fit
 from .library import Library
+from .panel import Panel, PanelStore
 from .report import Job, Report, execute
 from .router import ChatPlanner, Compact
 from .suite import certify
-from .upgrade import retirement
+from .trials import collect
+from .upgrade import panel_retirement, retirement
 
 __all__ = [
     "ChatPlanner",
     "Compact",
     "Job",
     "Library",
+    "Panel",
+    "PanelStore",
     "Record",
     "Report",
     "Selector",
     "Signal",
     "Strategy",
     "certify",
+    "collect",
     "decide",
     "execute",
     "fit",
     "name",
+    "panel_retirement",
     "parse",
     "retirement",
 ]

@@ -79,21 +79,31 @@ def _reachable(node):
     return {node.fallback}.union(*(_reachable(child) for _, child in node.children))
 
 
+def catalog(data):
+    """Check an operator's catalog without executing or importing any identifier."""
+    _strict(data, ("scope", "model", "checker", "actions", "probes"))
+    _slug(data["scope"])
+    _hash(data["model"])
+    _hash(data["checker"])
+    menu = tuple(_closure(data["actions"]))
+    labels = tuple("+".join(item) or "native" for item in menu)
+    probes = tuple(_slug(p) for p in _list(data["probes"]))
+    if not 1 <= len(probes) == len(set(probes)) <= 12:
+        raise ValueError("duplicate or missing probes")
+    return menu, labels, probes
+
+
 class Panel:
     """A frozen action catalog, diagnostic tree and independently scored evidence."""
 
     def __init__(self, data: dict):
         # Copy before validating so a mutating external mapping cannot rewrite a decision.
         data = json.loads(canonical(data))
-        _strict(data, ("scope", "model", "checker", "actions", "probes", "cases"))
-        _slug(data["scope"])
-        _hash(data["model"])
-        _hash(data["checker"])
-        self.menu = tuple(_closure(data["actions"]))
-        self.labels = tuple("+".join(item) or "native" for item in self.menu)
-        self.probes = tuple(_slug(p) for p in _list(data["probes"]))
-        if not 1 <= len(self.probes) == len(set(self.probes)) <= 12:
-            raise ValueError("duplicate or missing probes")
+        if type(data) is not dict or "cases" not in data:
+            raise ValueError("a complete scored panel is required")
+        self.menu, self.labels, self.probes = catalog(
+            {k: v for k, v in data.items() if k != "cases"}
+        )
         rows = {key: [] for key in PHASES}
         prior = -1
         for row in _list(data["cases"]):
@@ -132,7 +142,8 @@ class Panel:
         gate["minimum_witnesses"] = witnessed
         gate["unsupported"] = sorted(set(needed) - set(witnessed))
         gate["passed"] = gate["passed"] and not gate["unsupported"]
-        self.prior_ids = frozenset(row["input"] for row in data["cases"])
+        self._history = {r.uid: r for group in rows.values() for r in group}
+        self.prior_ids = frozenset(self._history)
         self._manifest = {
             "format": "skillfoundry-panel/1",
             "version": VERSION,
@@ -154,26 +165,31 @@ class Panel:
     def manifest(self):
         return json.loads(canonical({**self._manifest, "sha256": self.identity}))
 
-    def next(self, case_sha256: str, observed: Sequence[tuple[str, int]] = ()):
-        """Continue a fresh job using only its requested prefix of diagnostic signs."""
-        if not self._manifest["checks"]["passed"]:
-            raise ValueError("policy quarantined; review the failed checks")
-        if _hash(case_sha256) in self.prior_ids:
-            raise ValueError("a prior case cannot count as transfer")
-        node = self.policy
-        context = {"input": case_sha256, "policy": self.identity}
-        for key, sign in observed:
-            if (
-                node.query is None
-                or self.probes[node.query] != key
-                or type(sign) is not int
-                or sign not in (-1, 0, 1)
-            ):
-                raise ValueError("unexpected observation")
-            node = dict(node.children).get(sign, type(node)(node.fallback))
-        if node.query is not None:
-            return {**context, "probe": self.probes[node.query]}
-        return {**context, "changes": list(self.menu[node.fallback])}
+    def explain(self, case_sha256):
+        """Describe a closed intervention grid. Never select an action for a new input."""
+        row = self._history.get(_hash(case_sha256))
+        if row is None:
+            raise ValueError("no completed trial for this input")
+        scores = dict(zip(self.labels, row.wins, strict=True))
+        winners = [item for item, ok in zip(self.menu, row.wins, strict=True) if ok]
+        size = min(map(len, winners), default=None)
+        minima = [item for item in winners if len(item) == size]
+        pairs = [
+            item
+            for item in winners
+            if len(item) == 2
+            and not scores["native"]
+            and not any(scores.get(k, False) for k in item)
+        ]
+        return {
+            "input": case_sha256,
+            "panel": self.identity,
+            "trials": scores,
+            "minimum_size": size,
+            "minimum": [list(c) for c in minima],
+            "joint_only": [list(c) for c in pairs if all(k in scores for k in c)],
+            "dependency_constrained": [list(c) for c in pairs if any(k not in scores for k in c)],
+        }
 
 
 class PanelStore:
@@ -223,16 +239,47 @@ class PanelStore:
             os.replace(f.name, self.path)
         return {"active": self.read(), "policy": self.panel.identity}
 
-    def next(self, case_sha256, observed=()):
-        if not self.read():
+    def next(self, case_sha256: str, observed: Sequence[tuple[str, int]] = ()):
+        """Issue a new proposal only for a checked, active deployment."""
+        try:
+            active = self.read()
+        except FileNotFoundError as error:
+            raise ValueError("no activated policy") from error
+        if not active:
             raise ValueError("policy revoked; use the unchanged agent")
-        return self.panel.next(case_sha256, observed)
+        panel = self.panel
+        if (
+            asdict(panel.policy) != panel._manifest["tree"]
+            or panel.probes != panel._manifest["probes"]
+            or panel.menu != tuple(_closure(panel._manifest["actions"]))
+        ):
+            raise ValueError("runtime policy differs from checked manifest")
+        if not panel._manifest["checks"]["passed"]:
+            raise ValueError("policy quarantined; review the failed checks")
+        if _hash(case_sha256) in panel.prior_ids:
+            raise ValueError("a prior case cannot count as transfer")
+        node = panel.policy
+        context = {"input": case_sha256, "policy": panel.identity}
+        for key, sign in observed:
+            if (
+                node.query is None
+                or panel.probes[node.query] != key
+                or type(sign) is not int
+                or sign not in (-1, 0, 1)
+            ):
+                raise ValueError("unexpected observation")
+            node = dict(node.children).get(sign, type(node)(node.fallback))
+        if node.query is not None:
+            return {**context, "probe": panel.probes[node.query]}
+        return {**context, "changes": list(panel.menu[node.fallback])}
 
 
 def command(args, data):
     panel = Panel(data)
     store = PanelStore(args.state, panel)
     action = args.operation
+    if action == "explain":
+        return panel.explain(args.input_digest)
     if action == "fit":
         return panel.manifest()
     if action == "activate":

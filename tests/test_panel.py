@@ -78,7 +78,7 @@ class PanelTests(unittest.TestCase):
             PanelStore(self.root, tree).activate()
         self.assertFalse((self.root / "policy.json").exists())
         with self.assertRaises(ValueError):
-            tree.next(digest("future"))
+            PanelStore(self.root, tree).next(digest("future"))
 
     def test_joint_dependency_and_drift(self):
         data = panel()

@@ -1,0 +1,82 @@
+{
+  "attempts": [
+    {
+      "covered": true,
+      "disabled": [
+        "strip-prefix"
+      ],
+      "first_loss": null,
+      "lost": 0,
+      "safe_on_replacement": true
+    },
+    {
+      "covered": true,
+      "disabled": [
+        "numeric-order"
+      ],
+      "first_loss": {
+        "input": "dba1d289ed9f1b3c5e3238bb3b1d6f1dfc4bbf93f980bb9ac02809ffc0612b85",
+        "remaining": "native",
+        "workflow": "numeric-order"
+      },
+      "lost": 8,
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "disabled": [
+        "strip-prefix",
+        "numeric-order"
+      ],
+      "first_loss": {
+        "input": "dba1d289ed9f1b3c5e3238bb3b1d6f1dfc4bbf93f980bb9ac02809ffc0612b85",
+        "remaining": "native",
+        "workflow": "numeric-order"
+      },
+      "lost": 8,
+      "safe_on_replacement": false
+    }
+  ],
+  "baseline_dependencies": {
+    "numeric-order": 6,
+    "strip-prefix": 6
+  },
+  "cases": 9,
+  "disables": {
+    "numeric-order": [
+      "numeric-order"
+    ],
+    "strip-prefix": [
+      "strip-prefix"
+    ]
+  },
+  "evidence": [
+    "68232b8bc22bb9428992ac39f34d83bab0ddce9d932f208792dc3ec07aff985a",
+    "68d0a4f1ca2b82d40edd9502bbe24e0e8a0dd109da7f491179f1cb9f600b2a7b"
+  ],
+  "first_upgrade_loss": null,
+  "from": "c21203036c87aa5a255f17af10057d471e7a8a12830dd29304aca981a3b76596",
+  "maximal_safe_sets_on_replacement": [
+    [
+      "strip-prefix"
+    ]
+  ],
+  "retire_now": [
+    [
+      "strip-prefix"
+    ]
+  ],
+  "scope": "three-part-tags",
+  "selected_policy": {
+    "fallback_when_quarantined": "native",
+    "first_loss": null,
+    "loss_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "lost": 0,
+    "replacement_gate": true,
+    "source_gate": true
+  },
+  "to": "1848d5e205f3114c987158e3a13e577b0b1d8793bf326779f9c2d5aaabc74268",
+  "upgrade_loss_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "upgrade_losses": 0,
+  "workflows": 36
+}

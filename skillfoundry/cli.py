@@ -13,7 +13,8 @@ from .library import Library
 from .report import Job
 from .router import Compact
 from .suite import SPLITS, cases, trial_reports
-from .upgrade import retirement
+from .upgrade import panel_retirement, retirement
+from .wire import loads
 
 
 def _read(path):
@@ -21,7 +22,7 @@ def _read(path):
         raw = stream.read(2_000_001)
     if len(raw) > 2_000_000:
         raise ValueError("input too large")
-    return json.loads(raw)
+    return loads(raw)
 
 
 def _parser():
@@ -66,10 +67,23 @@ def _parser():
     sub = panel.add_subparsers(dest="operation", required=True)
     for operation in ("fit", "activate", "verify", "next", "rollback"):
         item = sub.add_parser(operation)
-        item.add_argument("panel_file", type=Path)
+        if operation in ("verify", "rollback"):
+            item.add_argument(
+                "panel_file", type=Path, nargs="?", help="read the panel from stdin if omitted"
+            )
+        else:
+            item.add_argument("panel_file", type=Path)
         if operation == "next":
             item.add_argument("input_digest")
             item.add_argument("--answer", action="append", default=[], metavar="NAME=SIGN")
+    explain = sub.add_parser(
+        "explain", help="inspect a past task and its smallest effective change"
+    )
+    explain.add_argument("panel_file", type=Path)
+    explain.add_argument("input_digest")
+    upgrade = sub.add_parser("upgrade", help="check dependent workflows on a replacement model")
+    upgrade.add_argument("before", type=Path)
+    upgrade.add_argument("after", type=Path)
     return p
 
 
@@ -82,7 +96,7 @@ def _trial(args):
         data = sys.stdin.read(4097)
         if len(data.encode()) > 4096:
             raise ValueError("oversized handoff")
-        planner = accept(job, json.loads(data))
+        planner = accept(job, loads(data))
     elif args.executor == "codex":
         from .codex import Codex
 
@@ -107,7 +121,18 @@ def main(argv=None):
         if action == "panel":
             from .panel import command
 
-            result = command(args, _read(args.panel_file))
+            if args.operation == "upgrade":
+                result = panel_retirement(_read(args.before), _read(args.after))
+            else:
+                if args.panel_file is None:
+                    stream = getattr(sys.stdin, "buffer", sys.stdin)
+                    raw = stream.read(2_000_001)
+                    if len(raw if isinstance(raw, bytes) else raw.encode()) > 2_000_000:
+                        raise ValueError("input too large")
+                    data = loads(raw)
+                else:
+                    data = _read(args.panel_file)
+                result = command(args, data)
         elif action == "request":
             result = request(Job.load(_read(args.job)))
         elif action == "trial":

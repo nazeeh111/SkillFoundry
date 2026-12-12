@@ -1,0 +1,151 @@
+{
+  "actions": [
+    {
+      "id": "strip-prefix",
+      "kind": "skill",
+      "requires": [],
+      "sha256": "0ad0e940ae0d50121b4d84926641d2058bf42ce5a07d309e9a65f042d5470eae"
+    },
+    {
+      "id": "numeric-order",
+      "kind": "tool",
+      "requires": [],
+      "sha256": "0410df39d86160c1a20e3d99e6216008f7d1b09619df1ba946cd5948b6afafc4"
+    }
+  ],
+  "checker": "91058958bfbca38d4ee5e24755ae648e7d4b50dc9aab3035a42c83857564c79e",
+  "model": "c21203036c87aa5a255f17af10057d471e7a8a12830dd29304aca981a3b76596",
+  "probes": [
+    "tagged",
+    "ordering"
+  ],
+  "scope": "three-part-tags",
+  "cases": [
+    {
+      "phase": "train",
+      "input": "93f07443728915bc06d05d28afa9be665da537c059f0ad64e295a5769541cd06",
+      "signs": {
+        "tagged": 0,
+        "ordering": 0
+      },
+      "scores": {
+        "native": true,
+        "strip-prefix": true,
+        "numeric-order": true,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "train",
+      "input": "1d37615c1d63516b81eea24fa6d9e626fa87d4902f76344a203b34c8af8e6701",
+      "signs": {
+        "tagged": 1,
+        "ordering": 0
+      },
+      "scores": {
+        "native": false,
+        "strip-prefix": true,
+        "numeric-order": false,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "train",
+      "input": "dba1d289ed9f1b3c5e3238bb3b1d6f1dfc4bbf93f980bb9ac02809ffc0612b85",
+      "signs": {
+        "tagged": 0,
+        "ordering": 1
+      },
+      "scores": {
+        "native": false,
+        "strip-prefix": false,
+        "numeric-order": true,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "train",
+      "input": "33306f8b61405881e3fdda6e853a46242f7e483f16259f2aebb9d02edecf55fe",
+      "signs": {
+        "tagged": 1,
+        "ordering": 1
+      },
+      "scores": {
+        "native": false,
+        "strip-prefix": false,
+        "numeric-order": false,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "transfer",
+      "input": "930a1cb32614ce559ecb2149228c2d7706c30e8990f6af852cd1face59ecc496",
+      "signs": {
+        "tagged": 1,
+        "ordering": 0
+      },
+      "scores": {
+        "native": false,
+        "strip-prefix": true,
+        "numeric-order": false,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "transfer",
+      "input": "84744181f6943d2d334ee5bed9febdd47801519b46beedcff257e30991f19070",
+      "signs": {
+        "tagged": 0,
+        "ordering": 1
+      },
+      "scores": {
+        "native": false,
+        "strip-prefix": false,
+        "numeric-order": true,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "transfer",
+      "input": "e5964fd8982c8389a98006212e5b8e749923328dae39ef6ae8a99a1dd88abbc2",
+      "signs": {
+        "tagged": 1,
+        "ordering": 1
+      },
+      "scores": {
+        "native": false,
+        "strip-prefix": false,
+        "numeric-order": false,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "regression",
+      "input": "1565994730fbd9d17b4272599e7b36a1577ad8a4606f10886edf57a32ab830f9",
+      "signs": {
+        "tagged": 0,
+        "ordering": 0
+      },
+      "scores": {
+        "native": true,
+        "strip-prefix": true,
+        "numeric-order": true,
+        "strip-prefix+numeric-order": true
+      }
+    },
+    {
+      "phase": "regression",
+      "input": "e94a3376c077c1cba3be6dc120816dbc6b319cfeeafe54666ed3622e3afbf91b",
+      "signs": {
+        "tagged": 0,
+        "ordering": 0
+      },
+      "scores": {
+        "native": true,
+        "strip-prefix": true,
+        "numeric-order": true,
+        "strip-prefix+numeric-order": true
+      }
+    }
+  ]
+}

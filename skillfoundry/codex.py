@@ -15,6 +15,7 @@ import tempfile
 from pathlib import Path
 
 from .router import SYSTEM
+from .wire import loads
 
 
 class Codex:
@@ -89,7 +90,7 @@ class Codex:
         answer = None
         usage = None
         for line in events.splitlines():
-            event = json.loads(line)
+            event = loads(line)
             if not isinstance(event, dict) or state == "finished":
                 raise ValueError("unexpected data outside the turn")
             kind = event.get("type")

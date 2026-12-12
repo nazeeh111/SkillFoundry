@@ -1,0 +1,126 @@
+{
+  "actions": [
+    {
+      "id": "strip-prefix",
+      "kind": "skill",
+      "requires": [],
+      "sha256": "0ad0e940ae0d50121b4d84926641d2058bf42ce5a07d309e9a65f042d5470eae"
+    },
+    {
+      "id": "numeric-order",
+      "kind": "tool",
+      "requires": [],
+      "sha256": "0410df39d86160c1a20e3d99e6216008f7d1b09619df1ba946cd5948b6afafc4"
+    }
+  ],
+  "checker": "91058958bfbca38d4ee5e24755ae648e7d4b50dc9aab3035a42c83857564c79e",
+  "checks": {
+    "controls": {
+      "losses": 0,
+      "observed": 2,
+      "original": 2,
+      "wins": 0
+    },
+    "minimum_witnesses": {
+      "numeric-order": "84744181f6943d2d334ee5bed9febdd47801519b46beedcff257e30991f19070",
+      "strip-prefix": "930a1cb32614ce559ecb2149228c2d7706c30e8990f6af852cd1face59ecc496",
+      "strip-prefix+numeric-order": "e5964fd8982c8389a98006212e5b8e749923328dae39ef6ae8a99a1dd88abbc2"
+    },
+    "passed": true,
+    "policy": "19776b7264dab671f3d9a40a75f6d06ffaf8b9bf873cc636b006d6071c4cffd3",
+    "transfer": {
+      "losses": 0,
+      "observed": 3,
+      "original": 0,
+      "wins": 3
+    },
+    "unsupported": []
+  },
+  "evidence": "68232b8bc22bb9428992ac39f34d83bab0ddce9d932f208792dc3ec07aff985a",
+  "format": "skillfoundry-panel/1",
+  "menu": [
+    "native",
+    "strip-prefix",
+    "numeric-order",
+    "strip-prefix+numeric-order"
+  ],
+  "model": "c21203036c87aa5a255f17af10057d471e7a8a12830dd29304aca981a3b76596",
+  "phase_sizes": {
+    "regression": 2,
+    "train": 4,
+    "transfer": 3
+  },
+  "probes": [
+    "tagged",
+    "ordering"
+  ],
+  "rollback": [
+    "skillfoundry",
+    "panel",
+    "rollback"
+  ],
+  "scope": "three-part-tags",
+  "sha256": "73a08ad1c7d94bcff85b5548b83c9d2924be9b58c9a8adc7e69e77435fe82cd2",
+  "tree": {
+    "children": [
+      [
+        0,
+        {
+          "children": [
+            [
+              0,
+              {
+                "children": [],
+                "fallback": 0,
+                "query": null
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 2,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 2,
+          "query": 1
+        }
+      ],
+      [
+        1,
+        {
+          "children": [
+            [
+              0,
+              {
+                "children": [],
+                "fallback": 1,
+                "query": null
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 3,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 1
+        }
+      ]
+    ],
+    "fallback": 3,
+    "query": 0
+  },
+  "verify": [
+    "skillfoundry",
+    "panel",
+    "verify"
+  ],
+  "version": "0.1.0"
+}
