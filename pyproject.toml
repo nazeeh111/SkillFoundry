@@ -21,7 +21,7 @@ Issues = "https://github.com/nazeeh111/SkillFoundry/issues"
 
 [tool.uv.build-backend]
 module-root = ""
-source-include = ["examples/*.json", "tests/*.py", "docs/*.md", "integrations/*.cpp", "integrations/codex/**"]
+source-include = ["examples/*.json", "examples/*.py", "tests/*.py", "docs/*.md", "integrations/*.cpp", "integrations/codex/**"]
 
 [tool.ruff]
 line-length = 100

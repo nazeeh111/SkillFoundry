@@ -57,10 +57,12 @@ def induce(
     sizes: Sequence[int] | None = None,
     min_leaf: int = 1,
     probe_cost: float = 0.0,
+    minimize_edits: bool = False,
 ) -> Node:
     """Optimize a bounded query tree on *prior* cases by exact backward induction.
 
-    A leaf maximizes solved cases, breaking ties by intervention size then order.
+    With zero probe cost, maximize solved cases. With minimize_edits, ties
+    across the entire tree are resolved by fewer edits to successful cases.
     Splits must improve the fit after subtracting per-observation probe cost.
     An unobserved branch uses the parent decision. Keep outcomes out of select().
     """
@@ -78,12 +80,19 @@ def induce(
     if len(sizes) != n or any(type(k) is not int or k < 0 for k in sizes):
         raise ValueError("invalid change sizes")
 
+    # At zero probe cost the integer scale gives strict lexicographic
+    # priority to one more correct case over every possible edit saving.
+    scale = 1 + (len(records) * max(sizes) if minimize_edits else 0)
+
     @lru_cache(None)
     def solve(indices, remaining, budget):
-        scores = [sum(records[i].wins[m] for i in indices) for m in range(n)]
+        scores = [
+            sum(records[i].wins[m] for i in indices) * (scale - (sizes[m] if minimize_edits else 0))
+            for m in range(n)
+        ]
         action = max(range(n), key=lambda m: (scores[m], -sizes[m], -m))
         score, tree = scores[action], Node(action)
-        if budget and score < len(indices):
+        if budget and score < scale * len(indices):
             for probe in remaining:
                 buckets = defaultdict(list)
                 for i in indices:
@@ -94,7 +103,7 @@ def induce(
                 branches = [
                     (z, solve(tuple(g), rest, budget - 1)) for z, g in sorted(buckets.items())
                 ]
-                reward = sum(x for _, (x, _) in branches) - probe_cost * len(indices)
+                reward = sum(x for _, (x, _) in branches) - scale * probe_cost * len(indices)
                 if reward > score:
                     score = reward
                     tree = Node(action, probe, tuple((z, t) for z, (_, t) in branches))

@@ -87,3 +87,22 @@ ungraded. A trial never promotes anything, even on a perfect score.
 The diagnostics are deliberately imperfect. For example, a date in the
 last column is invisible to the cheap row-key scan. The tests exhibit two
 indistinguishable failures with incompatible minimum repairs.
+
+
+## Check the two transport examples
+
+A separate Codex session used the skill with a new range request. The checker
+saw the key after the two choices were fixed. Replay its answer with
+
+```sh
+python3 -m skillfoundry trial evidence/codex/job.json --executor handoff \
+  --expected evidence/codex/key.json < evidence/codex/reply.json
+```
+
+The [recorded reply and report](../evidence/codex/result.json) need both
+dialect detection and date filtering. The range is 4.50. The
+[direct GGUF example](../evidence/gguf/result.json) uses a different input.
+One frozen request identifies a mean, and the dialect reader repairs the
+missing rows. To repeat it with the worker, use the earlier GGUF command
+with `evidence/gguf/request.json` and `evidence/gguf/key.json`. These are
+functional examples. They were excluded from the comparative results.

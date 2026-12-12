@@ -1,0 +1,1 @@
+{"request":"Please return the average for this period.","quantity":"wind","start":"2025-01-02","end":"2025-01-04","pages":["date;wind\n2025-01-02;5,1\n2025-01-03;3,3\n2025-01-04;3,6\n"]}

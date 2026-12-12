@@ -24,7 +24,15 @@ python3 -m skillfoundry replay
 Look for `"pass": true`, the repair `glossary+merge` and the new maximum
 `20.50`. This is an illustrative witness. The full comparison includes failures.
 
-[Use your own agent](docs/api.md) · [Codex and local model adapters](docs/executors.md) · [Experiment protocol](docs/protocol.md)
+[Bring your own trials](docs/panels.md) · [Python API](docs/api.md) · [Codex and local model adapters](docs/executors.md) · [Experiment protocol](docs/protocol.md)
+
+## Try a different task
+
+The [version-tag example](docs/panels.md) uses the generic panel interface.
+It learns when to strip a prefix and when to sort version numbers numerically.
+The input is a history of scored interventions and diagnostic signs from the
+host. The output is a decision tree with independent minimum-repair witnesses.
+The host keeps the implementations and their permissions.
 
 ## Inspect the decisions
 

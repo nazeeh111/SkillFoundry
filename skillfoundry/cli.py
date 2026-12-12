@@ -60,6 +60,16 @@ def _parser():
     trial.add_argument("--binary", type=Path, help="trusted GGUF worker binary")
     trial.add_argument("--weights", type=Path)
     trial.add_argument("--sha256")
+    panel = cmd.add_parser(
+        "panel", help="learn a decision tree from operator-supplied scored trials"
+    )
+    sub = panel.add_subparsers(dest="operation", required=True)
+    for operation in ("fit", "activate", "verify", "next", "rollback"):
+        item = sub.add_parser(operation)
+        item.add_argument("panel_file", type=Path)
+        if operation == "next":
+            item.add_argument("input_digest")
+            item.add_argument("--answer", action="append", default=[], metavar="NAME=SIGN")
     return p
 
 
@@ -94,7 +104,11 @@ def main(argv=None):
     args = _parser().parse_args(argv)
     action = args.action
     try:
-        if action == "request":
+        if action == "panel":
+            from .panel import command
+
+            result = command(args, _read(args.panel_file))
+        elif action == "request":
             result = request(Job.load(_read(args.job)))
         elif action == "trial":
             result = _trial(args)

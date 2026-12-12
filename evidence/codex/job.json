@@ -1,0 +1,9 @@
+{
+  "request": "What is the full swing in the daily readings?",
+  "quantity": "wind",
+  "start": "2026-09-17",
+  "end": "2026-09-20",
+  "pages": [
+    "date;wind\n2026-09-16;7,2\n2026-09-17;2,1\n2026-09-18;6,6\n2026-09-19;4,4\n2026-09-20;3,7\n"
+  ]
+}

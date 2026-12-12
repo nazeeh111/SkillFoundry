@@ -1,0 +1,214 @@
+{
+  "certificate": {
+    "joint_only": [
+      "dialect+window"
+    ],
+    "minimum": [
+      "dialect+window"
+    ],
+    "trials": {
+      "dialect": false,
+      "dialect+glossary": false,
+      "dialect+merge": false,
+      "dialect+window": true,
+      "glossary": false,
+      "glossary+merge": false,
+      "glossary+window": false,
+      "guide": false,
+      "guide+dialect": false,
+      "guide+glossary": false,
+      "guide+merge": false,
+      "guide+window": false,
+      "merge": false,
+      "native": false,
+      "window": false,
+      "window+merge": false
+    }
+  },
+  "executor": "handoff",
+  "reports": {
+    "dialect": {
+      "entries": [
+        [
+          "2026-09-16",
+          "7.2"
+        ],
+        [
+          "2026-09-17",
+          "2.1"
+        ],
+        [
+          "2026-09-18",
+          "6.6"
+        ],
+        [
+          "2026-09-19",
+          "4.4"
+        ],
+        [
+          "2026-09-20",
+          "3.7"
+        ]
+      ],
+      "operation": "range",
+      "value": "5.10"
+    },
+    "dialect+glossary": {
+      "entries": [
+        [
+          "2026-09-16",
+          "7.2"
+        ],
+        [
+          "2026-09-17",
+          "2.1"
+        ],
+        [
+          "2026-09-18",
+          "6.6"
+        ],
+        [
+          "2026-09-19",
+          "4.4"
+        ],
+        [
+          "2026-09-20",
+          "3.7"
+        ]
+      ],
+      "operation": "range",
+      "value": "5.10"
+    },
+    "dialect+merge": {
+      "entries": [
+        [
+          "2026-09-16",
+          "7.2"
+        ],
+        [
+          "2026-09-17",
+          "2.1"
+        ],
+        [
+          "2026-09-18",
+          "6.6"
+        ],
+        [
+          "2026-09-19",
+          "4.4"
+        ],
+        [
+          "2026-09-20",
+          "3.7"
+        ]
+      ],
+      "operation": "range",
+      "value": "5.10"
+    },
+    "dialect+window": {
+      "entries": [
+        [
+          "2026-09-17",
+          "2.1"
+        ],
+        [
+          "2026-09-18",
+          "6.6"
+        ],
+        [
+          "2026-09-19",
+          "4.4"
+        ],
+        [
+          "2026-09-20",
+          "3.7"
+        ]
+      ],
+      "operation": "range",
+      "value": "4.50"
+    },
+    "glossary": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "glossary+merge": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "glossary+window": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "guide": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "guide+dialect": {
+      "entries": [
+        [
+          "2026-09-16",
+          "7.2"
+        ],
+        [
+          "2026-09-17",
+          "2.1"
+        ],
+        [
+          "2026-09-18",
+          "6.6"
+        ],
+        [
+          "2026-09-19",
+          "4.4"
+        ],
+        [
+          "2026-09-20",
+          "3.7"
+        ]
+      ],
+      "operation": "range",
+      "value": "5.10"
+    },
+    "guide+glossary": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "guide+merge": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "guide+window": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "merge": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "native": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "window": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    },
+    "window+merge": {
+      "entries": [],
+      "operation": "range",
+      "value": null
+    }
+  },
+  "scope": "task-local",
+  "usage": {}
+}
