@@ -36,7 +36,7 @@
     "provenance": {
       "experience": "86088695a4aa793df3489d0556e6d31eddb07a34b56427527cc35c5dcdc248ad",
       "gate_inputs": "34da6f143c416f7fcc398bb2db0f18b6ac256e4c6d1d590bcfcf6a05fbfd77da",
-      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "implementation": "6a0d07c47876deb32f8a19687b87702f725a13726ad580a6dc56487282ac5926",
       "model": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
       "protocol": "weekly-report/1",
       "seed": 17,
@@ -48,7 +48,7 @@
       "dialect"
     ],
     "scope": "weekly-report/1",
-    "sha256": "5bdd601bd0cbd6bfcf204c78ef5e8bfe4da30544fddac02c2b0ec4d0eaebd55e",
+    "sha256": "06d728ab9bf5d8107ca4c1579f6240b4db94cf2b4114a7ecb6145a1cafc7a171",
     "version": "0.1.0"
   },
   "glossary": {
@@ -87,7 +87,7 @@
     "provenance": {
       "experience": "86088695a4aa793df3489d0556e6d31eddb07a34b56427527cc35c5dcdc248ad",
       "gate_inputs": "34da6f143c416f7fcc398bb2db0f18b6ac256e4c6d1d590bcfcf6a05fbfd77da",
-      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "implementation": "6a0d07c47876deb32f8a19687b87702f725a13726ad580a6dc56487282ac5926",
       "model": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
       "protocol": "weekly-report/1",
       "seed": 17,
@@ -99,7 +99,7 @@
       "glossary"
     ],
     "scope": "weekly-report/1",
-    "sha256": "18a51fcb730f435f8d1c3821e0f8fd74ef34a2b8981e575102af6bccb64aed26",
+    "sha256": "42882cf0d8c710f0090749df375a4e23a338fc6116f85613713eec3c181b94bc",
     "version": "0.1.0"
   },
   "guide": {
@@ -137,7 +137,7 @@
     "provenance": {
       "experience": "86088695a4aa793df3489d0556e6d31eddb07a34b56427527cc35c5dcdc248ad",
       "gate_inputs": "34da6f143c416f7fcc398bb2db0f18b6ac256e4c6d1d590bcfcf6a05fbfd77da",
-      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "implementation": "6a0d07c47876deb32f8a19687b87702f725a13726ad580a6dc56487282ac5926",
       "model": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
       "protocol": "weekly-report/1",
       "seed": 17,
@@ -149,7 +149,7 @@
       "guide"
     ],
     "scope": "weekly-report/1",
-    "sha256": "721f281d787a274e5f30e5c72bebe0613a0fb52549314a0b5d5980481b393171",
+    "sha256": "c083e08c9b72dcf5b28644759e17c90a21203d8c56220ca92d7f898d04c31adb",
     "version": "0.1.0"
   },
   "merge": {
@@ -189,7 +189,7 @@
     "provenance": {
       "experience": "86088695a4aa793df3489d0556e6d31eddb07a34b56427527cc35c5dcdc248ad",
       "gate_inputs": "34da6f143c416f7fcc398bb2db0f18b6ac256e4c6d1d590bcfcf6a05fbfd77da",
-      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "implementation": "6a0d07c47876deb32f8a19687b87702f725a13726ad580a6dc56487282ac5926",
       "model": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
       "protocol": "weekly-report/1",
       "seed": 17,
@@ -201,7 +201,7 @@
       "merge"
     ],
     "scope": "weekly-report/1",
-    "sha256": "7df340436b994b2b141507056cb50269750a2f3b7f04ea64748473a0cfced0aa",
+    "sha256": "7545e862ad78e505d7cf2724351fc320c9c5d84d65edfdc47bde6036e0bcff9c",
     "version": "0.1.0"
   },
   "selector": {
@@ -380,7 +380,7 @@
     "provenance": {
       "experience": "86088695a4aa793df3489d0556e6d31eddb07a34b56427527cc35c5dcdc248ad",
       "gate_inputs": "34da6f143c416f7fcc398bb2db0f18b6ac256e4c6d1d590bcfcf6a05fbfd77da",
-      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "implementation": "6a0d07c47876deb32f8a19687b87702f725a13726ad580a6dc56487282ac5926",
       "model": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
       "protocol": "weekly-report/1",
       "seed": 17,
@@ -392,7 +392,7 @@
       "selector"
     ],
     "scope": "weekly-report/1",
-    "sha256": "0bdfdcbfcb8bac36429a1fca11fc014f3db048d2e0a8c18ba63ce23136937c16",
+    "sha256": "8819aa2eef6687da3f0cc4796c1ae0a09f2a0e001cc04103fc1d057d6935d48d",
     "version": "0.1.0"
   },
   "window": {
@@ -432,7 +432,7 @@
     "provenance": {
       "experience": "86088695a4aa793df3489d0556e6d31eddb07a34b56427527cc35c5dcdc248ad",
       "gate_inputs": "34da6f143c416f7fcc398bb2db0f18b6ac256e4c6d1d590bcfcf6a05fbfd77da",
-      "implementation": "5be10cc9ada3ec1b2e1639ca0852eb65b1e8887e5617ac237af304f517cbc95c",
+      "implementation": "6a0d07c47876deb32f8a19687b87702f725a13726ad580a6dc56487282ac5926",
       "model": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
       "protocol": "weekly-report/1",
       "seed": 17,
@@ -444,7 +444,7 @@
       "window"
     ],
     "scope": "weekly-report/1",
-    "sha256": "d2d9f5bda609ac060ec7459cf93133a34e852811cabcd08cb5a0d04265b5119a",
+    "sha256": "06966199bbff028d26e05d9d5ad7632d2ad308448d759a3c5133ef5e0bd552a0",
     "version": "0.1.0"
   }
 }

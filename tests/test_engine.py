@@ -25,6 +25,14 @@ from skillfoundry.suite import HELD, SEEN, SPLITS, audit, cases, corrections
 
 
 class BoundaryTests(unittest.TestCase):
+    def test_rare_signs_have_portable_likelihoods(self):
+        # A 3.11 left-to-right sum of 0.05, 8.05 and 0.05 misses the final bit.
+        # This column occurs in the published strict Qwen selector.
+        records = [Record(str(i), Signal("empty"), (0,) * 5, (0,)) for i in range(8)]
+        model = Selector(records, Strategy(prior=0.05))
+        absent, _ = model.describe()["signs_if_absent_present"]["window"]
+        self.assertEqual(absent, (0.05 / 8.15, 8.05 / 8.15, 0.05 / 8.15))
+
     def test_menu(self):
         self.assertEqual(len(MENU), 16)
         for m in MENU:

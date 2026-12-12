@@ -40,6 +40,13 @@ def _required(r: Record, bit: int) -> float:
     return sum(bool(m & bit) for m in masks) / len(masks)
 
 
+def _normalize(counts):
+    # These probabilities enter content-addressed packages. Use the same
+    # accurate normalization across Python versions.
+    total = math.fsum(counts)
+    return tuple(n / total for n in counts)
+
+
 DEFAULT_STRATEGY = Strategy()
 
 
@@ -69,7 +76,8 @@ class Selector:
         for symptom in sorted({r.signal.symptom for r in rows} | {"*"}):
             cohort = [r for r in rows if symptom == "*" or r.signal.symptom == symptom]
             self.rates[symptom] = {
-                b: (a + sum(_required(r, b) for r in cohort)) / (2 * a + len(cohort)) for b in BITS
+                b: (a + math.fsum(_required(r, b) for r in cohort)) / (2 * a + len(cohort))
+                for b in BITS
             }
         for b in BITS:
             # P(diagnostic sign | component absent/present in a minimum repair)
@@ -78,7 +86,7 @@ class Selector:
                 weight = _required(r, b)
                 counts[1][1 + r.observe(b)] += weight
                 counts[0][1 + r.observe(b)] += 1 - weight
-            self.likelihood[b] = tuple(tuple(n / sum(c) for n in c) for c in counts)
+            self.likelihood[b] = tuple(_normalize(row) for row in counts)
 
     def describe(self) -> dict:
         return {
@@ -162,7 +170,7 @@ def fit(
         trials.append(
             {
                 "strategy": asdict(strategy),
-                "reward": round(sum(rewards), 8),
+                "reward": round(math.fsum(rewards), 8),
                 "passed": sum(v > 0 for v in rewards),
                 "choices": choices,
             }
