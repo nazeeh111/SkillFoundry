@@ -1,0 +1,199 @@
+# Reproduce the experiments
+
+Run from the repository root. Python 3.13 was used for the study. The
+library itself supports Python 3.11 and newer. Only the optional upstream
+adapters and new model calls need additional software. All relative state
+paths below are in ignored directories.
+
+## No network or model required
+
+```sh
+python3 -B -m unittest discover -s tests -v
+python3 -B -m unittest experiments.test_replay -v
+python3 -B -m experiments.reproduce compact
+python3 -B -m experiments.reproduce qwen
+```
+
+The default runs use the recorded choices of the upstream optimizers. They
+recompute the program score matrices, refit the diagnosis model, run every
+held-out case, recompute the grades, and compare the complete ledger and
+tables. The Qwen path looks up the frozen replies for exact public prompts.
+A missing or modified response fails the check. For a faster regrade use
+`--analyze-only`. That command checks commitments against the ledger and
+recomputes the key summaries. It does not rerun an optimizer.
+
+Each replay creates a separate SQLite journal in `work/`. Repeat a command
+to resume a matching journal. Set `--out work/fresh-1` for a clean run. The
+checkpoint includes the code fingerprint, seed, input digests and model.
+A warm run reuses closed trials. Never overwrite a journal from a different
+protocol.
+
+## Execute the optimization code
+
+Use Python 3.13 and Git. Fetching dependencies is separate from the experiment.
+Read the linked upstream licenses. These commands retrieve pinned revisions,
+check source digests, then run the actual bounded SkillOpt updates and GEPA
+search over the same input grids.
+
+```sh
+python3 -B -m experiments.upstream.skillopt.adapter --fetch
+python3 -I -B experiments/upstream/gepa/reproduce.py prepare --fetch
+python3 -B -m experiments.reproduce compact --native
+python3 -B -m experiments.reproduce qwen --native
+```
+
+The procedures here are deterministic adaptations. The model never generates
+executable programs. A program selects a pair of probes for each symptom,
+then either applies a lookup learned on prior cases or composes positive
+probe responses. The latter was checked for every sign pattern against the
+Harness² scheduler. There are twelve schedules and two fallback rules.
+Leave-one-out fitting prevents a program from training on a row when
+computing its own training score. A two-stage run spends twelve proposals
+per optimizer, including its seed. The experiment logs rejected proposals,
+parent indices, panel reads, admitted procedures and choices. The selected
+indices are relative to each stage's listed subset.
+
+- [SkillOpt](../experiments/upstream/skillopt/README.md) uses the upstream
+  scheduler, text edit, scoring and strict validation gate. A training-only
+  proposer chooses from the finite menu.
+- [Harness²](../experiments/upstream/harness2/README.md) uses a data-only
+  proposer and composition rule with two observations. Real scheduler checks,
+  the demo and the separate routing subtask are reported individually.
+- [DSPy and GEPA](../experiments/upstream/gepa/README.md) use the native
+  search implementations. The matched proposer reviews training misses
+  deterministically. Follow that guide to replay the original recorded calls
+  and to install the optional DSPy dependencies.
+
+These adaptations put selection policies on the same feedback and experience
+budget. The upstream systems are more general. The table does not rank their
+out-of-the-box performance.
+
+## Generate new model replies
+
+Build the [GGUF worker](executors.md#direct-gguf-inference) and set
+`WEIGHTS` to the matching local model file. The recorded execution used a
+single CPU thread. The worker rejects a different weight digest.
+
+```sh
+mkdir -p work/new
+python3 -B -m experiments.infer work/bin/sf-gguf "$WEIGHTS" --threads 1 \
+  --state work/new/requests.sqlite3 --out work/new/responses.json
+```
+
+Use `--limit 3` to interrupt after three additional replies, then repeat
+without the limit. Keep all runs in the same directory until the last
+response is committed. The first appearance of each distinct public
+question determines physical inference order. The planner receives only the
+statistic request. Repeated prompts reuse the same reply. Every arm is
+charged for all logical requests, including cache hits. Score only after
+all required outputs are frozen. Different kernels and CPU architectures
+can change greedy decoding. Wall time is also machine-dependent.
+
+For a fresh study with new replies, use the pinned GEPA source directory in
+`PYTHONPATH` as shown below. To run the small local model instead, omit
+`--responses`. This command does not overwrite published evidence.
+
+```sh
+PYTHONPATH="$PWD/work/gepa/pinned/gepa/src" python3 -B -m experiments.study \
+  --state work/new/study.sqlite3 --out work/new/study \
+  --responses work/new/responses.json
+python3 -B -m experiments.analyze work/new/study --out work/new/study/summary.json
+python3 -B -m experiments.effort work/new/study --out work/new/study/effort.json
+python3 -B -m experiments.sensitivity work/new/study --out work/new/study/secondary.json
+python3 -B -m experiments.twins work/new/study --responses work/new/responses.json \
+  --out work/new/study/twins.json
+```
+
+## Reading a run directory
+
+| File | What to check |
+| --- | --- |
+| `manifest.json` | Source and model fingerprints, decision seals, sample sizes and lifetime limits |
+| `experience.jsonl.gz` | Complete binary success vectors and probe signs for 48 training and 16 validation cases |
+| `search.json` | Every strategy trial and optimizer stage, including unsuccessful procedures |
+| `checks.json` | Independent wins, preserved controls, losses and quarantined policies |
+| `audit.jsonl.gz` | One row per gate or evaluation job, with the predictions, reports, answer key and all counterfactual grades |
+| `summary.json` | Counts by phase, primary paired intervals and hindsight bounds |
+| `contrasts.json` | Paired differences for minimum repairs and correction work |
+| `effort.json` | Independent grading and the alternative reading of two ambiguous requests |
+| `twins.json` | Post hoc test using identical native outputs across different export faults |
+| `secondary.json` | Uniform schedule average, extra strategy controls and a rejected or accepted refit |
+| `upgrade.json` | Dependency counts, regressions and all 31 possible joint removals |
+
+A `Record.passed` list contains integer masks. Bit positions in ascending
+order mean guide, dialect, glossary, window and merge. Zero denotes the
+unchanged agent. Compare `predictions[arm].artifact` to the corresponding
+entry in `artifacts`. An empty success list means nothing in the two-edit
+menu worked. When multiple changes succeed, take the smallest number of
+set bits across the **whole** list. An additional edit may preserve success
+without being necessary.
+
+The independent assessor saw the 130 job inputs without the predictions
+or answer keys. [Its reference implementation](../experiments/assess.py)
+reads CSV pages directly. The edit proxy counts one replacement per wrong
+operation or value, plus minimum insertions, deletions and replacements of
+dated entries. It captures visible corrections, including rebuilding missing
+rows. It cannot estimate time per edit or the time to audit an answer.
+There were no human participants. We reran the two ambiguous “roll up”
+requests with a mean in place of a sum and retained both readings.
+
+## External software outcomes
+
+```sh
+python3 -B -m experiments.software --fetch --out work/software.json
+```
+
+The first run downloads only metadata and result ledgers from the pinned
+[SWE-bench archive](https://github.com/SWE-bench/experiments/tree/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified).
+The script uses GitHub CLI when available or the public contents API. Omit
+`--fetch` to rerun from the cache. Compare the result with the
+[published aggregate](../evidence/software/aggregate.json). It excludes
+patches, test content and trajectories.
+
+Each fold holds out an entire project. The tree sees only the initial
+mini-SWE-agent run's call count, reported cost and cost per call,
+discretized by training-fold tertiles. No resolution label is available
+at decision time. Reported totals include every input, including runs
+without a logged success. The fixed comparison selects the best one
+candidate on the other projects. The four checked submissions share a
+reported model tag and one attempt. A sensitivity run includes a fifth
+unchecked submission. Their original configurations and expenditures
+differ. This is a retrospective routing check, separate from the
+budget-matched experiment.
+
+## Optional DSPy parity check
+
+With the pinned [DSPy environment](../experiments/upstream/gepa/README.md)
+prepared, run the following for each model. The adapter has no live model
+fallback. It verifies every GEPA stage, including rejected mutations and
+score lookup counts.
+
+```sh
+PYTHONPATH="$PWD/work/gepa/pinned/dspy:$PWD/work/gepa/pinned/gepa/src" \
+  LITELLM_LOCAL_MODEL_COST_MAP=True DSPY_CACHEDIR="$PWD/work/dspy-cache" \
+  python3 -B -m experiments.parity evidence/compact
+```
+
+## How much unresolved work remains?
+
+```sh
+python3 -B -m experiments.workload --fetch --out work/workload.json
+python3 -B -m unittest experiments.test_workload -v
+```
+
+The [follow-up plan](software-plan.md) was committed before the analysis.
+The script checks all 500 IDs and the four effort bands against three
+fixed extracts of one public benchmark. It verifies the earlier project
+decisions before using the ratings and freezes a second policy on the
+earliest 300 records for a chronological evaluation of the next 200.
+Its only inputs at prediction time are measurements of the first attempt.
+The [aggregate](../evidence/software/workload.json) records all disagreements
+between the learned and fixed policies, plus workload by duration band.
+
+If every failed issue is handed off for a new implementation, the project
+folds leave 159 issues for learned routing and 157 for fixed routing. Among
+issues rated at least an hour, the counts are 30 and 34. The preferred
+method therefore depends on how jobs in different bands are valued.
+Chronologically, the learned router leaves 69 issues and the fixed router
+64. Both leave 11 rated at least an hour. These are original estimates
+of implementation difficulty. No one timed the review of the patches.

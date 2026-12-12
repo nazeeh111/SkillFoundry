@@ -1,0 +1,31 @@
+# Additional dependencies for the optional DSPy compiler replay, CPython 3.13.
+# DSPy and GEPA come from the pinned sources in reproduce.py.
+annotated-types==0.8.0
+anyio==4.16.0
+attrs==26.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+cloudpickle==3.1.3
+idna==3.22
+iniconfig==2.3.1
+jsonschema-specifications==2025.9.1
+jsonschema==4.26.0
+orjson==3.13.0
+packaging==26.4
+pluggy==1.7.0
+pydantic==2.14.4
+pydantic-core==2.50.5
+Pygments==2.21.0
+pytest==9.2.0
+PyYAML==6.0.3
+referencing==0.37.0
+requests==2.34.2
+rpds-py==2026.6.3
+tqdm==4.70.1
+typing-inspection==0.4.5
+typing-extensions==4.16.0
+urllib3==2.8.0
+cachetools @ git+https://github.com/tkem/cachetools.git@e1d6511a04d61a819c61691965b5bbdc7511418c
+diskcache @ git+https://github.com/grantjenks/python-diskcache.git@ebfa37cd99d7ef716ec452ad8af4b4276a8e2233
+json-repair @ git+https://github.com/mangiucugna/json_repair.git@2baf57b1ae0f751e510b8c656acdbcb6e08c4187
+regex @ git+https://github.com/mrabarnett/mrab-regex.git@a8b727e6ade374db771c0aa3d7e53325f8e7934a

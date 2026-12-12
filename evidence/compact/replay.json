@@ -1,0 +1,135 @@
+{
+  "calibration": {
+    "completed": 96,
+    "frozen": true,
+    "total": 96
+  },
+  "failure": {
+    "case": "seattle-2012-04-05",
+    "report": {
+      "entries": [],
+      "operation": "sum",
+      "value": null
+    },
+    "request": "Find the summation for this period."
+  },
+  "pass": true,
+  "repair": {
+    "change": "glossary+merge",
+    "joint_only": [
+      "glossary+merge"
+    ],
+    "minimum": [
+      "glossary+merge"
+    ],
+    "probes": [
+      [
+        "dialect",
+        0
+      ],
+      [
+        "merge",
+        1
+      ]
+    ],
+    "report": {
+      "entries": [
+        [
+          "2012-03-30",
+          "5.0"
+        ],
+        [
+          "2012-03-31",
+          "2.8"
+        ],
+        [
+          "2012-04-01",
+          "4.4"
+        ],
+        [
+          "2012-04-02",
+          "4.4"
+        ],
+        [
+          "2012-04-03",
+          "3.3"
+        ],
+        [
+          "2012-04-04",
+          "2.8"
+        ],
+        [
+          "2012-04-05",
+          "2.8"
+        ]
+      ],
+      "operation": "sum",
+      "value": "25.50"
+    },
+    "trials": {
+      "dialect": false,
+      "dialect+glossary": false,
+      "dialect+merge": false,
+      "dialect+window": false,
+      "glossary": false,
+      "glossary+merge": true,
+      "glossary+window": false,
+      "guide": false,
+      "guide+dialect": false,
+      "guide+glossary": false,
+      "guide+merge": false,
+      "guide+window": false,
+      "merge": false,
+      "native": false,
+      "window": false,
+      "window+merge": false
+    }
+  },
+  "unfamiliar": {
+    "after": {
+      "entries": [
+        [
+          "2020-03-01",
+          "12.0"
+        ],
+        [
+          "2020-03-02",
+          "16.0"
+        ],
+        [
+          "2020-03-03",
+          "20.5"
+        ],
+        [
+          "2020-03-04",
+          "15.0"
+        ]
+      ],
+      "operation": "max",
+      "value": "20.50"
+    },
+    "before": {
+      "entries": [],
+      "operation": "max",
+      "value": null
+    },
+    "case": "new-four-day-export",
+    "change": "glossary+merge",
+    "minimum": [
+      "glossary+merge"
+    ],
+    "pass": true,
+    "probes": [
+      [
+        "dialect",
+        0
+      ],
+      [
+        "merge",
+        1
+      ]
+    ],
+    "request": "Find the maximum for this period.",
+    "symptom": "empty"
+  }
+}

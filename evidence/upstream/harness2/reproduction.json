@@ -1,0 +1,84 @@
+{
+  "demo": {
+    "base_executions": 4,
+    "correct": {
+      "agg": 2,
+      "base": 0,
+      "seq": 2
+    },
+    "k": 2,
+    "model_calls": 0,
+    "prior_entries": [
+      {
+        "agg": 0,
+        "seq": 0
+      },
+      {
+        "agg": 1,
+        "seq": 1
+      }
+    ],
+    "resume_calls": 0,
+    "resume_prefix_verified": true,
+    "scripted_calls": 32,
+    "tasks": 2,
+    "unique_executions": 28
+  },
+  "lab_metadata": {
+    "dev": {
+      "areas": 24,
+      "cited": 24,
+      "criteria": 1473,
+      "max_profile_tokens": 132869,
+      "omitted_criteria": 102,
+      "stock_discovered": 23,
+      "work_types": {
+        "analyze": 7,
+        "draft": 8,
+        "research": 2,
+        "review": 7
+      }
+    },
+    "figure14_count_replay": {
+      "criteria": 77,
+      "failures_reported": 57,
+      "partial": 25.97
+    },
+    "original_tasks": 1251,
+    "pinned_paths": 1760,
+    "stock_discovered": 1143,
+    "stock_split_rejected": true,
+    "test": {
+      "areas": 24,
+      "cited": 100,
+      "criteria": 6310,
+      "max_profile_tokens": 1581122,
+      "omitted_criteria": 789,
+      "stock_discovered": 92,
+      "work_types": {
+        "analyze": 38,
+        "draft": 35,
+        "research": 4,
+        "review": 23
+      }
+    },
+    "test_sha256": "6c040bbc9fa5dac90f9128944cfe765f0bc5fb5d546b6da79c4a3ace37f304d7",
+    "verified_task_json_blobs": 124
+  },
+  "original_data": "38936c4f07aa20c84b79abff7b4ad82d1f5902a9",
+  "released_data": "b58a28ae9fde5ee4b810e53b4fd0a1915325a35d",
+  "source": "6868817518876de8fd170c6a8354daca273b6191",
+  "split": "c98a168014412c2333fca635cdcc0c6c901c0ade",
+  "table_arithmetic": {
+    "table6_macro_losses": {
+      "prompt": 1.5,
+      "scripts": 3.7,
+      "skills": 5.3
+    },
+    "tables1_2_contrasts": {
+      "jb": 4.5,
+      "lab": 11.8,
+      "wb": 11.5
+    }
+  }
+}

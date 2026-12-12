@@ -1,0 +1,153 @@
+{
+  "comparisons": {
+    "dialect vs glossary": {
+      "both_solvable": 8,
+      "counts": {
+        "fresh": {
+          "both_correct": 8,
+          "both_minimal_distinct": 8,
+          "different_action": 24,
+          "different_transcript": 24
+        },
+        "none": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "rule": {
+          "both_correct": 8,
+          "both_minimal_distinct": 8,
+          "different_action": 24,
+          "different_transcript": 24
+        },
+        "targeted": {
+          "both_correct": 8,
+          "both_minimal_distinct": 0,
+          "different_action": 24,
+          "different_transcript": 24
+        },
+        "uniform_expectation": {
+          "both_correct": 7.2,
+          "both_minimal_distinct": 0.0,
+          "different_action": 16.8,
+          "different_transcript": 16.8
+        }
+      },
+      "pairs": 24
+    },
+    "dialect+glossary vs dialect+merge": {
+      "both_solvable": 8,
+      "counts": {
+        "fresh": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 24,
+          "different_transcript": 24
+        },
+        "none": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "rule": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "targeted": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "uniform_expectation": {
+          "both_correct": 1.6,
+          "both_minimal_distinct": 1.6,
+          "different_action": 16.7,
+          "different_transcript": 16.8
+        }
+      },
+      "pairs": 24
+    },
+    "dialect+window vs dialect+merge": {
+      "both_solvable": 8,
+      "counts": {
+        "fresh": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "none": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "rule": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 16,
+          "different_transcript": 16
+        },
+        "targeted": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "uniform_expectation": {
+          "both_correct": 0.8,
+          "both_minimal_distinct": 0.8,
+          "different_action": 15.2,
+          "different_transcript": 16.8
+        }
+      },
+      "pairs": 24
+    },
+    "glossary+window vs glossary+merge": {
+      "both_solvable": 8,
+      "counts": {
+        "fresh": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "none": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "rule": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 16,
+          "different_transcript": 16
+        },
+        "targeted": {
+          "both_correct": 0,
+          "both_minimal_distinct": 0,
+          "different_action": 0,
+          "different_transcript": 0
+        },
+        "uniform_expectation": {
+          "both_correct": 0.0,
+          "both_minimal_distinct": 0.0,
+          "different_action": 10.4,
+          "different_transcript": 16.8
+        }
+      },
+      "pairs": 24
+    }
+  },
+  "decision_digest": "363d0f437c97f738d4bcce86be270608f0708c7a60320411bd892c758bb0806e",
+  "pairs_share_dates": true,
+  "planner": "qwen3-0.6b-q4_k_m/7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa-846e15d459460dd2f7193dcf3b05dca8a8a3dda89cb78a05c2dc3d291e307534",
+  "stage": "post hoc matched exports",
+  "unique_exports": 168
+}

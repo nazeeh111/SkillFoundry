@@ -1,0 +1,25 @@
+{
+  "all_fixture_cost_field_sum": 0.0035228,
+  "all_fixture_rows": 12,
+  "golden_prompt_sha256": "8f7ba5c8027965c0a51bcbb96afda72b125a379c5ad2d998a36a42a8fb8d1796",
+  "kind": "recorded DSPy GEPA compiler fixture with train equal to validation",
+  "new_inference_calls": 0,
+  "nominal_metric_calls": 5,
+  "observed_metric_calls": 10,
+  "recorded_reflections_used": 1,
+  "shared_set_hits": [
+    0,
+    1
+  ],
+  "shared_tasks": 2,
+  "sources": {
+    "dspy": {
+      "commit": "3e030d7e2f8d385a94226b0b34db4ffbf2e1cef6",
+      "files_sha256": "9378ab8dcc12e5aa1806aef9235210aea8d99dd65451cfdc1ee876a0890bd06b"
+    },
+    "gepa": {
+      "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+      "files_sha256": "ba608f07d04836009d301993170eb9d56c8b437a2edf9565e35fceb90dc679ee"
+    }
+  }
+}

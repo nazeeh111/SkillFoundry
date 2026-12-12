@@ -1,0 +1,468 @@
+{
+  "fixed-probes": {
+    "accepted": true,
+    "decisions": "dbe6c92dbee9f4ee2b8a6747dce51c2d9d09c5ae26c3dd1ee7a6f80f3e515d0c",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "fixed-strategy": {
+    "accepted": true,
+    "decisions": "e924ac01241270543ac9cd50b5606c8d8f8ec8050c642392ef510beb54a073c8",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "fresh": {
+    "accepted": true,
+    "decisions": "3aa9301240f6e592779260a0ca15dddfbc5d2b5870832448ce992eb986195106",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "gepa": {
+    "accepted": true,
+    "decisions": "ec04ff9e5bdd77618571480afa01bffda55a68195d8815255850a32023394d3c",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "gepa+h2": {
+    "accepted": true,
+    "decisions": "3aa9301240f6e592779260a0ca15dddfbc5d2b5870832448ce992eb986195106",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "gepa+skillopt": {
+    "accepted": true,
+    "decisions": "ec04ff9e5bdd77618571480afa01bffda55a68195d8815255850a32023394d3c",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "gepa+skillopt+h2": {
+    "accepted": true,
+    "decisions": "3aa9301240f6e592779260a0ca15dddfbc5d2b5870832448ce992eb986195106",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "history": {
+    "accepted": true,
+    "decisions": "9775842d54a9b5786eed864fe7e16d3ee8864592c0f18cac829336c784cda2b6",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "native": {
+    "accepted": false,
+    "decisions": "1c7b4acf9fcc2462f6c3f50707c38a1aafb7e1937e3267542ef6e6f74a4b526a",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "787f2a9910053e46799d538393a48a1a9d8fe79fc7ed63c10cfa0b59e04922e8",
+      "losses": [],
+      "passed": 1,
+      "total": 16,
+      "wins": []
+    }
+  },
+  "random": {
+    "accepted": true,
+    "decisions": "402ea8054a7e0b8fe98c503cdb3a3ddc16329272bbfc15f4287740fde782d74d",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "rule": {
+    "accepted": true,
+    "decisions": "3aa9301240f6e592779260a0ca15dddfbc5d2b5870832448ce992eb986195106",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "shuffled": {
+    "accepted": true,
+    "decisions": "ccd489029d988a3661659d012a237a7dc78f1aaf6ea30b06b9b27e0d2071de82",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "4aed1f3d74335b9847dc7dc768e2696908544faef613322bbc39f58f382e7796",
+      "losses": [],
+      "passed": 3,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "skillopt": {
+    "accepted": true,
+    "decisions": "ec04ff9e5bdd77618571480afa01bffda55a68195d8815255850a32023394d3c",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "skillopt+gepa": {
+    "accepted": true,
+    "decisions": "ec04ff9e5bdd77618571480afa01bffda55a68195d8815255850a32023394d3c",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "skillopt+gepa+h2": {
+    "accepted": true,
+    "decisions": "3aa9301240f6e592779260a0ca15dddfbc5d2b5870832448ce992eb986195106",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "skillopt+h2": {
+    "accepted": true,
+    "decisions": "3aa9301240f6e592779260a0ca15dddfbc5d2b5870832448ce992eb986195106",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "targeted": {
+    "accepted": true,
+    "decisions": "98a009ccd31c40839e4173fc90270f26f64680a9cada0bf5a799140f8e5216c4",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "bf8ec1f78f49ff4046a3191f52de8b9294373df7367b388b56b6f278b82a84fa",
+      "losses": [],
+      "passed": 5,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-07-29",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "targeted+h2": {
+    "accepted": true,
+    "decisions": "e788da94d2b4532a4c554a4eebc207c36a984643fe2fa2fb8b56315b89c6b181",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "6b2efdfe67392f7837ff0b805ead5bab3b93c6386eea7a5c9615f039f392311a",
+      "losses": [],
+      "passed": 4,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-09-23"
+      ]
+    }
+  },
+  "unprobed": {
+    "accepted": true,
+    "decisions": "da4491ec9de3e622ab57c6cf8036c06a672f66f216c562ed31e5864612185e74",
+    "regression": {
+      "baseline": 7,
+      "digest": "52d128fc1d1c6887bffcf94b47a5053edf80b29ad16422bf96fcc801768d4685",
+      "losses": [],
+      "passed": 7,
+      "total": 16,
+      "wins": []
+    },
+    "transfer": {
+      "baseline": 1,
+      "digest": "6b2efdfe67392f7837ff0b805ead5bab3b93c6386eea7a5c9615f039f392311a",
+      "losses": [],
+      "passed": 4,
+      "total": 16,
+      "wins": [
+        "seattle-2013-06-03",
+        "seattle-2013-06-27",
+        "seattle-2013-09-23"
+      ]
+    }
+  }
+}

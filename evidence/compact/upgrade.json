@@ -1,0 +1,619 @@
+{
+  "attempts": [
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2015-04-22",
+        "guide+glossary"
+      ],
+      "loss_digest": "aaabc4d9f7954b3a88620cdd2c5d303d9625d01a4de2a436b257e68eaa5838c1",
+      "lost": 3,
+      "remove": [
+        "guide"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "7d051efb96e69f3116b1fd63a7bd799cc299eac26126b8bcdaceae7b675cb27a",
+      "lost": 147,
+      "remove": [
+        "dialect"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-02-25",
+        "glossary"
+      ],
+      "loss_digest": "d1130480483399e728c07c86d0d1256fbcd01e707027f8db3bf5e958caa43e06",
+      "lost": 148,
+      "remove": [
+        "glossary"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-02-17",
+        "window"
+      ],
+      "loss_digest": "860d680aca2dc5552cf001c75855127465fbb3cb805bcc16393cbef327f1ab1f",
+      "lost": 129,
+      "remove": [
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "5a8836a5135e1b7576ee67c7d653d0d575f84e7bc0ff072928c964c960438fdf",
+      "lost": 135,
+      "remove": [
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "54468d294473ee660c4421e7aeb7c1e41738be71c88e33bd506dc3f53aab630b",
+      "lost": 150,
+      "remove": [
+        "guide",
+        "dialect"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-02-25",
+        "glossary"
+      ],
+      "loss_digest": "f067b7e2f68047722104f538a96dc7e4786a0b7e8d964844b7679695b5a672b9",
+      "lost": 150,
+      "remove": [
+        "guide",
+        "glossary"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-02-17",
+        "window"
+      ],
+      "loss_digest": "a4bbc2e7e522b1e01a643a45d1b751096f498c2b409c8ca43f285a188e9233e2",
+      "lost": 130,
+      "remove": [
+        "guide",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "6421a88eb5c1cc9dcdf8a314a2e60ef8914c39fff5837a57a2f61835f1d25375",
+      "lost": 138,
+      "remove": [
+        "guide",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "3685f996019945e47bd3c813b4fa5dffa3ef1ca22172aa5097de3d3c6f5fbc1f",
+      "lost": 287,
+      "remove": [
+        "dialect",
+        "glossary"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "632bbedae3e9598fb441818e14dc3e0b1f96d6eaf619f3a88d8f3ded36239d60",
+      "lost": 268,
+      "remove": [
+        "dialect",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "a2e4bb83f9e54ce45cfa21094605c2f2a9d881f9d2bd538d5c2ec863bf7f5962",
+      "lost": 276,
+      "remove": [
+        "dialect",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-02-17",
+        "window"
+      ],
+      "loss_digest": "318e1d6429cdca48a297329646caf6fed131a32db967c6c2d86651b1ce970212",
+      "lost": 271,
+      "remove": [
+        "glossary",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "f8a796f24e63a9dee61d222eb7d3b029ea1f71c88ede5b4e2d2e69311afa6ee1",
+      "lost": 275,
+      "remove": [
+        "glossary",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "b80e6cb84e419c0b3ac398c6471054a11c62a735d8b4caaa812cf3cf3726d466",
+      "lost": 256,
+      "remove": [
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "1f2b2c6833e2fcbd740281f9121356c7e48836ace8d7597ce850a036d581420f",
+      "lost": 289,
+      "remove": [
+        "guide",
+        "dialect",
+        "glossary"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "1188ff5cb1e616e6a4fe6f8e2192abe8cfab12a129c3dcf93aefe2831fd6918f",
+      "lost": 269,
+      "remove": [
+        "guide",
+        "dialect",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "5fdd0e9507deb92fe3867b049b591fbe7578fa35d1ef3749fe8a581651ab2f4c",
+      "lost": 279,
+      "remove": [
+        "guide",
+        "dialect",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-02-17",
+        "window"
+      ],
+      "loss_digest": "318e1d6429cdca48a297329646caf6fed131a32db967c6c2d86651b1ce970212",
+      "lost": 271,
+      "remove": [
+        "guide",
+        "glossary",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "c65e140e317c3afe54020d723137bdbe56aa2475deeb429cfecb189e1aad4a46",
+      "lost": 277,
+      "remove": [
+        "guide",
+        "glossary",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "12cf9fbbecf66e7f6823ea87bf5665d10bcb6eb7a05ad65b2e5a42b1593766f9",
+      "lost": 257,
+      "remove": [
+        "guide",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "acee042476975b70c5b8f26f9dd6c7afd728103ed55e52b3296c31cb58c7b9ff",
+      "lost": 402,
+      "remove": [
+        "dialect",
+        "glossary",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "45ab502e5bb0836106a59f2810ecbec6aa1fec4cd86bb242f7a7f4492c9daf7f",
+      "lost": 408,
+      "remove": [
+        "dialect",
+        "glossary",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "aebca174673fe6ca4321224bad58319e60283e622f7aed80d05f5ef0c83cd780",
+      "lost": 389,
+      "remove": [
+        "dialect",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "556d9c731aa024b0f1b5484d394926ef478ea3752d1f34c425a75caf6bfce635",
+      "lost": 390,
+      "remove": [
+        "glossary",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-24",
+        "dialect"
+      ],
+      "loss_digest": "acee042476975b70c5b8f26f9dd6c7afd728103ed55e52b3296c31cb58c7b9ff",
+      "lost": 402,
+      "remove": [
+        "guide",
+        "dialect",
+        "glossary",
+        "window"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "6ca823af730d010a85a7e0bbd89dd8eed8de24474e3efbb8073995719c749c57",
+      "lost": 410,
+      "remove": [
+        "guide",
+        "dialect",
+        "glossary",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "4b71ce0eae943d67c4473459903b8ea599c379f0cbe504e218c181dfd8ed4f4d",
+      "lost": 390,
+      "remove": [
+        "guide",
+        "dialect",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "556d9c731aa024b0f1b5484d394926ef478ea3752d1f34c425a75caf6bfce635",
+      "lost": 390,
+      "remove": [
+        "guide",
+        "glossary",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "3e6a577d066d2c98dba4c925911080428707459215c18c74e800f9c6ea991cf9",
+      "lost": 515,
+      "remove": [
+        "dialect",
+        "glossary",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    },
+    {
+      "covered": true,
+      "first_loss": [
+        "seattle-2012-01-16",
+        "merge"
+      ],
+      "loss_digest": "3e6a577d066d2c98dba4c925911080428707459215c18c74e800f9c6ea991cf9",
+      "lost": 515,
+      "remove": [
+        "guide",
+        "dialect",
+        "glossary",
+        "window",
+        "merge"
+      ],
+      "safe_on_replacement": false
+    }
+  ],
+  "baseline_dependencies": {
+    "dialect": 133,
+    "glossary": 147,
+    "guide": 55,
+    "merge": 115,
+    "window": 123
+  },
+  "cases": 206,
+  "from": "compact-v1-4f46930b6d84f74048fb4b490263ba520b25ac94220ef3d32c8d0b7c860f84e3",
+  "maximal_safe_sets_on_replacement": [],
+  "retire_now": [],
+  "to": "compact-v2-420f15b728e8176fe403fc6c939feac4e264417fc024ca5f4bb2b8b58b062444",
+  "upgrade_losses": [
+    [
+      "seattle-2013-02-27",
+      "guide"
+    ],
+    [
+      "seattle-2013-02-27",
+      "guide+dialect"
+    ],
+    [
+      "seattle-2013-02-27",
+      "guide+glossary"
+    ],
+    [
+      "seattle-2013-02-27",
+      "guide+window"
+    ],
+    [
+      "seattle-2013-02-27",
+      "guide+merge"
+    ],
+    [
+      "seattle-2013-08-14",
+      "guide"
+    ],
+    [
+      "seattle-2013-08-14",
+      "guide+dialect"
+    ],
+    [
+      "seattle-2013-08-14",
+      "guide+glossary"
+    ],
+    [
+      "seattle-2013-08-14",
+      "guide+window"
+    ],
+    [
+      "seattle-2013-08-14",
+      "guide+merge"
+    ],
+    [
+      "seattle-2014-01-29",
+      "native"
+    ],
+    [
+      "seattle-2014-01-29",
+      "guide"
+    ],
+    [
+      "seattle-2014-01-29",
+      "dialect"
+    ],
+    [
+      "seattle-2014-01-29",
+      "guide+dialect"
+    ],
+    [
+      "seattle-2014-01-29",
+      "glossary"
+    ],
+    [
+      "seattle-2014-01-29",
+      "guide+glossary"
+    ],
+    [
+      "seattle-2014-01-29",
+      "dialect+glossary"
+    ],
+    [
+      "seattle-2014-01-29",
+      "window"
+    ],
+    [
+      "seattle-2014-01-29",
+      "guide+window"
+    ],
+    [
+      "seattle-2014-01-29",
+      "dialect+window"
+    ],
+    [
+      "seattle-2014-01-29",
+      "glossary+window"
+    ],
+    [
+      "seattle-2014-01-29",
+      "merge"
+    ],
+    [
+      "seattle-2014-01-29",
+      "guide+merge"
+    ],
+    [
+      "seattle-2014-01-29",
+      "dialect+merge"
+    ],
+    [
+      "seattle-2014-01-29",
+      "glossary+merge"
+    ],
+    [
+      "seattle-2014-01-29",
+      "window+merge"
+    ],
+    [
+      "seattle-2014-05-21",
+      "guide"
+    ],
+    [
+      "seattle-2014-05-21",
+      "guide+dialect"
+    ],
+    [
+      "seattle-2014-05-21",
+      "guide+glossary"
+    ],
+    [
+      "seattle-2014-05-21",
+      "guide+window"
+    ],
+    [
+      "seattle-2014-05-21",
+      "guide+merge"
+    ],
+    [
+      "seattle-2015-04-06",
+      "guide+merge"
+    ],
+    [
+      "seattle-2015-06-17",
+      "glossary+merge"
+    ],
+    [
+      "seattle-2015-08-20",
+      "dialect+merge"
+    ],
+    [
+      "new-york-2015-08-20",
+      "dialect+merge"
+    ],
+    [
+      "seattle-2015-11-24",
+      "glossary+window"
+    ],
+    [
+      "new-york-2015-11-24",
+      "glossary+window"
+    ]
+  ],
+  "workflows": 3296
+}

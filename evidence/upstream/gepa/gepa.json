@@ -1,0 +1,25 @@
+{
+  "final_line_integer_hits": [
+    1,
+    2
+  ],
+  "golden_prompt_sha256": "08e651f42d8eade072d1699c79e83a863a4599d6c02b978313c43c604280f0f4",
+  "kind": "recorded GEPA optimization on AIME 2022-24",
+  "new_inference_calls": 0,
+  "nominal_metric_calls": 30,
+  "observed_metric_calls": 32,
+  "recorded_reflections": 2,
+  "rejected_on_subsample": 1,
+  "sampled_training_tasks": 6,
+  "sources": {
+    "gepa": {
+      "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+      "files_sha256": "ba608f07d04836009d301993170eb9d56c8b437a2edf9565e35fceb90dc679ee"
+    }
+  },
+  "upstream_validation_hits": [
+    0,
+    1
+  ],
+  "validation_tasks": 10
+}

@@ -1,0 +1,17 @@
+{
+  "fixture_checks": 3,
+  "model_calls": 0,
+  "paired_reader": "textutil",
+  "pandoc_fixture_revision": "3dde36a9ddd68b8677397d9c59c891d9b8763b89",
+  "public_fixture_results": {
+    "inline": {
+      "former_word_visible": true,
+      "new_word_visible": true
+    },
+    "tracked": {
+      "former_word_visible": false,
+      "new_word_visible": true
+    }
+  },
+  "source": "6868817518876de8fd170c6a8354daca273b6191"
+}

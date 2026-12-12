@@ -1,0 +1,212 @@
+{
+  "chronological": {
+    "correct": {
+      "empirical_same_queries": 63,
+      "empirical_tree": 63,
+      "positive_same_queries": 32,
+      "targeted": 65
+    },
+    "missed_minimum_to_selected": {
+      "dialect+merge -> dialect": 8,
+      "dialect+window -> dialect": 5,
+      "glossary+window -> glossary": 8,
+      "guide+dialect -> dialect": 4,
+      "guide+glossary -> glossary": 1,
+      "guide+window -> window": 4,
+      "unavailable -> dialect": 1,
+      "unavailable -> glossary": 1,
+      "unavailable -> glossary+merge": 1,
+      "unavailable -> merge": 1,
+      "unavailable -> native": 3,
+      "window+merge -> merge": 8
+    },
+    "n": 110,
+    "paired_ci": [
+      -12.203,
+      -2.308
+    ],
+    "targeted_minus_expected_pp": -7.455,
+    "uniform_expected": 73.2
+  },
+  "continual": {
+    "control": {
+      "candidate": 9,
+      "gain": 0,
+      "loss": 1,
+      "previous": 10,
+      "tasks": 12
+    },
+    "earlier_replay": {
+      "candidate": 17,
+      "gain": 0,
+      "loss": 2,
+      "previous": 19,
+      "tasks": 24
+    },
+    "extra_scored": 24,
+    "gate": {
+      "candidate": 9,
+      "gain": 0,
+      "loss": 0,
+      "previous": 9,
+      "tasks": 12
+    },
+    "later_cases": {
+      "candidate": 10,
+      "gain": 0,
+      "loss": 1,
+      "previous": 11,
+      "tasks": 14
+    },
+    "new_pairs": {
+      "candidate": 16,
+      "gain": 0,
+      "loss": 0,
+      "previous": 16,
+      "tasks": 48
+    },
+    "promoted": false
+  },
+  "hard": {
+    "correct": {
+      "empirical_same_queries": 8,
+      "empirical_tree": 8,
+      "positive_same_queries": 12,
+      "targeted": 16
+    },
+    "missed_minimum_to_selected": {
+      "dialect+merge -> dialect": 8,
+      "glossary+window -> glossary": 8,
+      "guide+dialect -> dialect": 4,
+      "guide+window -> window": 4,
+      "window+merge -> merge": 8
+    },
+    "n": 48,
+    "paired_ci": [
+      -28.333,
+      -15.0
+    ],
+    "targeted_minus_expected_pp": -21.667,
+    "uniform_expected": 26.4
+  },
+  "independent": {
+    "correct": {
+      "empirical_same_queries": 10,
+      "empirical_tree": 10,
+      "positive_same_queries": 7,
+      "targeted": 10
+    },
+    "missed_minimum_to_selected": {
+      "dialect+merge -> dialect": 1,
+      "dialect+window -> dialect": 1,
+      "glossary+window -> glossary": 1,
+      "unavailable -> glossary": 4,
+      "unavailable -> glossary+merge": 1,
+      "unavailable -> merge": 2
+    },
+    "n": 20,
+    "paired_ci": [
+      -8.0,
+      0.0
+    ],
+    "targeted_minus_expected_pp": -3.0,
+    "uniform_expected": 10.6
+  },
+  "recovery": {
+    "correct": {
+      "empirical_same_queries": 21,
+      "empirical_tree": 21,
+      "positive_same_queries": 8,
+      "targeted": 19
+    },
+    "missed_minimum_to_selected": {
+      "dialect+window -> dialect": 2,
+      "unavailable -> dialect": 1,
+      "unavailable -> glossary": 1,
+      "unavailable -> merge": 1
+    },
+    "n": 24,
+    "paired_ci": [
+      0.0,
+      18.333
+    ],
+    "targeted_minus_expected_pp": 8.333,
+    "uniform_expected": 17.0
+  },
+  "regression_gate": {
+    "correct": {
+      "empirical_same_queries": 14,
+      "empirical_tree": 14,
+      "positive_same_queries": 14,
+      "targeted": 14
+    },
+    "missed_minimum_to_selected": {
+      "unavailable -> native": 2
+    },
+    "n": 16,
+    "paired_ci": [
+      0.0,
+      0.0
+    ],
+    "targeted_minus_expected_pp": 0.0,
+    "uniform_expected": 14.0
+  },
+  "retention": {
+    "correct": {
+      "empirical_same_queries": 13,
+      "empirical_tree": 13,
+      "positive_same_queries": 5,
+      "targeted": 11
+    },
+    "missed_minimum_to_selected": {
+      "dialect+window -> dialect": 1,
+      "guide+glossary -> glossary": 1,
+      "unavailable -> native": 1
+    },
+    "n": 14,
+    "paired_ci": [
+      -10.0,
+      11.429
+    ],
+    "targeted_minus_expected_pp": 0.0,
+    "uniform_expected": 11.0
+  },
+  "reuse": {
+    "correct": {
+      "empirical_same_queries": 21,
+      "empirical_tree": 21,
+      "positive_same_queries": 7,
+      "targeted": 19
+    },
+    "missed_minimum_to_selected": {
+      "dialect+window -> dialect": 2,
+      "unavailable -> glossary+merge": 1,
+      "unavailable -> native": 2
+    },
+    "n": 24,
+    "paired_ci": [
+      -3.333,
+      6.667
+    ],
+    "targeted_minus_expected_pp": 0.833,
+    "uniform_expected": 18.8
+  },
+  "transfer_gate": {
+    "correct": {
+      "empirical_same_queries": 15,
+      "empirical_tree": 15,
+      "positive_same_queries": 7,
+      "targeted": 15
+    },
+    "missed_minimum_to_selected": {
+      "unavailable -> glossary": 1
+    },
+    "n": 16,
+    "paired_ci": [
+      0.0,
+      11.25
+    ],
+    "targeted_minus_expected_pp": 3.75,
+    "uniform_expected": 14.4
+  }
+}

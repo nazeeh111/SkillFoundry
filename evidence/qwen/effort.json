@@ -1,0 +1,533 @@
+{
+  "ambiguous_sums_regraded_as_means": [
+    "seattle-2014-09-18",
+    "seattle-2014-12-07"
+  ],
+  "blank_actions": 1122,
+  "by_arm": {
+    "all": {
+      "fixed-probes": {
+        "actions": 307,
+        "correct": 23,
+        "correct_alternative": 23,
+        "entry_edits": 112,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 101
+      },
+      "fixed-strategy": {
+        "actions": 311,
+        "correct": 23,
+        "correct_alternative": 23,
+        "entry_edits": 116,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 101
+      },
+      "fresh": {
+        "actions": 292,
+        "correct": 26,
+        "correct_alternative": 26,
+        "entry_edits": 101,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 97
+      },
+      "gepa": {
+        "actions": 414,
+        "correct": 19,
+        "correct_alternative": 19,
+        "entry_edits": 216,
+        "operation_edits": 94,
+        "rebuild": 8,
+        "value_edits": 104
+      },
+      "gepa+h2": {
+        "actions": 292,
+        "correct": 26,
+        "correct_alternative": 26,
+        "entry_edits": 101,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 97
+      },
+      "gepa+skillopt": {
+        "actions": 414,
+        "correct": 19,
+        "correct_alternative": 19,
+        "entry_edits": 216,
+        "operation_edits": 94,
+        "rebuild": 8,
+        "value_edits": 104
+      },
+      "gepa+skillopt+h2": {
+        "actions": 292,
+        "correct": 26,
+        "correct_alternative": 26,
+        "entry_edits": 101,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 97
+      },
+      "history": {
+        "actions": 371,
+        "correct": 19,
+        "correct_alternative": 19,
+        "entry_edits": 173,
+        "operation_edits": 94,
+        "rebuild": 8,
+        "value_edits": 104
+      },
+      "native": {
+        "actions": 812,
+        "correct": 5,
+        "correct_alternative": 5,
+        "entry_edits": 597,
+        "operation_edits": 94,
+        "rebuild": 54,
+        "value_edits": 121
+      },
+      "random": {
+        "actions": 359,
+        "correct": 23,
+        "correct_alternative": 23,
+        "entry_edits": 162,
+        "operation_edits": 94,
+        "rebuild": 13,
+        "value_edits": 103
+      },
+      "rule": {
+        "actions": 328,
+        "correct": 23,
+        "correct_alternative": 23,
+        "entry_edits": 133,
+        "operation_edits": 94,
+        "rebuild": 8,
+        "value_edits": 101
+      },
+      "shuffled": {
+        "actions": 557,
+        "correct": 13,
+        "correct_alternative": 13,
+        "entry_edits": 352,
+        "operation_edits": 94,
+        "rebuild": 33,
+        "value_edits": 111
+      },
+      "skillopt": {
+        "actions": 414,
+        "correct": 19,
+        "correct_alternative": 19,
+        "entry_edits": 216,
+        "operation_edits": 94,
+        "rebuild": 8,
+        "value_edits": 104
+      },
+      "skillopt+gepa": {
+        "actions": 414,
+        "correct": 19,
+        "correct_alternative": 19,
+        "entry_edits": 216,
+        "operation_edits": 94,
+        "rebuild": 8,
+        "value_edits": 104
+      },
+      "skillopt+gepa+h2": {
+        "actions": 292,
+        "correct": 26,
+        "correct_alternative": 26,
+        "entry_edits": 101,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 97
+      },
+      "skillopt+h2": {
+        "actions": 292,
+        "correct": 26,
+        "correct_alternative": 26,
+        "entry_edits": 101,
+        "operation_edits": 94,
+        "rebuild": 3,
+        "value_edits": 97
+      },
+      "targeted": {
+        "actions": 335,
+        "correct": 23,
+        "correct_alternative": 23,
+        "entry_edits": 140,
+        "operation_edits": 94,
+        "rebuild": 7,
+        "value_edits": 101
+      },
+      "targeted+h2": {
+        "actions": 541,
+        "correct": 16,
+        "correct_alternative": 16,
+        "entry_edits": 339,
+        "operation_edits": 94,
+        "rebuild": 33,
+        "value_edits": 108
+      },
+      "unprobed": {
+        "actions": 540,
+        "correct": 16,
+        "correct_alternative": 16,
+        "entry_edits": 337,
+        "operation_edits": 94,
+        "rebuild": 33,
+        "value_edits": 109
+      }
+    },
+    "chronological": {
+      "fixed-probes": {
+        "actions": 244,
+        "correct": 21,
+        "correct_alternative": 21,
+        "entry_edits": 83,
+        "operation_edits": 77,
+        "rebuild": 0,
+        "value_edits": 84
+      },
+      "fixed-strategy": {
+        "actions": 251,
+        "correct": 21,
+        "correct_alternative": 21,
+        "entry_edits": 90,
+        "operation_edits": 77,
+        "rebuild": 1,
+        "value_edits": 84
+      },
+      "fresh": {
+        "actions": 227,
+        "correct": 24,
+        "correct_alternative": 24,
+        "entry_edits": 70,
+        "operation_edits": 77,
+        "rebuild": 0,
+        "value_edits": 80
+      },
+      "gepa": {
+        "actions": 344,
+        "correct": 17,
+        "correct_alternative": 17,
+        "entry_edits": 180,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 87
+      },
+      "gepa+h2": {
+        "actions": 227,
+        "correct": 24,
+        "correct_alternative": 24,
+        "entry_edits": 70,
+        "operation_edits": 77,
+        "rebuild": 0,
+        "value_edits": 80
+      },
+      "gepa+skillopt": {
+        "actions": 344,
+        "correct": 17,
+        "correct_alternative": 17,
+        "entry_edits": 180,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 87
+      },
+      "gepa+skillopt+h2": {
+        "actions": 227,
+        "correct": 24,
+        "correct_alternative": 24,
+        "entry_edits": 70,
+        "operation_edits": 77,
+        "rebuild": 0,
+        "value_edits": 80
+      },
+      "history": {
+        "actions": 303,
+        "correct": 17,
+        "correct_alternative": 17,
+        "entry_edits": 139,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 87
+      },
+      "native": {
+        "actions": 721,
+        "correct": 3,
+        "correct_alternative": 3,
+        "entry_edits": 540,
+        "operation_edits": 77,
+        "rebuild": 43,
+        "value_edits": 104
+      },
+      "random": {
+        "actions": 298,
+        "correct": 21,
+        "correct_alternative": 21,
+        "entry_edits": 136,
+        "operation_edits": 77,
+        "rebuild": 10,
+        "value_edits": 85
+      },
+      "rule": {
+        "actions": 263,
+        "correct": 21,
+        "correct_alternative": 21,
+        "entry_edits": 102,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 84
+      },
+      "shuffled": {
+        "actions": 480,
+        "correct": 11,
+        "correct_alternative": 11,
+        "entry_edits": 309,
+        "operation_edits": 77,
+        "rebuild": 25,
+        "value_edits": 94
+      },
+      "skillopt": {
+        "actions": 344,
+        "correct": 17,
+        "correct_alternative": 17,
+        "entry_edits": 180,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 87
+      },
+      "skillopt+gepa": {
+        "actions": 344,
+        "correct": 17,
+        "correct_alternative": 17,
+        "entry_edits": 180,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 87
+      },
+      "skillopt+gepa+h2": {
+        "actions": 227,
+        "correct": 24,
+        "correct_alternative": 24,
+        "entry_edits": 70,
+        "operation_edits": 77,
+        "rebuild": 0,
+        "value_edits": 80
+      },
+      "skillopt+h2": {
+        "actions": 227,
+        "correct": 24,
+        "correct_alternative": 24,
+        "entry_edits": 70,
+        "operation_edits": 77,
+        "rebuild": 0,
+        "value_edits": 80
+      },
+      "targeted": {
+        "actions": 272,
+        "correct": 21,
+        "correct_alternative": 21,
+        "entry_edits": 111,
+        "operation_edits": 77,
+        "rebuild": 4,
+        "value_edits": 84
+      },
+      "targeted+h2": {
+        "actions": 462,
+        "correct": 14,
+        "correct_alternative": 14,
+        "entry_edits": 294,
+        "operation_edits": 77,
+        "rebuild": 25,
+        "value_edits": 91
+      },
+      "unprobed": {
+        "actions": 463,
+        "correct": 14,
+        "correct_alternative": 14,
+        "entry_edits": 294,
+        "operation_edits": 77,
+        "rebuild": 25,
+        "value_edits": 92
+      }
+    },
+    "independent": {
+      "fixed-probes": {
+        "actions": 63,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 29,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "fixed-strategy": {
+        "actions": 60,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 26,
+        "operation_edits": 17,
+        "rebuild": 2,
+        "value_edits": 17
+      },
+      "fresh": {
+        "actions": 65,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 31,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "gepa": {
+        "actions": 70,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 36,
+        "operation_edits": 17,
+        "rebuild": 4,
+        "value_edits": 17
+      },
+      "gepa+h2": {
+        "actions": 65,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 31,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "gepa+skillopt": {
+        "actions": 70,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 36,
+        "operation_edits": 17,
+        "rebuild": 4,
+        "value_edits": 17
+      },
+      "gepa+skillopt+h2": {
+        "actions": 65,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 31,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "history": {
+        "actions": 68,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 34,
+        "operation_edits": 17,
+        "rebuild": 4,
+        "value_edits": 17
+      },
+      "native": {
+        "actions": 91,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 57,
+        "operation_edits": 17,
+        "rebuild": 11,
+        "value_edits": 17
+      },
+      "random": {
+        "actions": 61,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 26,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 18
+      },
+      "rule": {
+        "actions": 65,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 31,
+        "operation_edits": 17,
+        "rebuild": 4,
+        "value_edits": 17
+      },
+      "shuffled": {
+        "actions": 77,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 43,
+        "operation_edits": 17,
+        "rebuild": 8,
+        "value_edits": 17
+      },
+      "skillopt": {
+        "actions": 70,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 36,
+        "operation_edits": 17,
+        "rebuild": 4,
+        "value_edits": 17
+      },
+      "skillopt+gepa": {
+        "actions": 70,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 36,
+        "operation_edits": 17,
+        "rebuild": 4,
+        "value_edits": 17
+      },
+      "skillopt+gepa+h2": {
+        "actions": 65,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 31,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "skillopt+h2": {
+        "actions": 65,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 31,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "targeted": {
+        "actions": 63,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 29,
+        "operation_edits": 17,
+        "rebuild": 3,
+        "value_edits": 17
+      },
+      "targeted+h2": {
+        "actions": 79,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 45,
+        "operation_edits": 17,
+        "rebuild": 8,
+        "value_edits": 17
+      },
+      "unprobed": {
+        "actions": 77,
+        "correct": 2,
+        "correct_alternative": 2,
+        "entry_edits": 43,
+        "operation_edits": 17,
+        "rebuild": 8,
+        "value_edits": 17
+      }
+    }
+  },
+  "dated_pairs": 862,
+  "human_participants": 0,
+  "human_time": null,
+  "reference_agreement": 130,
+  "scope": "Count minimum row edits, statistic changes and value changes. No timing conversion."
+}
