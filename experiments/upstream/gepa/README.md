@@ -61,6 +61,15 @@ including its padding conventions. The upstream substring scorer goes from
 0/10 to 1/10. A secondary check accepting a single integer on the final line
 even with markup goes from 1/10 to 2/10. Those ten rows were used for selection.
 
+## Cross-project skill choice
+
+A [second archive](transfer.md) records 496 coding-agent executions, 33
+AIME proposals and 399 directly matched ARC-AGI test pairs. The release
+contains one incomplete ARC-AGI grade and a discrepancy with the paper's
+Haiku pass rate. The [follow-up](transfer.md) describes the reanalysis,
+a simpler post-hoc control, time and costs. The scripts read Git blobs
+without loading weights, generated code or optimizer checkpoints.
+
 ## Optional DSPy checks
 
 Use CPython 3.13 with a C compiler for the regex extension. [Dependency pins](requirements.txt)
