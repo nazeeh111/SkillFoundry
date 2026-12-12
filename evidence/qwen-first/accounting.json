@@ -1,0 +1,523 @@
+{
+  "arms": {
+    "fixed-probes": {
+      "all_cases": 130,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 279,
+      "evaluation_tokens": 17672,
+      "lifetime_routes": 1911,
+      "lifetime_tokens": 116659,
+      "selector_validation_choices": 384,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      }
+    },
+    "fixed-strategy": {
+      "all_cases": 130,
+      "candidates": 0,
+      "evaluation_probes": 260,
+      "evaluation_routes": 259,
+      "evaluation_tokens": 16425,
+      "lifetime_routes": 1891,
+      "lifetime_tokens": 115412,
+      "selector_validation_choices": 0,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      }
+    },
+    "fresh": {
+      "all_cases": 130,
+      "candidates": 0,
+      "evaluation_probes": 260,
+      "evaluation_routes": 278,
+      "evaluation_tokens": 17597,
+      "lifetime_routes": 1910,
+      "lifetime_tokens": 116584,
+      "selector_validation_choices": 0,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      }
+    },
+    "gepa": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 268,
+      "evaluation_tokens": 16972,
+      "lifetime_routes": 1900,
+      "lifetime_tokens": 115959,
+      "panel_reads": 13466,
+      "program": 0,
+      "rejected": 19,
+      "stages": 1,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -1.739,
+          14.953
+        ],
+        "clusters": 86,
+        "losses": 3,
+        "n": 110,
+        "points": 6.364,
+        "wins": 10
+      },
+      "validation_reward_gap": 0.0
+    },
+    "gepa+h2": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 278,
+      "evaluation_tokens": 17597,
+      "lifetime_routes": 1910,
+      "lifetime_tokens": 116584,
+      "panel_reads": 13434,
+      "program": 0,
+      "rejected": 21,
+      "stages": 1,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      },
+      "validation_reward_gap": 0.0
+    },
+    "gepa+skillopt": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 268,
+      "evaluation_tokens": 16972,
+      "lifetime_routes": 1900,
+      "lifetime_tokens": 115959,
+      "panel_reads": 4082,
+      "program": 0,
+      "rejected": 18,
+      "stages": 2,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -1.739,
+          14.953
+        ],
+        "clusters": 86,
+        "losses": 3,
+        "n": 110,
+        "points": 6.364,
+        "wins": 10
+      },
+      "validation_reward_gap": 0.0
+    },
+    "gepa+skillopt+h2": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 278,
+      "evaluation_tokens": 17597,
+      "lifetime_routes": 1910,
+      "lifetime_tokens": 116584,
+      "panel_reads": 4018,
+      "program": 0,
+      "rejected": 22,
+      "stages": 2,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      },
+      "validation_reward_gap": 0.0
+    },
+    "history": {
+      "all_cases": 130,
+      "candidates": 0,
+      "evaluation_probes": 260,
+      "evaluation_routes": 282,
+      "evaluation_tokens": 17903,
+      "lifetime_routes": 1914,
+      "lifetime_tokens": 116890,
+      "selector_validation_choices": 0,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          15.652
+        ],
+        "clusters": 86,
+        "losses": 2,
+        "n": 110,
+        "points": 7.273,
+        "wins": 10
+      }
+    },
+    "native": {
+      "all_cases": 130,
+      "candidates": 0,
+      "evaluation_probes": 0,
+      "evaluation_routes": 130,
+      "evaluation_tokens": 8261,
+      "lifetime_routes": 1762,
+      "lifetime_tokens": 107248,
+      "selector_validation_choices": 0,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          22.727,
+          42.991
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 32.727,
+        "wins": 36
+      }
+    },
+    "random": {
+      "all_cases": 130,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 285,
+      "evaluation_tokens": 18004,
+      "lifetime_routes": 1917,
+      "lifetime_tokens": 116991,
+      "selector_validation_choices": 384,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -2.679,
+          10.526
+        ],
+        "clusters": 86,
+        "losses": 2,
+        "n": 110,
+        "points": 3.636,
+        "wins": 6
+      }
+    },
+    "rule": {
+      "all_cases": 130,
+      "candidates": 0,
+      "evaluation_probes": 260,
+      "evaluation_routes": 293,
+      "evaluation_tokens": 18517,
+      "lifetime_routes": 1925,
+      "lifetime_tokens": 117504,
+      "selector_validation_choices": 0,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -4.762,
+          12.727
+        ],
+        "clusters": 86,
+        "losses": 6,
+        "n": 110,
+        "points": 3.636,
+        "wins": 10
+      }
+    },
+    "shuffled": {
+      "all_cases": 130,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 260,
+      "evaluation_tokens": 16469,
+      "lifetime_routes": 1892,
+      "lifetime_tokens": 115456,
+      "selector_validation_choices": 384,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -8.182,
+          6.306
+        ],
+        "clusters": 86,
+        "losses": 7,
+        "n": 110,
+        "points": -0.909,
+        "wins": 6
+      }
+    },
+    "skillopt": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 268,
+      "evaluation_tokens": 16972,
+      "lifetime_routes": 1900,
+      "lifetime_tokens": 115959,
+      "panel_reads": 1536,
+      "program": 0,
+      "rejected": 23,
+      "stages": 1,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -1.739,
+          14.953
+        ],
+        "clusters": 86,
+        "losses": 3,
+        "n": 110,
+        "points": 6.364,
+        "wins": 10
+      },
+      "validation_reward_gap": 0.0
+    },
+    "skillopt+gepa": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 268,
+      "evaluation_tokens": 16972,
+      "lifetime_routes": 1900,
+      "lifetime_tokens": 115959,
+      "panel_reads": 4034,
+      "program": 0,
+      "rejected": 21,
+      "stages": 2,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          -1.739,
+          14.953
+        ],
+        "clusters": 86,
+        "losses": 3,
+        "n": 110,
+        "points": 6.364,
+        "wins": 10
+      },
+      "validation_reward_gap": 0.0
+    },
+    "skillopt+gepa+h2": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 278,
+      "evaluation_tokens": 17597,
+      "lifetime_routes": 1910,
+      "lifetime_tokens": 116584,
+      "panel_reads": 4018,
+      "program": 0,
+      "rejected": 22,
+      "stages": 2,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      },
+      "validation_reward_gap": 0.0
+    },
+    "skillopt+h2": {
+      "all_cases": 130,
+      "best_on_full_validation_panel": true,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 278,
+      "evaluation_tokens": 17597,
+      "lifetime_routes": 1910,
+      "lifetime_tokens": 116584,
+      "panel_reads": 1536,
+      "program": 0,
+      "rejected": 23,
+      "stages": 1,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      },
+      "validation_reward_gap": 0.0
+    },
+    "targeted": {
+      "all_cases": 130,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 270,
+      "evaluation_tokens": 17102,
+      "lifetime_routes": 1902,
+      "lifetime_tokens": 116089,
+      "selector_validation_choices": 384,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 0.0,
+        "wins": 0
+      }
+    },
+    "targeted+h2": {
+      "all_cases": 130,
+      "candidates": 24,
+      "evaluation_probes": 260,
+      "evaluation_routes": 246,
+      "evaluation_tokens": 15617,
+      "lifetime_routes": 1878,
+      "lifetime_tokens": 114604,
+      "selector_validation_choices": 384,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          7.207,
+          22.807
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 14.545,
+        "wins": 16
+      }
+    },
+    "unprobed": {
+      "all_cases": 130,
+      "candidates": 24,
+      "evaluation_probes": 0,
+      "evaluation_routes": 239,
+      "evaluation_tokens": 15156,
+      "lifetime_routes": 1871,
+      "lifetime_tokens": 114143,
+      "selector_validation_choices": 384,
+      "targeted_minus_arm_dated": {
+        "ci95": [
+          0.0,
+          12.069
+        ],
+        "clusters": 86,
+        "losses": 0,
+        "n": 110,
+        "points": 5.455,
+        "wins": 6
+      }
+    }
+  },
+  "common": {
+    "evaluation_cases": 130,
+    "max_evaluation_probes": 260,
+    "max_evaluation_routes": 390,
+    "max_evaluation_tokens": 24746,
+    "max_proposals": 24,
+    "post_score_audit_probes": 650,
+    "post_score_audit_reports": 2080,
+    "prior_cases": 96,
+    "prior_probes": 480,
+    "prior_routes": 1632,
+    "prior_scored_reports": 1536,
+    "prior_tokens": 98987
+  },
+  "components": {
+    "atom_gate": {
+      "dialect": true,
+      "glossary": true,
+      "guide": true,
+      "merge": true,
+      "window": false
+    },
+    "blocked_by": [
+      "window"
+    ],
+    "package_digest": "96c3ff26ef292be965f24ae3e1f818e6a8013592af4ca852d9e276578d430074",
+    "retained": [
+      "dialect",
+      "glossary",
+      "guide",
+      "merge"
+    ],
+    "selector_gate": false
+  },
+  "dated_discordances": {
+    "random:minimum": 2,
+    "targeted:minimum": 6
+  },
+  "inference": {
+    "call_seconds": 3956.002,
+    "input_tokens": 7052,
+    "output_tokens": 362,
+    "reuses_existing_inference": true,
+    "table": "13b3ab0bec0d707700b310220d6babbe2929da430db0ea0346a648c301b3539e",
+    "unique_prompts": 116
+  },
+  "source": "4ae85c11b13f9477530d72119734c3ce8892d2cba79ff2042ca86f25aeb99ebc",
+  "uniform_schedules": {
+    "choices": "f62afa56f792d473c5f302035f81b034b3fffc37c864cb4b50a453aef34b7132",
+    "correct": {
+      "cases": 110,
+      "chance_at_least_targeted": 0.66204075,
+      "date_bootstrap_ci95_pp": [
+        -4.545,
+        4.274
+      ],
+      "expected": 46.4,
+      "random_assignment_central95": [
+        43,
+        50
+      ],
+      "targeted": 46,
+      "targeted_minus_expectation_pp": -0.3636
+    },
+    "minimum_repair": {
+      "cases": 100,
+      "chance_at_least_targeted": 0.00131796,
+      "date_bootstrap_ci95_pp": [
+        2.418,
+        16.471
+      ],
+      "expected": 26.8,
+      "random_assignment_central95": [
+        21,
+        32
+      ],
+      "targeted": 36,
+      "targeted_minus_expectation_pp": 9.2
+    }
+  }
+}

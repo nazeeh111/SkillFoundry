@@ -197,3 +197,37 @@ method therefore depends on how jobs in different bands are valued.
 Chronologically, the learned router leaves 69 issues and the fixed router
 64. Both leave 11 rated at least an hour. These are original estimates
 of implementation difficulty. No one timed the review of the patches.
+
+## Additional analyses
+
+[The analysis plan](analysis.md) separates the learned choice of questions
+from the learned choice of changes. Two additional files accompany each
+study. `diagnosis.json` checks matched transcripts, the distribution of
+paired outcomes and the six harder input combinations. `accounting.json`
+rebuilds resource charges and component gates. It also gives the exact
+distribution of correct or minimum repairs under new uniform diagnostic
+assignments. `checks.json` grades each comparison policy in isolation.
+The package library also checks every required component independently.
+For example, the original letter-based Qwen selector passes its own check
+but cannot be activated because the window component lacks a passing gate.
+
+```sh
+python3 -B -m unittest experiments.test_mechanisms -v
+python3 -B -m experiments.reproduce qwen-first
+```
+
+The [interface checks](format-plan.md) use the same weights. The first
+reuses the original 116 replies without any new inference. It accepts
+the first answer letter even when later text disagrees. It is excluded
+from the default CLI. The second uses a fixed system prompt with ordinary
+names of statistics. To collect those responses with a local worker, run
+
+```sh
+python3 -B -u -m experiments.formats generate \
+  --binary work/bin/sf-gguf --weights "$WEIGHTS" \
+  --state work/new/words.sqlite3 --out work/new/words.json
+```
+
+Pass `--limit 3` to checkpoint the first three, then repeat without the
+limit. The word experiment reuses only the system instructions between
+requests. Each row includes logical input length even on a cache hit.

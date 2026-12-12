@@ -1,0 +1,32 @@
+{
+  "gepa": {
+    "lookups": 13466,
+    "program": 0,
+    "proposals": 24
+  },
+  "gepa+h2": {
+    "lookups": 13434,
+    "program": 0,
+    "proposals": 24
+  },
+  "gepa+skillopt": {
+    "lookups": 3314,
+    "program": 0,
+    "proposals": 12
+  },
+  "gepa+skillopt+h2": {
+    "lookups": 3250,
+    "program": 0,
+    "proposals": 12
+  },
+  "skillopt+gepa": {
+    "lookups": 3266,
+    "program": 0,
+    "proposals": 12
+  },
+  "skillopt+gepa+h2": {
+    "lookups": 3250,
+    "program": 0,
+    "proposals": 12
+  }
+}

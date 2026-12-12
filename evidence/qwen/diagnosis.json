@@ -1,0 +1,299 @@
+{
+  "dated": {
+    "date_bootstrap_ci95_pp": [
+      3.54,
+      15.789
+    ],
+    "decoder_given_default": {
+      "ci95": [
+        -6.364,
+        0.0
+      ],
+      "clusters": 86,
+      "losses": 3,
+      "n": 110,
+      "points": -2.727,
+      "wins": 0
+    },
+    "decoder_given_targeted": {
+      "ci95": [
+        1.667,
+        12.605
+      ],
+      "clusters": 86,
+      "losses": 0,
+      "n": 110,
+      "points": 6.364,
+      "wins": 7
+    },
+    "interaction_pp": 9.091,
+    "n": 110,
+    "scores": {
+      "fixed-probes": 21,
+      "fresh": 24,
+      "targeted": 21,
+      "targeted+h2": 14
+    },
+    "target_given_composition": {
+      "ci95": [
+        -16.038,
+        -3.478
+      ],
+      "clusters": 86,
+      "losses": 10,
+      "n": 110,
+      "points": -9.091,
+      "wins": 0
+    },
+    "target_given_decoder": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "clusters": 86,
+      "losses": 0,
+      "n": 110,
+      "points": 0.0,
+      "wins": 0
+    }
+  },
+  "hard": {
+    "date_bootstrap_ci95_pp": [
+      0.0,
+      20.833
+    ],
+    "decoder_given_default": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "clusters": 24,
+      "losses": 0,
+      "n": 48,
+      "points": 0.0,
+      "wins": 0
+    },
+    "decoder_given_targeted": {
+      "ci95": [
+        0.0,
+        20.833
+      ],
+      "clusters": 24,
+      "losses": 0,
+      "n": 48,
+      "points": 8.333,
+      "wins": 4
+    },
+    "interaction_pp": 8.333,
+    "n": 48,
+    "scores": {
+      "fixed-probes": 8,
+      "fresh": 8,
+      "targeted": 8,
+      "targeted+h2": 4
+    },
+    "target_given_composition": {
+      "ci95": [
+        -20.833,
+        0.0
+      ],
+      "clusters": 24,
+      "losses": 4,
+      "n": 48,
+      "points": -8.333,
+      "wins": 0
+    },
+    "target_given_decoder": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "clusters": 24,
+      "losses": 0,
+      "n": 48,
+      "points": 0.0,
+      "wins": 0
+    }
+  },
+  "input_combinations": {
+    "dialect+glossary": {
+      "chosen": {
+        "dialect+glossary": 4,
+        "guide+dialect": 4
+      },
+      "correct": {
+        "fixed-probes": 4,
+        "fresh": 4,
+        "history": 0,
+        "random": 4,
+        "rule": 0,
+        "targeted": 4,
+        "targeted+h2": 0
+      },
+      "inspected": {
+        "guide+dialect": 8
+      },
+      "joint_correct": {
+        "fresh": 4,
+        "random": 4,
+        "targeted": 4
+      },
+      "n": 8,
+      "needs_pair": 4,
+      "solvable": 4
+    },
+    "dialect+merge": {
+      "chosen": {
+        "dialect+glossary": 2,
+        "guide+dialect": 6
+      },
+      "correct": {
+        "fixed-probes": 0,
+        "fresh": 0,
+        "history": 0,
+        "random": 0,
+        "rule": 0,
+        "targeted": 0,
+        "targeted+h2": 0
+      },
+      "inspected": {
+        "guide+dialect": 8
+      },
+      "joint_correct": {
+        "fresh": 0,
+        "random": 0,
+        "targeted": 0
+      },
+      "n": 8,
+      "needs_pair": 2,
+      "solvable": 2
+    },
+    "glossary+window": {
+      "chosen": {
+        "glossary": 2,
+        "guide+glossary": 6
+      },
+      "correct": {
+        "fixed-probes": 0,
+        "fresh": 0,
+        "history": 0,
+        "random": 0,
+        "rule": 0,
+        "targeted": 0,
+        "targeted+h2": 0
+      },
+      "inspected": {
+        "guide+dialect": 8
+      },
+      "joint_correct": {
+        "fresh": 0,
+        "random": 0,
+        "targeted": 0
+      },
+      "n": 8,
+      "needs_pair": 2,
+      "solvable": 2
+    },
+    "guide+dialect": {
+      "chosen": {
+        "dialect+glossary": 4,
+        "guide+dialect": 4
+      },
+      "correct": {
+        "fixed-probes": 4,
+        "fresh": 4,
+        "history": 4,
+        "random": 4,
+        "rule": 4,
+        "targeted": 4,
+        "targeted+h2": 4
+      },
+      "inspected": {
+        "guide+dialect": 8
+      },
+      "joint_correct": {
+        "fresh": 0,
+        "random": 0,
+        "targeted": 0
+      },
+      "n": 8,
+      "needs_pair": 0,
+      "solvable": 4
+    },
+    "guide+window": {
+      "chosen": {
+        "glossary+merge": 2,
+        "guide+merge": 6
+      },
+      "correct": {
+        "fixed-probes": 0,
+        "fresh": 0,
+        "history": 0,
+        "random": 0,
+        "rule": 0,
+        "targeted": 0,
+        "targeted+h2": 0
+      },
+      "inspected": {
+        "dialect+guide": 8
+      },
+      "joint_correct": {
+        "fresh": 0,
+        "random": 0,
+        "targeted": 0
+      },
+      "n": 8,
+      "needs_pair": 0,
+      "solvable": 0
+    },
+    "window+merge": {
+      "chosen": {
+        "guide+merge": 4,
+        "merge": 4
+      },
+      "correct": {
+        "fixed-probes": 0,
+        "fresh": 0,
+        "history": 0,
+        "random": 0,
+        "rule": 0,
+        "targeted": 0,
+        "targeted+h2": 0
+      },
+      "inspected": {
+        "merge+guide": 8
+      },
+      "joint_correct": {
+        "fresh": 0,
+        "random": 0,
+        "targeted": 0
+      },
+      "n": 8,
+      "needs_pair": 4,
+      "solvable": 4
+    }
+  },
+  "ledger": "a0d385a89370b1f4982a07b2818494e3cb7de63264bcd3845c0542113ed48b6a",
+  "minimum_table": {
+    "columns": "random",
+    "counts": {
+      "extra": {
+        "extra": 5,
+        "minimum": 3,
+        "miss": 0
+      },
+      "minimum": {
+        "extra": 3,
+        "minimum": 7,
+        "miss": 0
+      },
+      "miss": {
+        "extra": 0,
+        "minimum": 0,
+        "miss": 89
+      }
+    },
+    "native_failures": 107,
+    "rows": "targeted"
+  }
+}

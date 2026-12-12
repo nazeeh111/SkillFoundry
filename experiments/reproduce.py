@@ -19,8 +19,10 @@ from skillfoundry.core import canonical
 from skillfoundry.demo import replay
 from skillfoundry.suite import SPLITS, cases
 
+from .accounting import reconcile
 from .analyze import summarize
 from .compare import contrasts
+from .diagnosis import diagnose
 from .effort import review
 from .infer import frozen
 from .sensitivity import secondary
@@ -33,6 +35,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def finish(folder, responses=None, *, planner=None):
     """Use only the completed, sealed ledger. Never rerun an external executor."""
     dump(folder / "summary.json", summarize(folder))
+    dump(folder / "accounting.json", reconcile(folder, responses))
+    dump(folder / "diagnosis.json", diagnose(folder))
     dump(folder / "secondary.json", secondary(folder))
     dump(folder / "effort.json", review(folder))
     dump(folder / "contrasts.json", contrasts(folder))
@@ -53,6 +57,8 @@ def finish(folder, responses=None, *, planner=None):
 def check(out, reference):
     expected = [
         "summary.json",
+        "accounting.json",
+        "diagnosis.json",
         "secondary.json",
         "effort.json",
         "contrasts.json",
@@ -95,6 +101,8 @@ def main():
             p.error("use --native for a full run")
         for function, name in (
             (summarize, "summary"),
+            (diagnose, "diagnosis"),
+            (lambda folder: reconcile(folder, responses), "accounting"),
             (secondary, "secondary"),
             (review, "effort"),
             (contrasts, "contrasts"),
