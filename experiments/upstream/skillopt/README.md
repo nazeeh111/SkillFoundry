@@ -105,11 +105,16 @@ shutdown and the unfinished requests at interruption. Only fully
 committed calls count toward reported inference time. Never start two
 owners for one shard or change an assignment while its owner is running.
 
+After all shards have exited, seal the complete journal, run the original
+paired analysis and check for [answer-position effects](position.md).
+
 ```sh
+python3 -B -m experiments.upstream.skillopt.position --seal-only
 python3 -B -m experiments.upstream.skillopt.replay score
+python3 -B -m experiments.upstream.skillopt.position
 ```
 
-The command writes `work/skillopt/summary.json`. Each arm's totals cover
+The scoring command writes `work/skillopt/summary.json`. Each arm's totals cover
 both validation and test. Durations sum all worker calls, including
 overlapping calls in separate streams. They exclude preparation, model
 loading and scoring. Only the aggregate and checksums may be exported.

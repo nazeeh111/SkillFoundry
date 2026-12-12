@@ -7,6 +7,7 @@ import unittest
 from contextlib import closing
 
 from .adapter import optimize
+from .position import analyze
 from .replay import ARMS, digest, load_study, score
 from .sources import materialize
 from .stats import paired, table_one, verify
@@ -62,6 +63,18 @@ class ProtocolChecks(unittest.TestCase):
             self.assertEqual(report["validation_gate"], "accept_new_best")
             self.assertEqual(report["gate_selected_test_correct"], 0)
             verify(report)
+            calls = {key: json.loads(v) for key, v in db.execute("SELECT id,response FROM calls")}
+            closure = {
+                "configuration": digest(meta),
+                "records_sha256": digest(calls),
+                "worker": "control",
+            }
+            analysis = analyze(closure, calls, report)
+            self.assertEqual(analysis["by_condition"]["no_skill"]["observed"], 125)
+            self.assertEqual(analysis["by_condition"]["checkpoint"]["observed"], 0)
+            self.assertEqual(analysis["transitions"], {"became_invalid": 125})
+            with self.assertRaisesRegex(ValueError, "provenance"):
+                analyze({**closure, "worker": "stale"}, calls, report)
             report["scores"]["test"]["new_correct"] += 1
             with self.assertRaises(ValueError):
                 verify(report)
