@@ -1,0 +1,2682 @@
+{
+  "baseline_usage": {
+    "calls": 18586,
+    "usd_as_reported": 185.7265839
+  },
+  "checked": {
+    "adaptive_minus_fixed_cluster_ci": [
+      -1.6181,
+      2.7586
+    ],
+    "by_project": {
+      "astropy__astropy": {
+        "actions": {
+          "mini": 1,
+          "moatless": 15,
+          "openhands": 4,
+          "swe-agent": 2
+        },
+        "adaptive": 11,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 1,
+        "choices": "86147ec21967267647ec46be698aecb48dfee2bb1039679673e6889f67c66f65",
+        "fixed": 11,
+        "fixed_choice": "moatless",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 1,
+        "native": 11,
+        "oracle": 12,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 44,
+        "tasks": 22,
+        "training_cases": 478
+      },
+      "django__django": {
+        "actions": {
+          "mini": 16,
+          "moatless": 119,
+          "openhands": 90,
+          "swe-agent": 6
+        },
+        "adaptive": 169,
+        "adaptive_losses": 9,
+        "adaptive_over_fixed": 5,
+        "adaptive_rescues": 20,
+        "choices": "21041a6580b43ca22cad69efda613d1e5288386aa9fe1db30195cdbf1f2d4345",
+        "fixed": 172,
+        "fixed_choice": "moatless",
+        "fixed_losses": 7,
+        "fixed_over_adaptive": 8,
+        "fixed_rescues": 21,
+        "native": 158,
+        "oracle": 186,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 1
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 462,
+        "tasks": 231,
+        "training_cases": 269
+      },
+      "matplotlib__matplotlib": {
+        "actions": {
+          "moatless": 15,
+          "openhands": 15,
+          "swe-agent": 4
+        },
+        "adaptive": 21,
+        "adaptive_losses": 4,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 3,
+        "choices": "a7b7a18d22e3fa20a19076a048e0df460004617bd4c2fff8dc67986771a597d9",
+        "fixed": 20,
+        "fixed_choice": "openhands",
+        "fixed_losses": 5,
+        "fixed_over_adaptive": 1,
+        "fixed_rescues": 3,
+        "native": 22,
+        "oracle": 25,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [],
+                "fallback": 3,
+                "query": null
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 1
+              }
+            ]
+          ],
+          "fallback": 2,
+          "query": 0
+        },
+        "queries": 63,
+        "tasks": 34,
+        "training_cases": 466
+      },
+      "mwaskom__seaborn": {
+        "actions": {
+          "mini": 1,
+          "openhands": 1
+        },
+        "adaptive": 1,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 1,
+        "choices": "eef2a5877b1a9fc84609d680ccab7fb09d6e34ccd086181e59da8f0fc94e7701",
+        "fixed": 1,
+        "fixed_choice": "moatless",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 1,
+        "native": 0,
+        "oracle": 2,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 4,
+        "tasks": 2,
+        "training_cases": 498
+      },
+      "pallets__flask": {
+        "actions": {
+          "openhands": 1
+        },
+        "adaptive": 1,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 0,
+        "choices": "b63333c0ffa0fb3b008897b85165907ac12b35ea886c4a7b35bad50a2941e785",
+        "fixed": 1,
+        "fixed_choice": "moatless",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 0,
+        "native": 1,
+        "oracle": 1,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 2,
+        "tasks": 1,
+        "training_cases": 499
+      },
+      "psf__requests": {
+        "actions": {
+          "moatless": 2,
+          "openhands": 6
+        },
+        "adaptive": 1,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 1,
+        "adaptive_rescues": 0,
+        "choices": "dc4608b0501b565cb110f71bc17298bdc1a55238affeb9209eb4aaf38cf1bc08",
+        "fixed": 1,
+        "fixed_choice": "openhands",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 1,
+        "fixed_rescues": 1,
+        "native": 1,
+        "oracle": 7,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [],
+                "fallback": 2,
+                "query": null
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 2,
+          "query": 0
+        },
+        "queries": 12,
+        "tasks": 8,
+        "training_cases": 492
+      },
+      "pydata__xarray": {
+        "actions": {
+          "mini": 5,
+          "moatless": 13,
+          "openhands": 4
+        },
+        "adaptive": 17,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 1,
+        "choices": "b02f919d7be9fb59fbf20101e5eaf4da367e7f68ef4d69d2b8a5587c7628f68d",
+        "fixed": 16,
+        "fixed_choice": "moatless",
+        "fixed_losses": 2,
+        "fixed_over_adaptive": 1,
+        "fixed_rescues": 1,
+        "native": 17,
+        "oracle": 19,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [],
+                "fallback": 3,
+                "query": null
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 40,
+        "tasks": 22,
+        "training_cases": 478
+      },
+      "pylint-dev__pylint": {
+        "actions": {
+          "mini": 1,
+          "moatless": 2,
+          "openhands": 2,
+          "swe-agent": 5
+        },
+        "adaptive": 3,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 1,
+        "adaptive_rescues": 2,
+        "choices": "4120fe15a465dc748ae1a268f757f63242fd3ad74448c1a417ff59ff9f5f3fcd",
+        "fixed": 4,
+        "fixed_choice": "openhands",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 2,
+        "fixed_rescues": 3,
+        "native": 1,
+        "oracle": 6,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 1,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 2,
+          "query": 0
+        },
+        "queries": 20,
+        "tasks": 10,
+        "training_cases": 490
+      },
+      "pytest-dev__pytest": {
+        "actions": {
+          "mini": 1,
+          "moatless": 13,
+          "openhands": 3,
+          "swe-agent": 2
+        },
+        "adaptive": 15,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 1,
+        "choices": "164371df56018af9667a9578274efcb154340a91c8350f961e2798137f384421",
+        "fixed": 13,
+        "fixed_choice": "openhands",
+        "fixed_losses": 3,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 1,
+        "native": 15,
+        "oracle": 17,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 2,
+          "query": 0
+        },
+        "queries": 38,
+        "tasks": 19,
+        "training_cases": 481
+      },
+      "scikit-learn__scikit-learn": {
+        "actions": {
+          "mini": 3,
+          "moatless": 18,
+          "openhands": 7,
+          "swe-agent": 4
+        },
+        "adaptive": 27,
+        "adaptive_losses": 2,
+        "adaptive_over_fixed": 1,
+        "adaptive_rescues": 3,
+        "choices": "36ccfed7da80aef7d1ecc07103c47945b3331ddacf7f805518e08104327f2fe8",
+        "fixed": 26,
+        "fixed_choice": "moatless",
+        "fixed_losses": 2,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 2,
+        "native": 26,
+        "oracle": 29,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 64,
+        "tasks": 32,
+        "training_cases": 468
+      },
+      "sphinx-doc__sphinx": {
+        "actions": {
+          "mini": 11,
+          "moatless": 18,
+          "openhands": 15
+        },
+        "adaptive": 26,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 3,
+        "choices": "8a43c3c0036cf43037d46473bd883d889a2e303be76fc0f37fc47d59e5d0bd3f",
+        "fixed": 27,
+        "fixed_choice": "moatless",
+        "fixed_losses": 2,
+        "fixed_over_adaptive": 3,
+        "fixed_rescues": 5,
+        "native": 24,
+        "oracle": 33,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [],
+                "fallback": 3,
+                "query": null
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 79,
+        "tasks": 44,
+        "training_cases": 456
+      },
+      "sympy__sympy": {
+        "actions": {
+          "moatless": 31,
+          "openhands": 11,
+          "swe-agent": 33
+        },
+        "adaptive": 49,
+        "adaptive_losses": 5,
+        "adaptive_over_fixed": 3,
+        "adaptive_rescues": 6,
+        "choices": "8768cfe608f57185a5cf9d28f19b358f2dabd37a4315c080033381ae5b729c4e",
+        "fixed": 51,
+        "fixed_choice": "moatless",
+        "fixed_losses": 3,
+        "fixed_over_adaptive": 5,
+        "fixed_rescues": 6,
+        "native": 48,
+        "oracle": 59,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 1,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 3,
+          "query": 0
+        },
+        "queries": 119,
+        "tasks": 75,
+        "training_cases": 425
+      }
+    },
+    "names": [
+      "mini",
+      "swe-agent",
+      "openhands",
+      "moatless"
+    ],
+    "project_macro_pct": {
+      "adaptive": 61.8704,
+      "fixed": 61.462,
+      "native": 55.135,
+      "oracle": 81.3519
+    },
+    "totals": {
+      "adaptive": 341,
+      "adaptive_losses": 24,
+      "adaptive_over_fixed": 19,
+      "adaptive_rescues": 41,
+      "fixed": 343,
+      "fixed_losses": 26,
+      "fixed_over_adaptive": 21,
+      "fixed_rescues": 45,
+      "native": 324,
+      "oracle": 396,
+      "queries": 947,
+      "tasks": 500
+    }
+  },
+  "including_unchecked_tools": {
+    "adaptive_minus_fixed_cluster_ci": [
+      -2.4931,
+      2.2388
+    ],
+    "by_project": {
+      "astropy__astropy": {
+        "actions": {
+          "moatless": 15,
+          "swe-agent": 2,
+          "tools": 5
+        },
+        "adaptive": 11,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 1,
+        "choices": "c6ff92a0f054e2b0960f59e9747a41885af4e2cb18eb37400b72f25d3d07218d",
+        "fixed": 11,
+        "fixed_choice": "tools",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 1,
+        "native": 11,
+        "oracle": 12,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 4,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 4,
+                "query": 1
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 0
+        },
+        "queries": 44,
+        "tasks": 22,
+        "training_cases": 478
+      },
+      "django__django": {
+        "actions": {
+          "mini": 16,
+          "moatless": 119,
+          "openhands": 42,
+          "swe-agent": 6,
+          "tools": 48
+        },
+        "adaptive": 174,
+        "adaptive_losses": 6,
+        "adaptive_over_fixed": 5,
+        "adaptive_rescues": 22,
+        "choices": "e9362bdf48339fb996ad6d7ec29ce65c356ed930e4eb5c5007decc84e6d75b57",
+        "fixed": 177,
+        "fixed_choice": "tools",
+        "fixed_losses": 4,
+        "fixed_over_adaptive": 8,
+        "fixed_rescues": 23,
+        "native": 158,
+        "oracle": 189,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 1
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 0,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 4,
+                "query": 2
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 0
+        },
+        "queries": 462,
+        "tasks": 231,
+        "training_cases": 269
+      },
+      "matplotlib__matplotlib": {
+        "actions": {
+          "moatless": 17,
+          "openhands": 1,
+          "swe-agent": 4,
+          "tools": 12
+        },
+        "adaptive": 23,
+        "adaptive_losses": 2,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 3,
+        "choices": "d003301bcf8eb6d1d088ef3bb727317aaee17124a543861ddfe4151c57645f24",
+        "fixed": 22,
+        "fixed_choice": "tools",
+        "fixed_losses": 3,
+        "fixed_over_adaptive": 1,
+        "fixed_rescues": 3,
+        "native": 22,
+        "oracle": 26,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 4,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 57,
+        "tasks": 34,
+        "training_cases": 466
+      },
+      "mwaskom__seaborn": {
+        "actions": {
+          "tools": 2
+        },
+        "adaptive": 1,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 1,
+        "choices": "dd1aad7e3e0b1f0753947d80dc58df30b0e4507ac8b4e4a439a1860e274866d7",
+        "fixed": 1,
+        "fixed_choice": "tools",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 1,
+        "native": 0,
+        "oracle": 2,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 2,
+        "tasks": 2,
+        "training_cases": 498
+      },
+      "pallets__flask": {
+        "actions": {
+          "openhands": 1
+        },
+        "adaptive": 1,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 0,
+        "choices": "6ed6f05ea86825ba2ae4ed2e2d438f78cf4185534b5800ee8cf966e57c1e2f69",
+        "fixed": 1,
+        "fixed_choice": "tools",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 0,
+        "native": 1,
+        "oracle": 1,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 2,
+        "tasks": 1,
+        "training_cases": 499
+      },
+      "psf__requests": {
+        "actions": {
+          "moatless": 2,
+          "openhands": 4,
+          "swe-agent": 1,
+          "tools": 1
+        },
+        "adaptive": 2,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 1,
+        "adaptive_rescues": 1,
+        "choices": "02359090a2254b73637424f640fc1e542a3fecd10bb66b990b84880e6c579d23",
+        "fixed": 4,
+        "fixed_choice": "tools",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 3,
+        "fixed_rescues": 3,
+        "native": 1,
+        "oracle": 7,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [],
+                "fallback": 2,
+                "query": null
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 11,
+        "tasks": 8,
+        "training_cases": 492
+      },
+      "pydata__xarray": {
+        "actions": {
+          "moatless": 11,
+          "openhands": 3,
+          "tools": 8
+        },
+        "adaptive": 18,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 1,
+        "adaptive_rescues": 2,
+        "choices": "51ac81c91e3877d784b48fcef35f39d7bdf564651b83698c0e31534a2952260c",
+        "fixed": 18,
+        "fixed_choice": "tools",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 1,
+        "fixed_rescues": 2,
+        "native": 17,
+        "oracle": 20,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 36,
+        "tasks": 22,
+        "training_cases": 478
+      },
+      "pylint-dev__pylint": {
+        "actions": {
+          "moatless": 4,
+          "openhands": 1,
+          "tools": 5
+        },
+        "adaptive": 4,
+        "adaptive_losses": 0,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 3,
+        "choices": "2bde222612d2a3c76a2ce28b5d728f1a0b8ea622387d2b2091d2f1257f0359cb",
+        "fixed": 2,
+        "fixed_choice": "tools",
+        "fixed_losses": 0,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 1,
+        "native": 1,
+        "oracle": 6,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 16,
+        "tasks": 10,
+        "training_cases": 490
+      },
+      "pytest-dev__pytest": {
+        "actions": {
+          "moatless": 13,
+          "openhands": 1,
+          "tools": 5
+        },
+        "adaptive": 15,
+        "adaptive_losses": 2,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 2,
+        "choices": "acd11fa3e3983c9a2698626438c5fc5f8f6a3e829ccaf6a8de6186fa37d0be66",
+        "fixed": 17,
+        "fixed_choice": "tools",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 2,
+        "fixed_rescues": 3,
+        "native": 15,
+        "oracle": 18,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 4,
+                "query": 1
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 0
+        },
+        "queries": 38,
+        "tasks": 19,
+        "training_cases": 481
+      },
+      "scikit-learn__scikit-learn": {
+        "actions": {
+          "moatless": 18,
+          "openhands": 1,
+          "swe-agent": 1,
+          "tools": 12
+        },
+        "adaptive": 28,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 0,
+        "adaptive_rescues": 3,
+        "choices": "aa2907060d1dd7bd9f5279fc709d02154f5bd2e8cb088c62dde767847ce820d5",
+        "fixed": 28,
+        "fixed_choice": "tools",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 3,
+        "native": 26,
+        "oracle": 29,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 54,
+        "tasks": 32,
+        "training_cases": 468
+      },
+      "sphinx-doc__sphinx": {
+        "actions": {
+          "moatless": 16,
+          "openhands": 3,
+          "tools": 25
+        },
+        "adaptive": 29,
+        "adaptive_losses": 1,
+        "adaptive_over_fixed": 2,
+        "adaptive_rescues": 6,
+        "choices": "d2fff890f07bbc9fff170b354462f7f5210d2c6b41ba117f13cf38153cfe9338",
+        "fixed": 28,
+        "fixed_choice": "tools",
+        "fixed_losses": 1,
+        "fixed_over_adaptive": 1,
+        "fixed_rescues": 5,
+        "native": 24,
+        "oracle": 33,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 2,
+                "query": 0
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 0
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 1
+        },
+        "queries": 65,
+        "tasks": 44,
+        "training_cases": 456
+      },
+      "sympy__sympy": {
+        "actions": {
+          "moatless": 32,
+          "openhands": 7,
+          "swe-agent": 2,
+          "tools": 34
+        },
+        "adaptive": 54,
+        "adaptive_losses": 4,
+        "adaptive_over_fixed": 1,
+        "adaptive_rescues": 10,
+        "choices": "840856d56b3496f86a80e5206d47bd92a3745a1d5c9e4060bf798cb96cd33802",
+        "fixed": 53,
+        "fixed_choice": "tools",
+        "fixed_losses": 5,
+        "fixed_over_adaptive": 0,
+        "fixed_rescues": 10,
+        "native": 48,
+        "oracle": 61,
+        "policy": {
+          "children": [
+            [
+              -1,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 1,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 2
+              }
+            ],
+            [
+              0,
+              {
+                "children": [
+                  [
+                    -1,
+                    {
+                      "children": [],
+                      "fallback": 2,
+                      "query": null
+                    }
+                  ],
+                  [
+                    0,
+                    {
+                      "children": [],
+                      "fallback": 3,
+                      "query": null
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "children": [],
+                      "fallback": 4,
+                      "query": null
+                    }
+                  ]
+                ],
+                "fallback": 3,
+                "query": 1
+              }
+            ],
+            [
+              1,
+              {
+                "children": [],
+                "fallback": 4,
+                "query": null
+              }
+            ]
+          ],
+          "fallback": 4,
+          "query": 0
+        },
+        "queries": 119,
+        "tasks": 75,
+        "training_cases": 425
+      }
+    },
+    "names": [
+      "mini",
+      "swe-agent",
+      "openhands",
+      "moatless",
+      "tools"
+    ],
+    "project_macro_pct": {
+      "adaptive": 66.1789,
+      "fixed": 67.0353,
+      "native": 55.135,
+      "oracle": 82.7449
+    },
+    "totals": {
+      "adaptive": 360,
+      "adaptive_losses": 18,
+      "adaptive_over_fixed": 14,
+      "adaptive_rescues": 54,
+      "fixed": 362,
+      "fixed_losses": 17,
+      "fixed_over_adaptive": 16,
+      "fixed_rescues": 55,
+      "native": 324,
+      "oracle": 404,
+      "queries": 906,
+      "tasks": 500
+    }
+  },
+  "model_tag": "claude-4-sonnet-20250514",
+  "reported_metadata_gaps": {
+    "moatless": {
+      "no_generation": 3,
+      "no_logs": 0
+    },
+    "openhands": {
+      "no_generation": 0,
+      "no_logs": 1
+    },
+    "swe-agent": {
+      "no_generation": 0,
+      "no_logs": 0
+    },
+    "tools": {
+      "no_generation": 0,
+      "no_logs": 0
+    }
+  },
+  "resolved": {
+    "mini": 324,
+    "moatless": 354,
+    "openhands": 352,
+    "swe-agent": 333,
+    "tools": 362
+  },
+  "revision": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d"
+}

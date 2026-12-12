@@ -1,6 +1,11 @@
 *.py text eol=lf
 *.tex text eol=lf
 *.md text eol=lf
+*.json text eol=lf
+*.cpp text eol=lf
+*.sh text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
 *.csv -text
 *.zip binary
 *.gz binary
