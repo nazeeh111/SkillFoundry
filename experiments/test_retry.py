@@ -135,7 +135,9 @@ class RetryTests(unittest.TestCase):
     def test_checkpoint_and_observation_binding(self):
         from unittest.mock import patch
 
-        with tempfile.TemporaryDirectory() as tmp:
+        work = Path("work")
+        work.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=work, ignore_cleanup_errors=True) as tmp:
             target = Path(tmp) / "seal.json"
             payload = {"a": [2, 1]}
             self.assertEqual(retry.seal(target, payload), retry.seal(target, payload))

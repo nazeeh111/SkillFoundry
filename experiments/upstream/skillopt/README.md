@@ -105,6 +105,12 @@ shutdown and the unfinished requests at interruption. Only fully
 committed calls count toward reported inference time. Never start two
 owners for one shard or change an assignment while its owner is running.
 
+A second interruption left 143 committed calls. We matched all of
+their IDs against the logs, checked SQLite integrity, saved a private
+backup and restarted the same four-way partitions for the remaining
+141 requests. The quantities for interrupted requests are unavailable.
+They are excluded from the completed-call totals.
+
 After all shards have exited, seal the complete journal, run the original
 paired analysis and check for [answer-position effects](position.md).
 
