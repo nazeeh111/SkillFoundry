@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import sqlite3
-from collections.abc import Callable, Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import asdict
 from pathlib import Path
 
@@ -20,12 +20,15 @@ from .core import (
     disjoint,
     name,
     parse,
+    validate,
 )
 from .learn import Selector, Strategy, fit
 from .report import Job, diagnose, execute, symptom
 from .router import Compact, Planner
 from .suite import SOURCE_SHA, audit, cases
 
+_OMITTED = object()
+SCHEMA = "CREATE TABLE state (k TEXT PRIMARY KEY, v TEXT NOT NULL, checksum TEXT NOT NULL)"
 STAGES = ("train", "valid", "transfer_gate", "regression_gate")
 CHANGE = {
     "guide": ("skill", "Rewrite idioms for the statistic planner using the weekly report guide."),
@@ -44,14 +47,18 @@ def fingerprint() -> str:
 
 
 def check_gate(
-    transfer: Sequence[Record], controls: Sequence[Record], choose: Callable[[Record], int]
+    transfer: Sequence[Record], controls: Sequence[Record], decisions: Mapping[str, int]
 ) -> dict:
-    """Require independent benefit and non-vacuous regression protection."""
+    """Grade precommitted actions, never invoke a learner with the answer key."""
     disjoint([r.uid for r in transfer], [r.uid for r in controls])
+    sealed = {r.uid: validate(decisions[r.uid]) for r in (*transfer, *controls)}
+    if set(decisions) != set(sealed):
+        raise ValueError("incomplete or extraneous gate decisions")
     groups = {}
     for key, rows in (("transfer", transfer), ("regression", controls)):
         trials = [
-            {"case": r.uid, "native": 0 in r.passed, "patched": choose(r) in r.passed} for r in rows
+            {"case": r.uid, "native": 0 in r.passed, "patched": sealed[r.uid] in r.passed}
+            for r in rows
         ]
         groups[key] = {
             "total": len(rows),
@@ -66,30 +73,25 @@ def check_gate(
         and groups["regression"]["baseline"]
         and not any(g["losses"] for g in groups.values())
     )
-    return {**groups, "accepted": ok}
-
-
-def eligible(records: dict[str, Sequence[Record]]):
-    """Test each component. New compositions remain local to one job."""
-    disjoint(*([r.uid for r in records[s]] for s in STAGES))
-    gates = {
-        name(b): check_gate(records["transfer_gate"], records["regression_gate"], lambda _, m=b: m)
-        for b in BITS
-    }
-    enabled = sum(b for b in BITS if gates[name(b)]["accepted"])
-    return gates, tuple(m for m in MENU if m & enabled == m)
+    return {**groups, "accepted": ok, "decisions": digest(sealed)}
 
 
 def train_library(records: dict[str, Sequence[Record]], binding: dict) -> dict:
+    disjoint(*([r.uid for r in records[s]] for s in STAGES))
     selector, attempts = fit(records["train"], records["valid"])
-    gates, menu = eligible(records)
-    # Veto unapproved components without tuning the strategy on gate outcomes.
-    selector = Selector(records["train"], selector.strategy, menu)
-    gates["selector"] = check_gate(
-        records["transfer_gate"],
-        records["regression_gate"],
-        lambda r: decide(selector, r.signal, r.observe, allowed=menu).mask,
-    )
+    tests = records["transfer_gate"], records["regression_gate"]
+    cases_to_check = (*tests[0], *tests[1])
+    # Freeze the menu, strategy and every action before either gate. Any veto
+    # blocks the dependent selector. A revised menu would require a new panel.
+    proposals = {name(b): {r.uid: b for r in cases_to_check} for b in BITS}
+    proposals["selector"] = {
+        r.uid: decide(selector, r.signal, r.observe).mask for r in cases_to_check
+    }
+    gates = {key: check_gate(*tests, choices) for key, choices in proposals.items()}
+    blocked = [name(b) for b in BITS if not gates[name(b)]["accepted"]]
+    gates["selector"]["blocked_by"] = blocked
+    if blocked:
+        gates["selector"]["accepted"] = False
     provenance = {
         **binding,
         "experience": digest([r.serialize() for s in ("train", "valid") for r in records[s]]),
@@ -145,18 +147,39 @@ class Library:
             "model": self.planner.model_id,
             "seed": seed,
         }
+        exists = db.exists()
         self.conn = sqlite3.connect(db, timeout=20)
         try:
             self.conn.execute("PRAGMA trusted_schema=OFF")
             with self.conn:
-                self.conn.execute(
-                    "CREATE TABLE IF NOT EXISTS state "
-                    "(k TEXT PRIMARY KEY, v TEXT NOT NULL, checksum TEXT NOT NULL)"
-                )
-                self._put("binding", self.binding)
+                self.conn.execute("BEGIN IMMEDIATE")
+                schema = self.conn.execute(
+                    "SELECT type,name,sql FROM sqlite_master WHERE sql IS NOT NULL"
+                ).fetchall()
+                if not exists and not schema:
+                    self.conn.execute(SCHEMA)
+                    self._put("binding", self.binding)
+                    self._put("revocations", [])
+                elif schema != [("table", "state", SCHEMA)]:
+                    raise ValueError("unrecognized library; use a new state directory")
+                self._validate_control()
+                if self._get("result") is not None:
+                    self.result()
         except BaseException:
             self.conn.close()
             raise
+
+    def _validate_control(self):
+        if self._get("binding") != self.binding or self.planner.model_id != self.binding["model"]:
+            raise ValueError("model, seed or implementation mismatch; use a separate library")
+        revoked = self._get("revocations")
+        if (
+            type(revoked) is not list
+            or not all(isinstance(k, str) and k in CHANGE for k in revoked)
+            or revoked != sorted(set(revoked))
+        ):
+            raise ValueError("missing or invalid revocation record; use a separate library")
+        return frozenset(revoked)
 
     def __enter__(self):
         return self
@@ -213,6 +236,7 @@ class Library:
 
     def train(self, limit: int | None = None):
         """Resume at the first incomplete trial. Publication is all-or-nothing."""
+        self._validate_control()
         if limit is not None and (type(limit) is not int or limit < 0):
             raise ValueError("limit must be a nonnegative integer")
         if self._get("result") is None:
@@ -224,55 +248,79 @@ class Library:
         return self.progress()
 
     def result(self):
+        revoked = self._validate_control()
         result = self._get("result")
         if not result:
             raise ValueError("no completed calibration; run train to resume")
-        for key, manifest in result["packages"].items():
+        packages = result["packages"]
+        if not revoked.issubset(packages):
+            raise ValueError("unknown revoked package")
+        for key, manifest in packages.items():
             unsigned = {k: v for k, v in manifest.items() if k != "sha256"}
             if (
                 key not in CHANGE
                 or manifest.get("name") != key
                 or digest(unsigned) != manifest.get("sha256")
+                or any(manifest["provenance"].get(k) != v for k, v in self.binding.items())
+                or manifest["checks"].get("accepted") is not True
             ):
-                raise ValueError("invalid package or digest")
+                raise ValueError("invalid package, binding or digest")
+            required = set(manifest["dependencies"])
+            if not required.issubset(packages) or (key not in revoked and required & revoked):
+                raise ValueError("invalid dependency state")
         return result
 
-    def verify(self, exported: dict | None = None):
-        """Recompute from the source. Never execute imported data."""
+    def verify(self, exported=_OMITTED):
+        """Recompute the original catalog and compare only the currently active export."""
+        if exported is not _OMITTED and type(exported) is not dict:
+            raise ValueError("a package export must be a JSON object")
+        current = self.result()
         rows = self._records(fresh=True)
         expected = train_library(rows, self.binding)
-        if canonical(expected) != canonical(self.result()):
+        if canonical(expected) != canonical(current):
             raise ValueError("library failed full replay")
         for stage in STAGES:
             for record in rows[stage]:
                 stored = self._get(f"case/{stage}/{record.uid}")
                 if canonical(stored) != canonical(record.serialize()):
                     raise ValueError("stored experience differs from replay")
-        if exported is not None and canonical(exported) != canonical(expected["packages"]):
-            raise ValueError("export differs from recomputed packages")
-        return {"verified": list(expected["packages"]), "sha256": digest(expected["packages"])}
-
-    def active(self) -> dict:
+        active = self.active()
+        if exported is not _OMITTED and canonical(exported) != canonical(active):
+            raise ValueError("export differs from verified active packages")
         return {
-            k: v for k, v in self.result()["packages"].items() if self._get("revoked/" + k) is None
+            "verified": sorted(active),
+            "disabled": sorted(set(current["packages"]) - set(active)),
+            "sha256": digest(active),
         }
 
+    def active(self) -> dict:
+        packages = self.result()["packages"]
+        revoked = self._validate_control()
+        return {k: v for k, v in packages.items() if k not in revoked}
+
     def rollback(self, key: str):
-        """Disable a component and its consumers in a single transaction."""
-        if key not in self.result()["packages"]:
-            raise ValueError("no such package")
-        revoked = {key}
+        """Disable a component and every consumer atomically."""
         with self.conn:
             self.conn.execute("BEGIN IMMEDIATE")
+            packages = self.result()["packages"]
+            if key not in packages:
+                raise ValueError("no such package")
+            prior = self._validate_control()
+            revoked = {key}
             while True:
                 before = set(revoked)
-                for k, manifest in self.active().items():
+                for k, manifest in packages.items():
                     if revoked.intersection(manifest["dependencies"]):
                         revoked.add(k)
                 if before == revoked:
                     break
-            for k in sorted(revoked):
-                self._put("revoked/" + k, True)
+            value = sorted(revoked | prior)
+            self.conn.execute(
+                "UPDATE state SET v=?,checksum=? WHERE k='revocations'",
+                (canonical(value), digest(["revocations", value])),
+            )
+            if self._validate_control() != set(value):
+                raise ValueError("could not confirm rollback")
         return sorted(revoked)
 
     def selector(self):

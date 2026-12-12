@@ -13,18 +13,26 @@ static void log_errors(ggml_log_level level, const char *s, void *) {
 }
 
 int main(int argc, char **argv) {
-    if (argc != 5) return 2;
+    const bool prefix_cache = argc == 6 && std::string(argv[5]) == "system-cache";
+    if (argc != 5 && !prefix_cache) return 2;
     const int capacity = std::atoi(argv[2]), threads = std::atoi(argv[3]);
     if (capacity < 64 || capacity > 131072 || threads < 1 || threads > 64) return 2;
     llama_log_set(log_errors, nullptr);
     llama_backend_init();
     auto model_params = llama_model_default_params();
     model_params.n_gpu_layers = std::atoi(argv[4]);
+    // A zero layer count alone still initializes every visible accelerator.
+    ggml_backend_dev_t cpu_only[] = {nullptr};
+    if (model_params.n_gpu_layers == 0) model_params.devices = cpu_only;
     auto *model = llama_model_load_from_file(argv[1], model_params);
     if (!model) return 3;
     const auto *vocab = llama_model_get_vocab(model);
     auto params = llama_context_default_params();
     params.n_ctx = capacity;
+    if (model_params.n_gpu_layers == 0) {
+        params.offload_kqv = false;
+        params.op_offload = false;
+    }
     params.n_threads = params.n_threads_batch = threads;
     params.n_batch = std::min(capacity, 512);
     auto *ctx = llama_init_from_model(model, params);
@@ -33,6 +41,7 @@ int main(int argc, char **argv) {
     auto *sampler = llama_sampler_init_greedy();
     if (!batch || !sampler) return 5;
     std::cout << "READY\n" << std::flush;
+    std::vector<llama_token> prior;
     int length, limit;
     while (std::cin >> length >> limit) {
         if (length < 1 || length > 1048576 || limit < 1 || limit > capacity ||
@@ -46,12 +55,31 @@ int main(int argc, char **argv) {
             std::cout << "OVERFLOW\n" << std::flush;
             continue;
         }
-        llama_memory_clear(llama_get_memory(ctx), true);
+        // Optional for long, repeated system instructions. Never reuse user or
+        // answer positions. Split the first batch at the same boundary even
+        // on a cache miss so resumed and uninterrupted prefill are identical.
+        int at = 0, generated = 0, split = 0;
+        if (prefix_cache && prompt.rfind("<|im_start|>system\n", 0) == 0) {
+            const std::string terminator = "<|im_end|>";
+            auto pos = prompt.find(terminator);
+            if (pos == std::string::npos) return 12;
+            std::vector<llama_token> system(capacity);
+            split = llama_tokenize(vocab, prompt.data(), pos + terminator.size(),
+                                   system.data(), capacity, true, true);
+            if (split <= 0 || split >= count) return 12;
+            system.resize(split);
+            if (!std::equal(system.begin(), system.end(), tokens.begin())) return 12;
+            if (prior == system && llama_memory_seq_rm(llama_get_memory(ctx), 0, split, -1))
+                at = split;
+            prior.swap(system);
+        } else {
+            prior.clear();
+        }
+        if (!at) llama_memory_clear(llama_get_memory(ctx), true);
         llama_sampler_reset(sampler);
-        int at = 0, generated = 0;
         std::string answer;
         while (generated < limit) {
-            const int end = std::min(count + generated, at + int(params.n_batch));
+            const int end = std::min(at < split ? split : count + generated, at + int(params.n_batch));
             llama_batch_ext_clear(batch);
             while (at < end) {
                 const int i = llama_batch_ext_add_token(batch, 0, tokens[at]);

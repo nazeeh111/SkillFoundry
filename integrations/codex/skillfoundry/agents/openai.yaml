@@ -1,0 +1,4 @@
+interface:
+  display_name: "SkillFoundry"
+  short_description: "Diagnose and verify weekly report repairs"
+  default_prompt: "Use $skillfoundry to replay a failed report and check which repair transfers."

@@ -14,7 +14,7 @@ from statistics import median
 
 from .core import BITS, DIALECT, GLOSSARY, GUIDE, MENU, MERGE, WINDOW, Record, name
 from .report import Job, Report, diagnose, execute, symptom
-from .router import OPS, Planner
+from .router import OPS, FrozenTable, Planner, instruct
 
 SOURCE_SHA = "27219f1ca8dbd94c9b6f4b9f4f52ab2f1eb33dfdcf719cd9fc6481ed50b74549"
 SEEN = (0, *BITS, GUIDE | GLOSSARY, DIALECT | WINDOW, GLOSSARY | MERGE, GUIDE | MERGE)
@@ -173,18 +173,35 @@ def audit(case: Case, planner: Planner) -> Record:
     return Record(case.uid, symptom(case.job, base), signs, passed)
 
 
+def trial_reports(job: Job, planner: Planner) -> dict[int, Report]:
+    """Freeze the two possible prompts once, including invalid responses."""
+    prompts = dict.fromkeys((job.request, instruct(job.request, True)))
+    routes = {}
+    for q in prompts:
+        ans = planner.plan(q)
+        routes[q] = ans if ans in OPS else "invalid"
+    frozen = FrozenTable(routes, "trial")
+    return {mask: execute(job, mask, frozen) for mask in MENU}
+
+
 def certify(job: Job, expected: Report, planner: Planner) -> dict:
-    """Try all smaller changes and peers. Report joint-only wins and failures."""
-    record = audit(Case("local", job, expected), planner)
-    joint = [
-        name(m)
-        for m in record.passed
-        if m.bit_count() == 2
-        and 0 not in record.passed
-        and all(b not in record.passed for b in BITS if b & m)
-    ]
+    """Prove minimum size by scoring all menu items, without requerying a planner."""
+    return certificate(trial_reports(job, planner), expected)
+
+
+def certificate(reports: dict[int, Report], expected: Report) -> dict:
+    if set(reports) != set(MENU):
+        raise ValueError("complete intervention grid required")
+    passed = tuple(m for m in MENU if reports[m] == expected)
+    minimum = min((m.bit_count() for m in passed), default=-1)
     return {
-        "trials": {name(m): m in record.passed for m in MENU},
-        "minimum": [name(m) for m in record.minima],
-        "joint_only": joint,
+        "trials": {name(m): m in passed for m in MENU},
+        "minimum": [name(m) for m in passed if m.bit_count() == minimum],
+        "joint_only": [
+            name(m)
+            for m in passed
+            if m.bit_count() == 2
+            and 0 not in passed
+            and not any(b in passed for b in BITS if b & m)
+        ],
     }

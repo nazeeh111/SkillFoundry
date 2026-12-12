@@ -8,10 +8,11 @@ from pathlib import Path
 
 from .core import VERSION
 from .demo import replay
+from .handoff import accept, assess, collect, load_key, request
 from .library import Library
 from .report import Job
 from .router import Compact
-from .suite import SPLITS, cases
+from .suite import SPLITS, cases, trial_reports
 from .upgrade import retirement
 
 
@@ -43,14 +44,61 @@ def _parser():
     cmd.add_parser("rollback", help="disable a package and its consumers").add_argument("package")
     cmd.add_parser("run", help="run one job without learning").add_argument("job", type=Path)
     cmd.add_parser("upgrade", help="test single and joint retirement on compact v2")
+    cmd.add_parser("request", help="prepare a minimal planner handoff").add_argument(
+        "job", type=Path
+    )
+    trial = cmd.add_parser("trial", help="try all changes on one job without promotion")
+    trial.add_argument("job", type=Path)
+    trial.add_argument(
+        "--executor", choices=("compact", "handoff", "codex", "gguf"), default="compact"
+    )
+    trial.add_argument(
+        "--expected", type=Path, help="owner-side answer key opened only after planning"
+    )
+    trial.add_argument("--model", default="qwen3:0.6b", help="local provider model for Codex")
+    trial.add_argument("--port", type=int, default=11434)
+    trial.add_argument("--binary", type=Path, help="trusted GGUF worker binary")
+    trial.add_argument("--weights", type=Path)
+    trial.add_argument("--sha256")
     return p
+
+
+def _trial(args):
+    job = Job.load(_read(args.job))
+    usage = {}
+    if args.executor == "compact":
+        planner = Compact()
+    elif args.executor == "handoff":
+        data = sys.stdin.read(4097)
+        if len(data.encode()) > 4096:
+            raise ValueError("oversized handoff")
+        planner = accept(job, json.loads(data))
+    elif args.executor == "codex":
+        from .codex import Codex
+
+        backend = Codex(args.model, port=args.port, scratch=args.state / "codex")
+        planner, usage = collect(job, backend)
+    else:
+        from .gguf import LocalModel
+
+        if not (args.binary and args.weights and args.sha256):
+            raise ValueError("supply --binary, --weights and --sha256 for GGUF")
+        with LocalModel(args.binary, args.weights, expected_sha256=args.sha256) as backend:
+            planner, usage = collect(job, backend)
+    reports = trial_reports(job, planner)
+    key = load_key(_read(args.expected)) if args.expected else None
+    return {**assess(reports, key), "executor": args.executor, "usage": usage}
 
 
 def main(argv=None):
     args = _parser().parse_args(argv)
     action = args.action
     try:
-        if action == "upgrade":
+        if action == "request":
+            result = request(Job.load(_read(args.job)))
+        elif action == "trial":
+            result = _trial(args)
+        elif action == "upgrade":
             result = retirement(tuple(c for s in SPLITS for c in cases(s)), Compact(), Compact(2))
         else:
             with Library(args.state) as lib:
@@ -65,7 +113,7 @@ def main(argv=None):
                 elif action == "trials":
                     result = lib.result()
                 elif action == "verify":
-                    result = lib.verify(_read(args.export) if args.export else None)
+                    result = lib.verify(_read(args.export)) if args.export else lib.verify()
                 elif action == "rollback":
                     result = {"disabled": lib.rollback(args.package)}
                 elif action == "run":

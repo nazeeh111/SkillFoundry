@@ -15,7 +15,7 @@ from threading import Timer
 
 
 class LocalModel:
-    """One serial greedy worker. Each call starts with an empty KV cache."""
+    """One serial greedy worker. Each call starts cold unless system-only reuse is requested."""
 
     def __init__(
         self,
@@ -25,6 +25,7 @@ class LocalModel:
         context: int = 4096,
         threads: int = 2,
         gpu_layers: int = 0,
+        reuse_system: bool = False,
         timeout: float = 180.0,
         expected_sha256: str | None = None,
     ):
@@ -33,6 +34,8 @@ class LocalModel:
         self.context = context
         self.timeout = timeout
         self.options = [str(context), str(threads), str(gpu_layers)]
+        if reuse_system:
+            self.options.append("system-cache")
         self.proc = None
         with self.weights.open("rb") as handle:
             self.sha256 = hashlib.file_digest(handle, "sha256").hexdigest()

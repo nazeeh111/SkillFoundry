@@ -106,8 +106,7 @@ class BoundaryTests(unittest.TestCase):
         loss = Record("two", Signal("y"), (1,) * 5, (0,))
         same = replace(loss, passed=(0, 1))
 
-        def choose(_):
-            return 1
+        choose = {"one": 1, "two": 1}
 
         self.assertTrue(check_gate([win], [same], choose)["accepted"])
         for left, right in (
@@ -116,7 +115,7 @@ class BoundaryTests(unittest.TestCase):
             ([win], [loss]),
             ([win], [replace(same, passed=())]),
         ):
-            self.assertFalse(check_gate(left, right, choose)["accepted"])
+            self.assertFalse(check_gate(left, right, {r.uid: 1 for r in left + right})["accepted"])
         with self.assertRaises(ValueError):
             check_gate([win], [win], choose)
         with self.assertRaises(ValueError):

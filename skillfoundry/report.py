@@ -84,6 +84,10 @@ def _entries(job: Job, patch: int) -> tuple[tuple[str, str], ...]:
                 day = row.get("date", "")
                 if not day or not re.fullmatch(r"\d{4}-\d\d-\d\d", day):
                     continue
+                try:
+                    date.fromisoformat(day)
+                except ValueError:
+                    continue
                 if patch & WINDOW and not job.start <= day <= job.end:
                     continue
                 raw = row.get(job.quantity)
@@ -116,7 +120,8 @@ def _reduce(op: str, values: list[Decimal]) -> str | None:
             "range": xs[-1] - xs[0],
             "median": (xs[(n - 1) // 2] + xs[n // 2]) / 2,
         }[op]
-        return str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_EVEN))
+        rounded = value.quantize(Decimal("0.01"), rounding=ROUND_HALF_EVEN)
+        return str(rounded) if rounded else "0.00"
 
 
 def execute(job: Job, patch: int, planner: Planner) -> Report:

@@ -24,6 +24,8 @@ python3 -m skillfoundry replay
 Look for `"pass": true`, the repair `glossary+merge` and the new maximum
 `20.50`. This is an illustrative witness. The full comparison includes failures.
 
+[Use your own agent](docs/api.md) · [Codex and local model adapters](docs/executors.md) · [Experiment protocol](docs/protocol.md)
+
 ## Inspect the decisions
 
 ```sh
