@@ -1,0 +1,192 @@
+{
+  "archive": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+  "bands": [
+    "<15 min fix",
+    "15 min - 1 hour",
+    "1-4 hours",
+    ">4 hours"
+  ],
+  "by_project": {
+    "adaptive_minus_fixed": {
+      "burden": "crossing",
+      "cluster_ci95_tail_pp": [
+        [
+          -2.7668,
+          1.6178
+        ],
+        [
+          -1.7241,
+          1.9789
+        ],
+        [
+          -2.6178,
+          -0.173
+        ],
+        [
+          -0.7435,
+          0.0
+        ]
+      ],
+      "unresolved_tail_difference": [
+        2,
+        4,
+        -4,
+        -1
+      ]
+    },
+    "adaptive_minus_native": {
+      "burden": "lower",
+      "unresolved_tail_difference": [
+        -17,
+        -12,
+        -3,
+        0
+      ]
+    },
+    "margins": {
+      "adaptive_over_fixed": 19,
+      "fixed_over_adaptive": 21,
+      "lost": 24,
+      "rescued": 41
+    },
+    "population_by_band": [
+      194,
+      261,
+      42,
+      3
+    ],
+    "projects": 12,
+    "resolved": {
+      "adaptive": 341,
+      "fixed": 343,
+      "native": 324
+    },
+    "sealed": "95be1f2f95d86c47ae44bfc17e1cea9fbbc42450add064f1c3962af3cfc5e3d9",
+    "tasks": 500,
+    "unresolved": {
+      "adaptive": [
+        34,
+        95,
+        28,
+        2
+      ],
+      "fixed": [
+        36,
+        87,
+        31,
+        3
+      ],
+      "native": [
+        39,
+        104,
+        31,
+        2
+      ]
+    }
+  },
+  "chronological": {
+    "adaptive_minus_fixed": {
+      "burden": "higher",
+      "cluster_ci95_tail_pp": [
+        [
+          -2.193,
+          11.7647
+        ],
+        [
+          -1.0695,
+          8.4112
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unresolved_tail_difference": [
+        5,
+        4,
+        0,
+        0
+      ]
+    },
+    "adaptive_minus_native": {
+      "burden": "lower",
+      "unresolved_tail_difference": [
+        -3,
+        -3,
+        -1,
+        0
+      ]
+    },
+    "cutoff": "2021-07-01T00:00:00Z",
+    "freeze": {
+      "actions": {
+        "moatless": 71,
+        "openhands": 37,
+        "swe-agent": 92
+      },
+      "choices": "1a2307c1765dbec993d7e16355d6f16baf257de67b3f628993b93cde8adb2b70",
+      "fixed_choice": "moatless",
+      "history": "eabc2d5fecc51989e76c005ffca430cbcd0d4f12d51da066802c20bcf9c4fb7b",
+      "queries": 400,
+      "test": 200,
+      "train": 300
+    },
+    "margins": {
+      "adaptive_over_fixed": 5,
+      "fixed_over_adaptive": 10,
+      "lost": 12,
+      "rescued": 15
+    },
+    "population_by_band": [
+      73,
+      109,
+      17,
+      1
+    ],
+    "projects": 12,
+    "resolved": {
+      "adaptive": 131,
+      "fixed": 136,
+      "native": 128
+    },
+    "sealed": "2b774fedc910922faccbf0db6d3a0f3217b6161c4e0db1195484820c0db8a02b",
+    "tasks": 200,
+    "unresolved": {
+      "adaptive": [
+        13,
+        45,
+        10,
+        1
+      ],
+      "fixed": [
+        12,
+        41,
+        10,
+        1
+      ],
+      "native": [
+        13,
+        47,
+        11,
+        1
+      ]
+    }
+  },
+  "created_digest": "6e2f73a2cc6c6ae346b723f958297ed168560fc3ab72ccf5d0ef6955fdd4fd83",
+  "metadata_sha256": [
+    "3c7803271659361b1c0567f623c0b4569f14276a923c9449da1903e3fd48a5ab",
+    "754e5941a714be53ff374688a89b8609e5b40febadce7b2f65b5caf618901736",
+    "7d292b6a76c9f0245503a071327fb3ccc5cdc5ae72b04d57b9a9803f6d1fac91"
+  ],
+  "names": [
+    "mini",
+    "swe-agent",
+    "openhands",
+    "moatless"
+  ],
+  "rating_digest": "bcece2f65ac3abedb25a74baffc93fc0215101e24a7f158b774ab64772da0c60"
+}
