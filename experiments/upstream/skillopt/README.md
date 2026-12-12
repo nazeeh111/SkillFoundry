@@ -86,10 +86,24 @@ python3 -B -u -m experiments.upstream.skillopt.replay run \
 ```
 
 Use `--limit 3` for a short checkpoint. Repeat without it to resume.
-The recorded run uses four disjoint streams. Add `--arm no_skill` or
-`--arm checkpoint`, combined with `--shards 2 --shard 0` or
-`--shards 2 --shard 1`. Start each combination once using the same
-worker build. An arm or shard run deliberately stops before scoring.
+An arm or shard run deliberately stops before scoring. For the final
+partition, add `--arm no_skill` or `--arm checkpoint` and combine it with
+`--shards 4 --shard I`, where `I` is 0, 1, 2 or 3. Run each pair of arm
+and index once, in sequence or on separate workers with the same binary
+and weights. Keep all streams on one local machine and database. A
+single stream without these flags is also sufficient.
+
+We started with two shards per arm. Slower calls on the shared host
+prompted a change to four per arm. We stopped each old stream after a
+completed result, verified the 88 unique IDs against the journals, then
+split the remaining 196 calls without overlap. The wall-clock watchdog
+per request increased from 5,400 to 10,800 seconds. The thread count,
+model, prompts, cache boundary, decoding and scoring were unchanged.
+The first four process lifetimes together exceeded their 88 measured
+calls by approximately 204 seconds. That difference includes startup,
+shutdown and the unfinished requests at interruption. Only fully
+committed calls count toward reported inference time. Never start two
+owners for one shard or change an assignment while its owner is running.
 
 ```sh
 python3 -B -m experiments.upstream.skillopt.replay score

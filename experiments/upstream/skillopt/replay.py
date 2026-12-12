@@ -175,6 +175,7 @@ def infer(db, requests, meta, binary, weights, limit, arm=None, shard=0, shards=
         for k in [t for t in requests if t.endswith("/" + label)][shard::shards]
     ]
     todo = [k for k in ordered if k not in done]
+    print(f"Pending {len(todo)} of {len(ordered)} calls on shard {shard}/{shards}", flush=True)
     if not todo:
         return True
     with LocalModel(
@@ -184,7 +185,9 @@ def infer(db, requests, meta, binary, weights, limit, arm=None, shard=0, shards=
         threads=THREADS,
         expected_sha256=WEIGHTS,
         reuse_system=True,
-        timeout=5400,
+        # Long prompts on a shared host can spend over 90 minutes in prefill.
+        # This is a wall-clock watchdog only. Token and decoding limits stay fixed.
+        timeout=10800,
     ) as lm:
         for i, key in enumerate(todo[:limit], start=1):
             reply = lm.chat(*requests[key], max_tokens=LIMIT)
