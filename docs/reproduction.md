@@ -152,6 +152,11 @@ python3 -B -m examples.transfer work/transfer-example --audit > work/transfer-ex
 cmp work/transfer-example/result.json evidence/tags/transfer.json
 ```
 
+To test the independent parser with a smaller menu, run
+`python3 -B -m experiments.retire_tags --check`. The
+[retirement guide](retirement.md) explains the separate checks of each
+workflow and of the actions chosen after fitting a new policy.
+
 ## External software outcomes
 
 ```sh

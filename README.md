@@ -117,7 +117,8 @@ which three needed both and where the policy made a redundant edit.
 Use `python3 -m skillfoundry upgrade` to test the compact replacement model.
 For your own catalog, run `python3 -m skillfoundry panel upgrade BEFORE.json AFTER.json`.
 The audit covers joint removals, dependent workflows and changes in routing.
-It never deletes anything.
+A [separate removal test](docs/retirement.md) runs the remaining
+parser and diagnostic alone. None of these commands deletes anything.
 
 ### With Codex or a local language model
 

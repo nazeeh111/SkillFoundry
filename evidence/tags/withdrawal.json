@@ -1,0 +1,484 @@
+{
+  "confirmed": true,
+  "distinct_reduced_workflows": 24,
+  "forced_successes": [
+    31,
+    40,
+    40
+  ],
+  "independent_projects": 12,
+  "original_workflows": 48,
+  "policy_ids": [
+    "b1784b46d133e6b4df5b1145308f009d3763783c1587122b4f5788e126793f37",
+    "16fb7db53b815dd22f9f5a9f79a83b7fd76a6feae54bfbe27c863b5c41ada37f",
+    "2e9e88074c764d08f6a5a08a5c85bb222bb743ecd60dadf13f07f687d1c3f166"
+  ],
+  "pregrade": "9318a817190e406ba6796a49834156fb1cf13f05573c88dfb7d34ff5b09e3be4",
+  "projects": {
+    "django/django": {
+      "forced_successes": [
+        4,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "native",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "numpy/numpy": {
+      "forced_successes": [
+        2,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "pallets/click": {
+      "forced_successes": [
+        4,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "native",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "pallets/flask": {
+      "forced_successes": [
+        4,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "native",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "pallets/werkzeug": {
+      "forced_successes": [
+        4,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "native",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "pandas-dev/pandas": {
+      "forced_successes": [
+        2,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "psf/requests": {
+      "forced_successes": [
+        1,
+        2,
+        2
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [
+        "numeric-order",
+        "strip-prefix+numeric-order"
+      ],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix+numeric-order",
+        "numeric-order",
+        "numeric-order"
+      ],
+      "upgrade_losses": []
+    },
+    "pytest-dev/pytest": {
+      "forced_successes": [
+        4,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    },
+    "python/cpython": {
+      "forced_successes": [
+        1,
+        2,
+        2
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [
+        "numeric-order",
+        "strip-prefix+numeric-order"
+      ],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix+numeric-order",
+        "numeric-order",
+        "numeric-order"
+      ],
+      "upgrade_losses": []
+    },
+    "scikit-learn/scikit-learn": {
+      "forced_successes": [
+        2,
+        2,
+        2
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [
+        "numeric-order",
+        "strip-prefix+numeric-order"
+      ],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "numeric-order",
+        "numeric-order",
+        "numeric-order"
+      ],
+      "upgrade_losses": []
+    },
+    "scipy/scipy": {
+      "forced_successes": [
+        1,
+        2,
+        2
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [
+        "numeric-order",
+        "strip-prefix+numeric-order"
+      ],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix+numeric-order",
+        "numeric-order",
+        "numeric-order"
+      ],
+      "upgrade_losses": []
+    },
+    "sphinx-doc/sphinx": {
+      "forced_successes": [
+        2,
+        4,
+        4
+      ],
+      "removal_losses": [],
+      "removing_both_losses": [],
+      "rerouted_successes": [
+        true,
+        true,
+        true
+      ],
+      "selected": [
+        "strip-prefix",
+        "native",
+        "native"
+      ],
+      "upgrade_losses": []
+    }
+  },
+  "reduced_catalog": {
+    "actions": [
+      {
+        "id": "numeric-order",
+        "kind": "tool",
+        "requires": [],
+        "sha256": "b8c7823b02dbbe7ab53d9bf9d2a25f219c1d5bdea049b0728628f6731e8af13e"
+      }
+    ],
+    "cases": [
+      {
+        "input": "93f07443728915bc06d05d28afa9be665da537c059f0ad64e295a5769541cd06",
+        "phase": "train",
+        "scores": {
+          "native": true,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 0
+        }
+      },
+      {
+        "input": "1d37615c1d63516b81eea24fa6d9e626fa87d4902f76344a203b34c8af8e6701",
+        "phase": "train",
+        "scores": {
+          "native": true,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 0
+        }
+      },
+      {
+        "input": "dba1d289ed9f1b3c5e3238bb3b1d6f1dfc4bbf93f980bb9ac02809ffc0612b85",
+        "phase": "train",
+        "scores": {
+          "native": false,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 1
+        }
+      },
+      {
+        "input": "33306f8b61405881e3fdda6e853a46242f7e483f16259f2aebb9d02edecf55fe",
+        "phase": "train",
+        "scores": {
+          "native": false,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 1
+        }
+      },
+      {
+        "input": "930a1cb32614ce559ecb2149228c2d7706c30e8990f6af852cd1face59ecc496",
+        "phase": "transfer",
+        "scores": {
+          "native": true,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 0
+        }
+      },
+      {
+        "input": "84744181f6943d2d334ee5bed9febdd47801519b46beedcff257e30991f19070",
+        "phase": "transfer",
+        "scores": {
+          "native": false,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 1
+        }
+      },
+      {
+        "input": "e5964fd8982c8389a98006212e5b8e749923328dae39ef6ae8a99a1dd88abbc2",
+        "phase": "transfer",
+        "scores": {
+          "native": false,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 1
+        }
+      },
+      {
+        "input": "1565994730fbd9d17b4272599e7b36a1577ad8a4606f10886edf57a32ab830f9",
+        "phase": "regression",
+        "scores": {
+          "native": true,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 0
+        }
+      },
+      {
+        "input": "e94a3376c077c1cba3be6dc120816dbc6b319cfeeafe54666ed3622e3afbf91b",
+        "phase": "regression",
+        "scores": {
+          "native": true,
+          "numeric-order": true
+        },
+        "signs": {
+          "ordering": 0
+        }
+      }
+    ],
+    "checker": "757038515271cdc287b297736031477281c27ee265ddd14bfa2f5b494abaf998",
+    "model": "ce73afd12c49afbc65d4ea63b75f5574c8993780c2eb3a64c6f81f1ea52e4050",
+    "probes": [
+      "ordering"
+    ],
+    "scope": "three-part-tags"
+  },
+  "reduced_policy": {
+    "actions": [
+      {
+        "id": "numeric-order",
+        "kind": "tool",
+        "requires": [],
+        "sha256": "b8c7823b02dbbe7ab53d9bf9d2a25f219c1d5bdea049b0728628f6731e8af13e"
+      }
+    ],
+    "checker": "757038515271cdc287b297736031477281c27ee265ddd14bfa2f5b494abaf998",
+    "checks": {
+      "controls": {
+        "losses": 0,
+        "observed": 2,
+        "original": 2,
+        "wins": 0
+      },
+      "minimum_witnesses": {
+        "numeric-order": "84744181f6943d2d334ee5bed9febdd47801519b46beedcff257e30991f19070"
+      },
+      "passed": true,
+      "policy": "0121b770509d370a24474d0b13e0ff2316bc2c45b53753da71fc34b49abba11c",
+      "transfer": {
+        "losses": 0,
+        "observed": 3,
+        "original": 1,
+        "wins": 2
+      },
+      "unsupported": []
+    },
+    "evidence": "8a8083e24856f90015e3c812b754a1e4d19feb9876e2aaf4ef18507e29f26fec",
+    "format": "skillfoundry-panel/1",
+    "menu": [
+      "native",
+      "numeric-order"
+    ],
+    "model": "ce73afd12c49afbc65d4ea63b75f5574c8993780c2eb3a64c6f81f1ea52e4050",
+    "phase_sizes": {
+      "regression": 2,
+      "train": 4,
+      "transfer": 3
+    },
+    "probes": [
+      "ordering"
+    ],
+    "rollback": [
+      "skillfoundry",
+      "panel",
+      "rollback"
+    ],
+    "scope": "three-part-tags",
+    "sha256": "2e9e88074c764d08f6a5a08a5c85bb222bb743ecd60dadf13f07f687d1c3f166",
+    "tree": {
+      "children": [
+        [
+          0,
+          {
+            "children": [],
+            "fallback": 0,
+            "query": null
+          }
+        ],
+        [
+          1,
+          {
+            "children": [],
+            "fallback": 1,
+            "query": null
+          }
+        ]
+      ],
+      "fallback": 1,
+      "query": 0
+    },
+    "verify": [
+      "skillfoundry",
+      "panel",
+      "verify"
+    ],
+    "version": "0.1.0"
+  },
+  "removal_losses": 0,
+  "removing_both_losses": 8,
+  "rerouted_successes": [
+    12,
+    12,
+    12
+  ],
+  "routing_losses": [],
+  "snapshot_sha256": "48ecd3ae80b55ee8311da04a779956dc74337fbad818bb56a072bdf57da0c2e0",
+  "upgrade_losses": 0,
+  "versions": [
+    "original",
+    "replacement",
+    "reduced"
+  ]
+}
