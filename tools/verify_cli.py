@@ -67,9 +67,15 @@ def check(installed=None):
     )
     print("Verified original failure, 16 configurations, 25.50 repair, 20.50 transfer", flush=True)
     invoke("verify", "--export", ROOT / "evidence/compact/packages.json")
+    diagnosis = invoke("run", ROOT / "examples/report.json", "--explain")
+    require(diagnosis["after"] == expected("examples/answer.json"), "example report")
+    why = diagnosis.pop("explanation")
+    require(diagnosis == invoke("run", ROOT / "examples/report.json"), "explanation drift")
     require(
-        invoke("run", ROOT / "examples/report.json")["after"] == expected("examples/answer.json"),
-        "example report",
+        why["initial"]["change"] == "dialect+glossary"
+        and [step["preferred_after"]["change"] for step in why["steps"]]
+        == ["glossary", "glossary+merge"],
+        "diagnostic updates",
     )
     require(set(invoke("rollback", "glossary")["disabled"]) == {"glossary", "selector"}, "rollback")
     invoke("train")

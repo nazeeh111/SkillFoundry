@@ -1,6 +1,7 @@
 """Bounded active diagnosis with independent release checks."""
 
 from .core import Record, Signal, decide, name, parse
+from .explain import explain
 from .learn import Selector, Strategy, fit
 from .library import Library
 from .panel import Panel, PanelStore
@@ -28,6 +29,7 @@ __all__ = [
     "collect",
     "decide",
     "execute",
+    "explain",
     "fit",
     "name",
     "panel_retirement",

@@ -72,7 +72,9 @@ out-of-the-box performance.
 
 Build the [GGUF worker](executors.md#direct-gguf-inference) and set
 `WEIGHTS` to the matching local model file. The recorded execution used a
-single CPU thread. The worker rejects a different weight digest.
+single CPU thread. The worker rejects a different weight digest. See the
+[worker sources and build records](../experiments/runtime/README.md)
+for the cold and cached inference protocols.
 
 ```sh
 mkdir -p work/new

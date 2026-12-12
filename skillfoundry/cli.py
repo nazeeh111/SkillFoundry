@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .core import VERSION
 from .demo import replay
+from .explain import explain
 from .handoff import accept, assess, collect, load_key, request
 from .library import Library
 from .report import Job
@@ -52,6 +53,11 @@ def _parser():
     execute = cmd.add_parser("run", help="run one job without learning")
     execute.add_argument("job", type=Path)
     execute.add_argument(
+        "--explain",
+        action="store_true",
+        help="show the question scores and updates without extra calls",
+    )
+    execute.add_argument(
         "--binary", type=Path, help="trusted local GGUF worker for a fresh Qwen job"
     )
     execute.add_argument("--weights", type=Path, help="Qwen3 0.6B weights for this worker")
@@ -87,11 +93,11 @@ def _parser():
         if operation == "next":
             item.add_argument("input_digest")
             item.add_argument("--answer", action="append", default=[], metavar="NAME=SIGN")
-    explain = sub.add_parser(
+    history = sub.add_parser(
         "explain", help="inspect a past task and its smallest effective change"
     )
-    explain.add_argument("panel_file", type=Path)
-    explain.add_argument("input_digest")
+    history.add_argument("panel_file", type=Path)
+    history.add_argument("input_digest")
     upgrade = sub.add_parser("upgrade", help="check dependent workflows on a replacement model")
     upgrade.add_argument("before", type=Path)
     upgrade.add_argument("after", type=Path)
@@ -179,12 +185,15 @@ def main(argv=None):
                     result = {"disabled": lib.rollback(args.package)}
                 elif action == "run":
                     job = Job.load(_read(args.job))
-                    lib.selector()  # Fail before starting the worker for inactive deployments.
+                    # Check deployment before starting a worker.
+                    checked = lib.selector()
                     if args.binary:
                         with planner.live(args.binary, args.weights) as usage:
                             result = {**lib.run(job), "usage": usage, "model": planner.model_id}
                     else:
                         result = lib.run(job)
+                    if args.explain:
+                        result["explanation"] = explain(checked, result)
         print(json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2))
         return int(action == "replay" and not result["pass"])
     except (OSError, ValueError, KeyError, sqlite3.Error, TypeError, RuntimeError) as error:

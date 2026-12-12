@@ -88,6 +88,7 @@ available actions, grading code, permissions and search budget.
 ```sh
 python3 -m skillfoundry --state work/demo train --limit 5
 python3 -m skillfoundry --state work/demo train
+python3 -m skillfoundry --state work/demo run examples/report.json --explain
 python3 -m skillfoundry --state work/demo library
 python3 -m skillfoundry --state work/demo trials
 python3 -m skillfoundry --state work/demo verify --export evidence/compact/packages.json

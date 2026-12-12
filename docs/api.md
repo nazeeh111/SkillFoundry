@@ -79,6 +79,43 @@ run. Pre-release stores from the first development commit are incompatible
 and remain untouched. To reproduce an earlier active
 set, use the earlier source revision and a separate state directory.
 
+## Why did the selector change its mind?
+
+After training, use `run examples/report.json --explain`. The result includes
+the estimated need for each component, scores for the questions still
+available and the preferred repair after each answer. For this input the
+compact selector starts with a parser change and a glossary.
+
+| Observation | Estimated need for the component | Preferred repair |
+| --- | --- | --- |
+| Another separator did not reveal a readable date header | Parser, 39% to 6% | Glossary |
+| A later page contained new dates | Page merge, 22% to 89% | Glossary and page merge |
+
+These estimates come from past solvable tasks. The policy score trades
+coverage against unnecessary edits. Neither quantity is a calibrated
+probability of completing the task. To inspect the same decision later
+without another model call, keep only the three fields used below.
+
+```python
+from skillfoundry import Library, explain
+
+trace = {
+    "symptom": "empty",
+    "probes": [["dialect", 0], ["merge", 1]],
+    "change": "glossary+merge",
+}
+with Library("work/weekly-explanation") as library:
+    library.train()
+    why = explain(library.selector(), trace)
+    assert why["changed_preference"]
+    assert why["steps"][-1]["preferred_after"]["change"] == trace["change"]
+```
+
+`explain` checks that the active policy asks the recorded questions in
+order and chooses the recorded intervention. It cannot verify whether
+the observations were truthful or whether the work was successful.
+Use a separate grader and a full trial grid to establish the minimum.
+
 ## When a model changes
 
 `skillfoundry upgrade` evaluates compact v1 and compact v2 over the same
