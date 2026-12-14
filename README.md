@@ -41,6 +41,33 @@ python3 -m venv .venv
 .venv/bin/skillfoundry replay
 ```
 
+## Check the receipt and remove one edit
+
+From the current checkout, reproduce the public demonstration in a temporary
+library. This command is newer than the v0.1.0 wheel.
+
+```sh
+python3 -m skillfoundry verify --replay evidence/compact/replay.json
+```
+
+The verifier checks the entire receipt and scores all 16 configurations on
+each job. Look under `cases` → `subsets` for what each part contributed.
+
+| Changes retained | Seattle sum | Four-day maximum |
+| --- | --- | --- |
+| None | No rows | No rows |
+| Merge pages | No rows | No rows |
+| Use glossary | 16.60 from 4 of 7 dates | 16.00 from 2 of 4 dates |
+| Use glossary and merge | **25.50 from all 7 dates** | **20.50 from all 4 dates** |
+
+The glossary recovers a column but still misses April 3–5 in the weekly
+report. Reading both pages recovers those dates. The second page of the
+four-day export repeats March 2, so the merged report counts it once.
+
+This minimum holds within the finite menu. The first job was part of
+calibration. The second is one separately written example.
+[What this check establishes](docs/reproduction.md#check-a-public-replay-receipt)
+
 ## What transferred?
 
 On the compact planner, learned questions found **more minimum repairs but

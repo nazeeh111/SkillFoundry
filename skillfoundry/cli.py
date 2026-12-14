@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from .core import VERSION
-from .demo import replay
+from .demo import replay, verify_replay
 from .explain import explain
 from .handoff import accept, assess, collect, load_key, request
 from .library import Library
@@ -47,8 +47,19 @@ def _parser():
     cmd.add_parser("status", help="show checkpoint progress")
     cmd.add_parser("library", help="inspect active manifests and policy statistics")
     cmd.add_parser("trials", help="show all strategy attempts and gate outcomes")
-    verify = cmd.add_parser("verify", help="re-execute calibration and check an optional export")
-    verify.add_argument("--export", type=Path)
+    verify = cmd.add_parser(
+        "verify", help="check calibration, an active export or a compact replay"
+    )
+    artifact = verify.add_mutually_exclusive_group()
+    artifact.add_argument(
+        "--export", type=Path, help="compare an active package export with --state"
+    )
+    artifact.add_argument(
+        "--replay",
+        type=Path,
+        metavar="FILE",
+        help="rebuild the public compact demo in temporary storage and show component effects. Ignores --state.",
+    )
     cmd.add_parser("rollback", help="disable a package and its consumers").add_argument("package")
     execute = cmd.add_parser("run", help="run one job without learning")
     execute.add_argument("job", type=Path)
@@ -137,6 +148,8 @@ def main(argv=None):
     try:
         if args.word_table and action in ("panel", "request", "trial", "replay"):
             raise ValueError("--word-table applies to library operations, run and upgrade")
+        if action == "verify" and args.replay and args.word_table:
+            raise ValueError("--replay checks only the public compact example")
         planner = QwenWords(args.word_table) if args.word_table else None
         if (
             action == "run"
@@ -144,7 +157,9 @@ def main(argv=None):
             and not (args.binary and args.weights and planner)
         ):
             raise ValueError("live execution requires --word-table, --binary and --weights")
-        if action == "panel":
+        if action == "verify" and args.replay:
+            result = verify_replay(_read(args.replay))
+        elif action == "panel":
             from .panel import command
 
             if args.operation == "upgrade":

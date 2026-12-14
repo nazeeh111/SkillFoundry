@@ -5,6 +5,36 @@ library itself supports Python 3.11 and newer. Only the optional upstream
 adapters and new model calls need additional software. All relative state
 paths below are in ignored directories.
 
+## Check a public replay receipt
+
+```sh
+python3 -m skillfoundry verify --replay evidence/compact/replay.json
+```
+
+You can also pass the JSON object to `skillfoundry.verify_replay(receipt)`.
+This comparison covers the default compact planner and seed 17. The verifier
+creates a disposable library, rebuilds 96 calibration cases and runs the two
+public jobs. The input is only a record to compare. No task from it is
+executed. The verifier ignores `--state`, leaves a paused or rolled-back
+library alone and rejects `--word-table`. To recheck a deployed package,
+use [`verify --export`](api.md#the-packaged-selector) instead.
+
+A successful result exits 0. Each case reports all successful configurations,
+the minimum set, and the outcomes from keeping only subsets of the chosen
+repair. `missing_dates` compares the output with the dated answer key.
+Passing requires an exact operation, ordered entries and displayed value.
+The unfamiliar job reaches the frozen selector before its outcome is graded.
+The subset tables are fresh diagnostics, including details absent from the
+historical receipt.
+
+`canonical_receipt_sha256` identifies the JSON contents after canonical
+serialization. Spacing and object order can vary. Types and array order
+must match. The `reconstruction` fields describe the local run. They cannot
+authenticate the submitted file or identify its original execution environment.
+Malformed or inconsistent records exit 2 and report an error on stderr.
+Check that you supplied a complete compact demo receipt from a matching
+checkout before retrying. For claims across jobs, use the study checks below.
+
 ## No network or model required
 
 For one command that checks a demonstration and regrades all four archived
