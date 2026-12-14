@@ -73,3 +73,6 @@ report includes frequencies of the shuffled answer positions across all
 125 keys. Together with each prediction histogram and observed number
 correct they determine the entire permutation calculation. There are no
 per-task records, key sequences, prompts or model answers in these data.
+From a checkout of the release, `python3 -BS -m experiments.upstream.skillopt.audit`
+recomputes the paired summaries and permutation results and checks the
+recorded costs against the shard totals. It uses no private inputs.
