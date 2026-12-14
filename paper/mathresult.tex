@@ -1,0 +1,31 @@
+
+\input{mathtable}
+Both conditions solved the same three validation problems. The gate
+therefore kept the baseline, which solved 15 test problems. The
+checkpoint solved 23, recovering 15 failures and losing 7 successes.
+The difference was $+6.4$ percentage points (paired 95\% interval
+$[-0.8,13.6]$, exact two-sided McNemar $p=0.134$). Both failed the
+problem omitted by the regenerated split. The checkpoint increased
+nominal input length by 658 tokens per call. The two arms together
+took 60.0 summed worker hours, including concurrent requests.
+
+The clearest change was in answer format. Of 125 responses, 46 went
+from invalid to valid and none moved the other way. A post hoc tally
+shows that seven of these 46 became correct. Among the 71 pairs with
+two valid answers there were eight gains and seven losses. The baseline
+hit the token limit 54 times and the checkpoint nine times. Requiring a
+final answer tag retained every correct answer in both arms.
+
+Did the predictions match the \emph{particular} questions? Before
+scoring, we specified a check that permutes the answer keys while
+holding each arm's predictions fixed. For $n$ questions, with $a_s$
+predictions and $b_s$ keys at valid position $s$, the expected number
+of matches is $\sum_s a_s b_s/n$. Invalid answers never match.
+The checkpoint chose C on 86 problems, and C was the key on 36.
+Under random pairing the checkpoint would average 30.26 matches
+(central 95\% range 24--37), compared with 23 observed. The baseline
+would average 15.61 (10--22), compared with 15 observed. The exact
+probabilities of at least the observed counts are 0.989 and 0.631,
+respectively. This descriptive check preserves position frequencies
+but ignores variation in difficulty. The higher raw checkpoint score
+offers little evidence of improved mathematical reasoning.

@@ -1,0 +1,152 @@
+\section{Chronological experiment}
+\label{sec:protocol}
+\subsection{Work and interventions}
+The agent receives an operation request, a quantity, an inclusive date
+interval and one or more CSV pages. It must return the operation, every
+dated reading in order, and a two-decimal result rounded to nearest with
+ties to even. Later values supersede earlier ones for the same date.
+The reference uses rational arithmetic on unmodified source readings.
+Getting the headline value right while dropping a row fails the task.
+
+We use 2,922 daily observations for Seattle and New York from 2012--2015
+\cite{weather}. Dates and values are real. Requests and export changes
+are constructed. The generator chooses among four quantities and six
+statistics. It alters the wording, separator, column heading, lookback
+or pagination. Some extra pages merely repeat rows. The chronological
+generator and the repair menu share a vocabulary by construction. This
+makes the setting a controlled test of diagnosis. It also makes handcrafted
+rules strong competitors.
+
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{The five reviewed changes. Each diagnostic compares a limited
+aspect of execution without consulting the answer.}
+\label{tab:menu}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Change & Effect when enabled & Observable diagnostic\\
+\midrule
+$S$ Skill & Rewrite statistical idioms & Planner changes or errs\\
+$D$ Tool & Read separators and decimal commas & Date header becomes readable\\
+$G$ Memory & Consult station field aliases & Alternate heading is available\\
+$W$ Context & Restrict evidence to the date range & Row key outside the interval\\
+$M$ Orchestration & Reconcile pages in order & New dates on a later page\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The menu contains the original, five single edits and ten unordered pairs
+(Table~\ref{tab:menu}). Changes do not commute in arbitrary programs.
+Here each action enables fixed processing stages in a fixed order. The
+initial signal records empty, short, long, invalid or apparently complete
+output and a set of request words. Policies can query two different
+diagnostics. The execution process sees the public inputs, while selectors
+receive only this signal and requested signs. The model sees only a text
+request for the statistic.
+
+We run two separate frozen planners. The compact planner is a
+multinomial naive Bayes classifier with uniform class priors, a fixed
+six-class lexicon and add-one smoothing. The second is Qwen3 0.6B
+\cite{qwen}, quantized to Q4\_K\_M, on a CPU using greedy decoding and a
+non-thinking prefix. A single letter A--F selects sum, mean, minimum,
+maximum, range or median. We require an exact letter after trimming and
+allow four generated tokens, including any end token. Invalid output
+remains a failure. Repeated text queries reuse a fixed response.
+Parsing, aggregation and checking are deterministic in both settings.
+
+\subsection{Experience, promotion and delayed feedback}
+Each dated input occupies an eight-day block. Day one can supply an
+out-of-range lookback. The other seven are the requested period. We use
+182 disjoint blocks, leaving the last five days unused. The 96 earlier
+Seattle jobs supply fitting, validation and two separate gates. Training
+and validation inputs include clean exports, single changes and four
+pairs $SG,DW,GM,SM$. The other six input combinations are held for the hard block. Every \emph{intervention} pair was already tried
+during calibration. New York is absent until this block.
+
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Chronological allocation. The two cities in the last block
+share a request, dates and export conditions. An additional 20 independent
+jobs lie outside this calendar.}
+\label{tab:calendar}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrl@{}}
+\toprule
+Role & Block indices & Jobs & Use of answers\\
+\midrule
+Fit & 0--47 & 48 & Learn component rates and diagnostic reliability\\
+Validation & 48--63 & 16 & Choose a strategy or procedure\\
+Transfer gate & 64--79 & 16 & Require a win on new single changes\\
+Regression gate & 80--95 & 16 & Preserve successful unmodified exports\\
+\midrule
+Immediate recovery & 96--119 & 24 & Repair a fresh original attempt\\
+Frozen reuse & 120--143 & 24 & Apply without further learning\\
+Later work & 144--157 & 14 & Revisit previously encountered families\\
+Hard transfer & 158--181 & 48 & New input pairs in Seattle and New York\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We freeze the policies before scoring either gate. To qualify, an
+intervention needs a transfer win, at least one successful baseline control,
+and no formerly correct case lost on either gate. We separately test each
+component and the selector that depends on them. A failed dependency
+blocks deployment. We keep the original decision for analysis, including
+those of quarantined arms. No failed dependency is pruned and retested
+on the same gates. Novel combinations are local trials. Only the checked
+components and selector are packaged.
+
+For the four evaluation blocks and the independent jobs, every arm commits
+the selected change, diagnostic transcript and artifact hash for all
+130 jobs before any of their scores are returned. The study then replays
+the outputs, computes all counterfactual grades, and rechecks the hashes.
+There is one deployment decision per job and no adaptive use of test
+feedback. Immediate recovery conditions on the failures in its block.
+Reuse and later accuracy include the original successes at risk.
+Repeating the first block after the intervening work measures persistence
+of frozen decisions. We also test one update in a separate analysis.
+
+\subsection{Comparators and resources}
+All arms receive the same available experience. A native attempt applies
+no change. Fresh search starts from a hand-written pair of diagnostics for
+each symptom, composes positive signs and otherwise leaves the agent
+alone. The phrase rule can exploit the guide vocabulary. History retrieval
+selects the first smallest patch from the nearest solvable training job.
+Similarity sums a symptom match, two sign matches and word-set Jaccard
+similarity. Additional controls omit probes, fix the acquisition strategy,
+permute training outcomes while keeping the selected strategy, or ask a random pair without
+replacement. The primary random comparison changes only the query policy.
+Both sides use the same selected decoder.
+
+For procedural optimization, twelve two-question schedules crossed with
+two fallback rules give 24 candidate procedures. One readout chooses the
+highest-utility action among matching training rows. Training rewards use
+leave-one-out fitting. The other composes positive signs, using the
+one-step \harness{} interpretation described in Section~\ref{sec:reproduce}.
+SkillOpt and GEPA each search this menu. We run both orders of a cascade,
+with and without composition. Each stage of a cascade gets twelve
+procedures, including its starting point. The second starts from the
+first stage's winner. Counting this repeat, a cascade visits 23 distinct
+procedures in 24 proposals, omitting the last menu entry. The proposer
+is deterministic and consults only training scores. These are bounded adaptations of the upstream systems.
+
+The common allowance per arm covers 96 prior jobs, 1,536 scored reports,
+480 diagnostics and 1,632 logical planner routes, including the gates.
+Only the first 64 jobs are available for optimization. An arm can evaluate
+up to 24 strategy or program proposals, including seeds and rejections.
+At evaluation it gets at most 260 diagnostics and 390 logical routes
+across 130 jobs. A route is charged for the initial attempt, another if
+the guide is probed, and another for a changed final configuration.
+We charge cache hits. Unused capacity cannot fund another attempt.
+An owner-only audit of 2,080 reports and 650 signs follows sealing.
+Offline panel reads and actual compute vary by algorithm and are
+accounted for separately.
+
+For unconditional outcomes we resample 86 dates with replacement
+5,000 times, keeping each date's stations and all policies together.
+For minimum repairs we first restrict to original failures, leaving
+75 compact and 83 strict Qwen dates. Stage comparisons use the dates
+in their respective denominators. Intervals are empirical
+2.5th and 97.5th percentiles, with seed 99173. The main run uses seed 17.
+These are descriptive intervals. Shared formats, repeated wordings and
+serial dependence may reduce the effective sample size. We make no
+multiplicity-adjusted significance claims.

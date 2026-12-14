@@ -1,0 +1,143 @@
+\section{What did the probes identify?}
+\label{sec:mechanisms}
+\subsection{Question choice and action choice}
+A positive diagnostic may signal an irrelevant difference. Conversely,
+the failure of one proposed explanation can direct attention to a
+different component. We use a two-by-two comparison to separate
+question choice from the interpretation of the resulting signs.
+Write $C_{qd}$ for completion with question rule $q$ (default or learned)
+and decoder $d$ (compose positive signs or use Eq.~\ref{eq:decision}),
+indexed by 0 and 1 respectively. We checked exact equality of the ordered
+question-and-sign transcripts between the two decoders at each $q$.
+For each planner the resulting matrices of success counts are
+\begin{equation}
+ 110\,C^{\mathrm{compact}}=
+ \begin{pmatrix}61&61\\32&65\end{pmatrix},
+ \qquad
+ 110\,C^{\mathrm{Qwen}}=
+ \begin{pmatrix}24&21\\14&21\end{pmatrix}.
+ \label{eq:factorial}
+\end{equation}
+For the compact planner, changing the final decision on the learned
+transcript gained 33 cases with no losses. On the default transcript
+there was no change in correctness on any case. The interaction
+$(C_{11}-C_{10})-(C_{01}-C_{00})$ was $+30.00$ points
+$[20.91,39.62]$. For Qwen it was $+9.09$ points $[3.54,15.79]$.
+These exploratory contrasts test a coupled policy. Even the positive-sign
+decoder in the second row uses questions chosen by a trained model. A
+system that copies those questions without the model's interpretation
+can be substantially worse than fresh search.
+
+\input{intervals}
+
+The size of the effect also depends on the strength of the decoder.
+An empirical alternative first selects training cases with the same
+symptom, then narrows by each sign when doing so leaves at least one
+case. It maximizes empirical validation-style utility on this subset.
+On the learned transcripts it solved 63 compact and 14 Qwen reports.
+A depth-two decision tree fitted by exact search on earlier cases also
+solved 63 and 14. The gain of the learned compact decoder over a simple
+empirical alternative is therefore much smaller than the gain over
+composing positive signs.
+
+\subsection{Averaging over all query assignments}
+The primary control samples one independent pair per job. For a fixed
+pair, the two component updates commute. Let $k_i$ count pairs that
+produce the desired outcome among all ten. The exact distribution
+of the control total $K$, conditional on these jobs and the fitted model,
+has probability generating function
+\begin{equation}
+  \mathbb{E}[t^K]=\prod_i\left(1-\frac{k_i}{10}+\frac{k_i}{10}t\right).
+  \label{eq:uniform}
+\end{equation}
+We compute its coefficients by convolution. The compact expected counts
+are 73.2 completions and 44.8 minimum repairs. Central 95\% ranges across
+random assignments on these fixed jobs are 67--79 and 37--53. Resampling
+dates instead gives differences from the expectations of $-7.45$
+points $[-12.20,-2.31]$ for completion and $+9.29$ points $[0.41,18.89]$
+for minimum repairs (Figure~\ref{fig:effects}). Qwen has corresponding
+expectations of 22.3 and 9.7. Averaging assignments does not add
+independent tasks.
+
+\subsection{Unfamiliar combinations}
+In the compact case, validation selected value-based acquisition with
+$\alpha=1$ and $\lambda=0.5$. On all eight $DM$ inputs, the policy
+checked the separator and the glossary. It chose only $D$, missing
+the second page. On all eight $GW$ inputs it checked the separator and
+pagination. It chose only $G$, keeping the extra day. On the eight $WM$
+inputs it checked the skill and the glossary, then chose only $M$.
+It solved all eight $DG$ and four each of $SD$ and $SW$. Every one of
+the 32 hard misses had a feasible pair and received just one edit.
+The average random schedule solved 26.4 of these 48 reports.
+
+\paragraph{What could history retrieval have found?}
+All 40 hard compact jobs requiring two changes had a pair absent from
+every earlier set of minimum repairs. Each pair had nevertheless solved
+an earlier native failure as a redundant edit. Nearest-minimum retrieval
+cannot return such a pair. We therefore tested an additional rule that
+sums the rewards of \emph{all} configurations on similar earlier jobs.
+Tuning twelve neighborhood sizes with equal or reciprocal-rank weights
+on the default questions still selected one neighbor, solving 58 reports.
+
+For a direct comparison on the learned transcripts we used uniform
+weights and the integer square root of the number of solvable training
+tasks, six neighbors, with no further tuning. This rule solved 66
+compact reports, including four of the 40 new pair requirements.
+The learned decision instead solved 65, a difference of $-0.91$ points
+$[-8.93,7.14]$, including eight of the 40. It found 54 minimum repairs
+against 27, using 111 component applications against 172. Both readouts
+preserved every native success. These are post hoc controls.
+
+\paragraph{Matched failures.}
+To test whether apparently identical failures can be separated, we
+re-exported each of the 24 hard Seattle reports in seven ways, holding
+the question and reference fixed. All seven produced the same empty
+native artifact for a given job. These post hoc tests reused the frozen
+policies. Pairing $D$ against $G$, the compact learned policy changed
+its decision on all 24 pairs and found two distinct minimum repairs
+on 20. A common random schedule for each pair averaged only 2.8 such
+successes. If any two correct reports suffice, the comparison becomes
+20 versus 20.8. A broad two-edit patch can solve both while obscuring
+which edit was necessary.
+
+For $DW$ against $DM$, 20 pairs had solutions on both sides. Learned
+questions gave identical transcripts and actions on all 24 pairs.
+The policy never solved both. For $GW$ against $GM$ the selected
+actions always differed but again never solved both. Distinguishing
+inputs and making the right distinction are separate achievements.
+The same dates appear in several contrasts.
+
+\paragraph{Limits of the interface.}
+On the compact dated jobs, Eq.~\ref{eq:ceiling} gives hindsight ceilings
+of 71, 81, 94 and 103 correct reports for zero, one, two and five
+questions given only the symptom. There are 103 solvable tasks. Nine
+losses are unavoidable under this restriction and two probes. The gap
+between 94 and 65 is not a guarantee of attainable learning progress.
+Allowing the words as well raises the two-question ceiling to 103.
+Many word combinations can identify individual jobs in hindsight.
+
+Even all five diagnostics can be insufficient in general. Consider an
+extra fixture asking for the same four-day maximum with dates in the last
+column. One export has padded numbers and an extra day. A second uses a
+quoted field alias and two pages. The cheap date scan inspects the first
+column only, and the header probe does not remove quotes. Both native
+reports are empty, the symptoms and words agree, and the five signs
+agree. Their only successful configurations are $DW$ and $GM$,
+respectively. No policy observing this interface can guarantee success
+on both. The executable fixture is separate from the reported sample.
+
+\subsection{Sensitivity to output format and task generation}
+\label{sec:format}
+Qwen's strict interface rejected 65 of 116 replies. The other 51 used
+only A, B or F. The 65 rejected replies all reached the four-token
+limit. Some listed more than one choice or paired a letter with a
+contradictory statistic. We therefore preserve strict parsing as the
+primary condition. In a post hoc sensitivity check we accepted the
+first standalone capital A--F and ignored subsequent text. The same
+replies then yielded 46 correct reports with learned questions versus
+42 with random questions, a difference of $+3.64$ points
+$[-2.68,10.53]$. The expectation over all random assignments was
+46.4. The large change in absolute success from a permissive parser
+did not establish a consistent advantage for learned questions.
+\input{formatresult}
+\input{seedresult}

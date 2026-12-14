@@ -1,0 +1,40 @@
+% Generated from sealed evidence by paper/tables.py.
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{All 19 procedures on the 110 dated jobs. Exact counts correct
+reports. Min counts minimum repairs of the 99 compact or 107 Qwen
+failures. Hard is the number correct on the last 48. Edits count visible
+corrections, where lower is better. H composes positive signs. Arrows
+give optimizer order. Identical scores can arise from different searches.}
+\label{tab:all}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Compact} & \multicolumn{4}{c}{Qwen, strict}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Procedure & Exact & Min & Hard & Edits & Exact & Min & Hard & Edits\\
+\midrule
+Native & 11 & 0 & 0 & 647 & 3 & 0 & 0 & 721 \\
+Fresh search & 61 & 50 & 16 & 117 & 24 & 21 & 8 & 227 \\
+Phrase rule & 67 & 56 & 12 & 144 & 21 & 18 & 4 & 263 \\
+History retrieval & 58 & 38 & 8 & 164 & 17 & 11 & 4 & 303 \\
+\midrule
+SkillOpt & 62 & 29 & 8 & 154 & 17 & 11 & 4 & 344 \\
+GEPA & 62 & 29 & 8 & 154 & 17 & 11 & 4 & 344 \\
+SkillOpt $\to$ GEPA & 62 & 29 & 8 & 154 & 17 & 11 & 4 & 344 \\
+GEPA $\to$ SkillOpt & 62 & 29 & 8 & 154 & 17 & 11 & 4 & 344 \\
+SkillOpt + H & 55 & 33 & 8 & 193 & 24 & 21 & 8 & 227 \\
+GEPA + H & 55 & 33 & 8 & 193 & 24 & 21 & 8 & 227 \\
+SkillOpt $\to$ GEPA + H & 61 & 50 & 16 & 117 & 24 & 21 & 8 & 227 \\
+GEPA $\to$ SkillOpt + H & 55 & 33 & 8 & 193 & 24 & 21 & 8 & 227 \\
+\midrule
+Shuffled outcomes & 56 & 12 & 16 & 179 & 11 & 0 & 4 & 480 \\
+No diagnostics & 59 & 19 & 16 & 121 & 14 & 3 & 4 & 463 \\
+Fixed strategy & 61 & 50 & 16 & 117 & 21 & 15 & 8 & 251 \\
+Default questions & 61 & 50 & 16 & 117 & 21 & 7 & 8 & 244 \\
+Learned questions + H & 32 & 21 & 12 & 391 & 14 & 11 & 4 & 462 \\
+\midrule
+Random questions & 72 & 40 & 24 & 93 & 21 & 10 & 8 & 298 \\
+Learned policy & 65 & 54 & 16 & 96 & 21 & 10 & 8 & 272 \\
+\bottomrule
+\end{tabular*}
+\end{table}

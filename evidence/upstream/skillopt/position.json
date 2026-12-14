@@ -1,0 +1,61 @@
+{
+  "by_condition": {
+    "checkpoint": {
+      "at_least_observed": 0.9892690874391028,
+      "central_95": [
+        24,
+        37
+      ],
+      "expected_under_permutation": 30.256,
+      "observed": 23,
+      "predictions": {
+        "-": 8,
+        "A": 5,
+        "B": 13,
+        "C": 86,
+        "D": 7,
+        "E": 6
+      }
+    },
+    "no_skill": {
+      "at_least_observed": 0.63073232064732,
+      "central_95": [
+        10,
+        22
+      ],
+      "expected_under_permutation": 15.608,
+      "observed": 15,
+      "predictions": {
+        "-": 54,
+        "B": 37,
+        "C": 30,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  "closure": {
+    "calls": 284,
+    "configuration": "8992790966ac8d0a34516f003fb0fe976fe01376e4e70f003c6e80580c4b4f63",
+    "records_sha256": "edbda91acf44141f599cd243c640791b43bbfe6564ecb09efb57bf788614a176",
+    "worker": "db80aab4297fc643e8e326e78971f1d3a1a29cbb31f5237a24618ca4a1d41b7e"
+  },
+  "key_position_counts": {
+    "A": 20,
+    "B": 21,
+    "C": 36,
+    "D": 25,
+    "E": 23
+  },
+  "test_tasks": 125,
+  "transitions": {
+    "became_valid": 46,
+    "both_invalid": 8,
+    "changed_valid": 32,
+    "same_valid": 39
+  },
+  "validity_changes": {
+    "recovered": 7,
+    "regressed": 0
+  }
+}

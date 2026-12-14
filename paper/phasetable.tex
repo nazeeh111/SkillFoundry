@@ -1,0 +1,26 @@
+% Generated from sealed evidence by paper/tables.py.
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Failures repaired immediately, followed by correct reports in
+each subsequent block. The independent set has its own author and
+does not enter the chronological total.}
+\label{tab:temporal}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Planner & Policy & Recovery & Reuse & Later & Hard & Independent\\
+& & failures & /24 & /14 & /48 & /20\\
+\midrule
+Compact & Fresh search & 13/20 & 18 & 10 & 16 & 8 \\
+ & History retrieval & 16/20 & 20 & 10 & 8 & 8 \\
+ & Phrase rule & 17/20 & 21 & 13 & 12 & 7 \\
+ & Random questions & 13/20 & 20 & 11 & 24 & 10 \\
+ & Learned policy & 15/20 & 19 & 11 & 16 & 10 \\
+\midrule
+Qwen & Fresh search & 5/22 & 3 & 6 & 8 & 2 \\
+ & History retrieval & 4/22 & 2 & 5 & 4 & 2 \\
+ & Phrase rule & 5/22 & 3 & 7 & 4 & 2 \\
+ & Random questions & 4/22 & 2 & 5 & 8 & 2 \\
+ & Learned policy & 4/22 & 2 & 5 & 8 & 2 \\
+\bottomrule
+\end{tabular*}
+\end{table}

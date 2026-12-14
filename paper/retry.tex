@@ -1,0 +1,77 @@
+\subsection{When to discard an answer}
+\label{sec:restart}
+We next restrict the intervention to a single orchestration decision.
+An agent can submit its first answer or irrevocably replace it with one
+more attempt. We use the HCAST portion of the Time Horizon 1.1 archive
+\cite{hcast,horizon,timing}. Four model settings each have exactly four
+attempts on all 157 tasks. We require distinct run identifiers, no clone
+flags and one task version and scaffold within each setting and task.
+We fit and score separately by model. These are 2,512 archived runs.
+The analysis does not invoke the agents or use task text. Completion
+here means the archive's binary success grade. Some tasks threshold
+a continuous score \cite{hcast}. Task versions differ across settings
+on four test tasks, none in the timed subset. Human versions are
+unreported, so the duration join relies on task identity.
+
+We order 69 families by the SHA-256 digest of their names. The first 34
+supply 66 tasks for fitting and the other 35 supply 91 for testing.
+A depth-two tree uses training tertiles of token count, elapsed seconds
+and tokens per second. A leaf needs at least twelve distinct first
+attempts. No feature of the second attempt is available. We committed
+the choices on all 1,456 possible first attempts before grading or
+joining human time weights \cite{restartplan}.
+
+For a task with four runs, average over all twelve ordered pairs.
+Let $k$ be the number of correct runs, $r$ the number the tree would
+discard as first attempts, and $a$ the number in both sets. A discarded
+failure wins on $k$ of three possible replacements. A discarded success
+loses on $4-k$. The gain over keeping the first answer is exactly
+\begin{equation}
+  G=\frac{(r-a)k-a(4-k)}{12}=\frac{rk-4a}{12}.
+  \label{eq:restart}
+\end{equation}
+Always replacing, or replacing randomly at the tree's overall frequency,
+has zero expected gain by symmetry. The randomized rule matches expected
+calls. Under independent within-task permutations of outcomes,
+$a\sim\operatorname{Hypergeom}(4,k,r)$. We convolve the integer
+numerators for a two-sided test on the absolute gain. The test assumes
+exchangeability, which temporal or infrastructure effects could violate.
+We also resample whole families 5,000 times with seed 1701.
+
+\input{retrytable}
+
+Only GPT-4o gained more than a fifth of a task in expectation
+(Table~\ref{tab:restart}). It gained four successes and lost 2.5,
+using 51.75 extra attempts. Its conditional $p=0.029$ does not survive
+a Bonferroni correction for four comparisons. Expected tokens were
+64.55 million, versus 56.37 million for matched random replacement
+and 35.93 million for keeping the original. The archive reports zeros
+for generation cost in these settings. We cannot recover the price.
+
+On 59 held-out tasks with a measured human baseline, we weight each
+residual failure probability by the published duration of a successful
+implementation \cite{horizon}. The corresponding times sum to
+4,400 minutes before automation. Across all four settings, the family
+intervals for the reduction as a fraction of this total include zero.
+The largest point reduction, 121 minutes for Claude, comes from a
+policy that improves expected completion on only one task and worsens
+it on one. Recomputing times from the positive durations of successful
+human runs covers every timed test task and changes each reduction
+by less than 0.03 percentage points. The durations concern separate human
+work. They do not measure supervision or editing of an agent's answer.
+
+Of 867 passing test attempts, 128 scored below one on the continuous
+scale, as did 19 of the 216 successful human attempts with positive
+durations on timed test tasks. With all decision rules and time weights
+fixed, requiring a score of one reduces the apparent workload savings
+for Claude and Gemini to zero. A cutoff of 0.99 preserves both of
+their original reductions. The stricter cutoff is extreme. Eleven of
+the 59 timed tasks had no score of one in any archived human or agent
+attempt. The baseline times cannot estimate the cost of reaching that
+cutoff.
+
+Timestamps are a fragile signal. In the o1 setting 203 of 364 test runs
+span more than a day. A post hoc refit using tokens alone, excluding both
+time and throughput, changes the GPT-4o gain to $-0.64$ points and the
+o1 gain to $+1.65$. Neither a small gain in completed work nor its
+location across models was stable to this choice of measurements.

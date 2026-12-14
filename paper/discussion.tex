@@ -1,0 +1,80 @@
+\section{Costs, protection and limitations}
+\label{sec:costs}
+\input{costtable}
+Under the original Qwen interface the entire physical response table
+took 116 calls, 7,052 input and 362 output tokens, and 3,956 seconds
+summed over calls. We reused this table for exact prompts across arms
+and audit passes. The \emph{logical} charge for prior experience is
+98,987 tokens per arm. The maximum additional allocation is 24,746
+tokens, calculated per request from both possible prompts and the more
+expensive final route. Of this, the targeted policy consumed 24,247
+and the random policy 19,226. Replaying all 19 arms did not incur
+19 independent sets of physical inference charges.
+
+As a separate reproducibility check we rebuilt the local worker and
+generated all 232 letter and word responses again in a clean checkout,
+pausing each collection after two calls before resuming. Every prompt,
+response and token count matched. The additional 20,020 input and 596
+output tokens took 6,418 seconds in summed request time. Repeating a
+greedy computation on one machine does not supply new tasks or an
+estimate of sampling variation.
+
+Table~\ref{tab:cost} records work against the common limits. The
+component selector evaluated all $24\times16$ validation decisions.
+Each procedure panel also precomputed 384 validation cells. SkillOpt
+read all 384 in a single-stage run and scanned 1,152 training cells.
+Single-stage GEPA read only 64 validation cells for the compact planner
+and 16 for strict Qwen (80 and 32 with composition). Its repeated
+training reads raised total lookups above 13,000. Cascades read
+208--272 validation cells. Offline lookup counts differ even
+when the budget in scored agent artifacts is identical. We do not
+equate model routes, tokens, CPU seconds or dollar costs. The study scripts
+used no paid inference endpoint. Time spent compiling,
+preparing data, failed starts and analysis is excluded from the reported
+inference durations. Original provider spending without reported receipts
+is unknown.
+
+\paragraph{Execution boundary.}
+A candidate is a set of reviewed identifiers. The owner retains the
+executor, grants, checker, outer learning rule and credential handling.
+The public interface cannot introduce a command, change the scoring
+threshold or increase the query cap. A direct Codex handoff solved a
+separate date-filtering and delimiter task with a range of 4.50.
+The local GGUF worker recovered a mean of 4.00 after a reader change.
+These are integration checks. A live Codex command-line transport to a
+local provider timed out in the execution environment. Its event parsing
+was tested on fixtures. Initial accelerator initialization also failed,
+so local inference used an explicit CPU path. Checksums detect drift.
+They cannot authenticate a malicious host, guarantee a service's model
+version or confer trust on a user-supplied callback.
+
+\paragraph{Scope.}
+The intervention menu, diagnostics and synthetic faults reflect design
+choices. The model chooses a statistic while conventional code constructs
+the report. Precision of these finite repairs does not imply free-form
+agent improvement. Reusing prompts removes sampling variance, while a
+single generation per unique request cannot quantify that variance.
+A small transfer gate can miss systematic losses on new combinations.
+The software, restart, mathematics and routing analyses exercise different
+parts of the system under different conditions. We do not pool them.
+
+\section{Conclusion}
+A learned policy can prefer exactly the changes that a task requires
+and still leave more tasks unfinished. The effect of changing questions
+depended on how the answers were used. On the compact planner, a simple
+empirical decoder solved 63 jobs on learned questions, close to the
+learned decoder's 65. The useful
+operational tests were to compare decision rules on the same observed
+transcript, score unnecessary changes separately, and keep failures on
+unfamiliar combinations visible after a local success. The available
+evidence does not justify routine deployment of learned targeting over
+a strong fixed or randomized policy.
+
+\paragraph{Reproduction.}
+The accompanying archive \cite{artifacts} contains executable comparisons,
+the public reporting inputs, report decisions and grades, pinned upstream
+replay instructions and a source bundle for this article. The default
+replay needs Python 3.11 or newer, with no model download. Native
+optimization and new inference are separate optional procedures. External
+benchmark text, third-party code trees and model weights remain with
+their respective providers.

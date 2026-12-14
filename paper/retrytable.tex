@@ -1,0 +1,22 @@
+% Generated from sealed evidence by paper/tables.py.
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Replacing an answer on unfamiliar task families. The first
+two counts are expected binary passes out of 91. Extra counts additional
+attempts by the tree. The change in completion is in percentage points,
+with a 95\% family interval. The last columns give minutes left under
+a fresh human implementation scenario on the 59 timed tasks.}
+\label{tab:restart}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrcrr@{}}
+\toprule
+& \multicolumn{2}{c}{Completed} & & & \multicolumn{2}{c}{Minutes left}\\
+\cmidrule(lr){2-3}\cmidrule(l){6-7}
+Setting & Keep & Tree & Extra & Change and interval & Keep & Tree\\
+\midrule
+Claude Opus 4.5 & 72.00 & 72.08 & 59.75 & $+0.09\;[-0.50,0.86]$ & 1371.0 & 1250.0 \\
+Gemini 3 Pro & 69.75 & 69.67 & 46.00 & $-0.09\;[-0.89,0.45]$ & 1926.9 & 1885.6 \\
+GPT-4o & 23.50 & 25.00 & 51.75 & $+1.65\;[0.37,3.16]$ & 3984.7 & 3968.1 \\
+o1 & 51.50 & 51.67 & 42.75 & $+0.18\;[-1.11,1.67]$ & 3096.4 & 3042.9 \\
+\bottomrule
+\end{tabular*}
+\end{table}

@@ -167,3 +167,28 @@ both validation and test. Durations sum all worker calls, including
 overlapping calls in separate streams. They exclude preparation, model
 loading and scoring. Only the aggregate and checksums may be exported.
 Different CPU kernels and model builds may change the generated answers.
+
+## Recorded outcome
+
+The [sealed journal digest](../../../evidence/upstream/skillopt/closure.json)
+covers all 284 calls. Both conditions solved the same three validation
+problems out of 17. The strict gate kept the baseline, which solved 15 of
+125 test problems. The checkpoint solved 23, with 15 gains and seven
+losses. The paired 95% interval for the 6.4 percentage point difference
+runs from −0.8 to 13.6. The exact two-sided McNemar p-value is 0.134.
+
+The checkpoint reduced invalid answers from 54 to eight, but chose C
+86 times. In a post hoc breakdown, seven of the 46 newly valid answers
+were correct. The 71 questions with two valid answers showed eight gains
+and seven losses. Randomly pairing checkpoint predictions with the keys gives an
+expected 30.26 correct answers. The observed 23 falls below the central
+95% range of 24–37. These data give little support for a reasoning gain.
+The [public aggregates](../../../evidence/upstream/skillopt/) allow an
+offline check of the scores, label frequencies and completed-call costs.
+
+For the offline check, run the following from the repository root.
+
+~~~sh
+python3 -BS -m experiments.upstream.skillopt.audit
+python3 -BS -m experiments.upstream.skillopt.stats
+~~~

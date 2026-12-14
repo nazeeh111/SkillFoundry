@@ -1,0 +1,22 @@
+% Generated from sealed evidence by paper/tables.py.
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Choice of a second attempt on 58 Bleve and 66 Jinja issues.
+The decision tree trains on the other project within a model.
+Each retry replaces the native answer. The last rule was added after
+inspecting the records. Both model families see the same issues.}
+\label{tab:code}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Single attempt} & \multicolumn{2}{c}{Learned} &
+ \multicolumn{2}{c}{Retry empty} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Model & Project & Native & Skill & Pass & Retries & Pass & Retries\\
+\midrule
+Haiku & Bleve & 46 & 58 & 58 & 27 & 58 & 12 \\
+ & Jinja & 62 & 65 & 66 & 17 & 66 & 4 \\
+Sonnet & Bleve & 55 & 58 & 55 & 0 & 58 & 3 \\
+ & Jinja & 66 & 66 & 66 & 23 & 66 & 0 \\
+\bottomrule
+\end{tabular*}
+\end{table}

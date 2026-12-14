@@ -1,0 +1,31 @@
+
+\paragraph{Sensitivity to task generation.}
+We varied the compact generator seed over the integers 0--31, including
+the original seed 17 as a replay check. Each run reselected a strategy
+from the earlier blocks before committing the dated decisions. Thirty
+of 32 policies were eligible after the component checks. We retain all
+32. The primary run's completion deficit was larger than the average
+deficit (Table~\ref{tab:seeds}). More minimum repairs were found in 31
+of 32 runs, but fewer hard jobs were solved in 30. Fresh search averaged
+48.53 minimum repairs, slightly exceeding the learned policy's 47.22.
+The contrast depends on the control. The same calendar underlies every
+run, so these results assess the generator's sensitivity without adding
+independent weather histories.
+
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Mean counts over 32 compact task generations. The comparator
+is the exact expectation for a uniform diagnostic pair on each job.
+The range gives the smallest and largest paired count differences.
+The last three columns count runs by the sign of that difference.}
+\label{tab:seeds}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Outcome & Learned & Uniform & Mean gap & Range & $+$ & $0$ & $-$\\
+\midrule
+Exact, of 110 & 73.63 & 75.05 & $-1.43$ & $[-11.2,8.8]$ & 7 & 1 & 24\\
+Minimum repairs & 47.22 & 42.53 & $+4.68$ & $[-0.8,16.3]$ & 31 & 0 & 1\\
+Hard, of 48 & 20.88 & 25.51 & $-4.64$ & $[-12.0,1.6]$ & 2 & 0 & 30\\
+\bottomrule
+\end{tabular*}
+\end{table}

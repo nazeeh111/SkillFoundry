@@ -1,0 +1,100 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.03in,right=1.03in,top=0.95in,bottom=0.96in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,color}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Selecting Minimal Repairs for Frozen Agents},pdfauthor={}}
+% Use only packages available in the standard TeX Live article setup.
+\setlength{\abovecaptionskip}{5.5pt}
+\setlength{\belowcaptionskip}{5.5pt}
+\makeatletter
+\long\def\@makecaption#1#2{%
+  \vskip\abovecaptionskip
+  {\small\raggedright\noindent\textbf{#1.} #2\par}%
+  \vskip\belowcaptionskip}
+\makeatother
+\newtheorem{proposition}{Proposition}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\Menu}{\mathcal{A}}
+\newcommand{\Best}{\mathcal{M}}
+\newcommand{\harness}{Harness$^{2}$}
+\newcommand{\arxivref}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\pp}{\mathrm{pp}}
+\newcommand{\tighttab}{\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.10}}
+\setlength{\emergencystretch}{1.3em}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{1.2pt}
+\renewcommand{\topfraction}{0.86}
+\renewcommand{\bottomfraction}{0.78}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.77}
+\raggedbottom
+\title{Selecting Minimal Repairs for Frozen Agents}
+\author{}
+\date{}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Selecting Minimal Repairs for Frozen Agents\par}
+\end{center}
+\begin{abstract}
+A failed agent may need a different tool, a missing fact, or two changes
+that only work together. We study whether previous repairs can teach a
+frozen agent which two diagnostics to run before choosing a change. After
+committing the final answers, we execute all 16 allowed configurations to
+identify every smallest successful repair. On 110 chronological reporting
+tasks, a learned schedule with a compact planner solved 65, compared with
+72 using random diagnostics and the same decision rule. Yet it found
+54 minimum repairs among 99 original failures, versus 40 at random.
+On new combinations of input changes it solved only 16 of 48 cases.
+Across 32 task generations, targeting found more minimum repairs than
+the uniform expectation in 31 runs, but solved fewer hard jobs in 30.
+A small language model gave 21 successes under either schedule
+with a strict response format. On the compact planner, replacing a rule
+that applied every positive sign with a learned decoder added 33 successes
+on learned questions and none on default questions. A separate
+analysis of 500 archived software tasks also found no reliable advantage
+over the best fixed alternative. We give an exact finite-sample ceiling
+on diagnosis, exhibit indistinguishable failures, and report the cases
+in which independent checks block reuse. The evidence supports measuring
+repair size, successful completion and transfer separately.
+\end{abstract}
+
+\section{Introduction}
+An agent receives two exports and a request for a weekly sum. Its report
+has no rows. Reading both pages still produces no rows. Resolving the
+unfamiliar column name yields a plausible subtotal. Only doing both gives
+the full answer, 25.50. The next request uses four different dates and
+asks for a maximum. The same two changes recover 20.50. This working
+example is a useful test of an implementation. It is weak evidence for
+the policy that selected the changes.
+
+The difficulty is attribution. A system can recover more work by invoking
+a capable alternative on every task. It can also improve because it has
+access to past failures, more attempts, or a revealing diagnostic. To
+isolate the decision itself we vary the rule for choosing questions and
+the rule for interpreting their answers independently. We charge for
+the same past trials and close access to current scores until the outputs
+have been fixed. We retain adverse outcomes, including failed validators
+and failures that no available edit can repair.
+
+Prior work learns external procedures from feedback
+\cite{skillopt,evoskill}, optimizes pipelines and prompts \cite{dspy,gepa},
+and revises the execution harness on unfamiliar work \cite{h2}.
+Jin et al.\ identify heterogeneity in which interventions repair an
+agent \cite{failure}. CausalFlow investigates counterfactual repairs of
+a failed trace \cite{causal}. Our question is prospective. Given a fixed
+menu, a small observation budget and no score for this task, can a policy
+choose a \emph{smallest} successful intervention? We can answer it exactly
+for each audited task, even when an intervention that achieves the highest
+aggregate score supplies a poor diagnosis.
+
+\input{method}
+\input{design}
+\input{findings}
+\input{mechanisms}
+\input{transfer}
+\input{retry}
+\input{replications}
+\input{discussion}
+\input{references}
+\end{document}

@@ -90,6 +90,7 @@ class PublicSummaryTests(unittest.TestCase):
         grades = stats.paired([(1, 1), (0, 1), (1, 0), (0, 0)])
         detail = {
             "test_tasks": 4,
+            "validity_changes": {"recovered": 1, "regressed": 1},
             "key_position_counts": {"A": 2, "B": 1, "D": 1},
             "transitions": {
                 "same_valid": 1,
@@ -112,6 +113,11 @@ class PublicSummaryTests(unittest.TestCase):
             for arm in ("no_skill", "checkpoint")
         }
         audit.verify_position(detail, grades, checks)
+        for wrong in (0, 2):
+            detail["validity_changes"]["recovered"] = wrong
+            with self.assertRaisesRegex(ValueError, "correctness"):
+                audit.verify_position(detail, grades, checks)
+        detail["validity_changes"]["recovered"] = 1
         detail["by_condition"]["no_skill"]["at_least_observed"] = 0
         with self.assertRaisesRegex(ValueError, "diagnostic"):
             audit.verify_position(detail, grades, checks)

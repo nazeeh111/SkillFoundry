@@ -7,6 +7,13 @@ paths below are in ignored directories.
 
 ## No network or model required
 
+For one command that checks a demonstration and regrades all four archived
+report studies, run `python3 -B tools/verify.py --quick`. The complete
+[offline verification](releasing.md#runtime-checks) also reconstructs all
+the report studies and checks controls, packages and upgrades.
+
+The individual commands let you choose which study to replay.
+
 ```sh
 python3 -B -m unittest discover -s tests -v
 python3 -B -m unittest experiments.test_replay -v
@@ -74,7 +81,8 @@ Build the [GGUF worker](executors.md#direct-gguf-inference) and set
 `WEIGHTS` to the matching local model file. The recorded execution used a
 single CPU thread. The worker rejects a different weight digest. See the
 [worker sources and build records](../experiments/runtime/README.md)
-for the cold and cached inference protocols.
+for the cold and cached inference protocols and the [independent build](../experiments/runtime/README.md#independent-build-and-inference)
+that reproduced all 232 replies.
 
 ```sh
 mkdir -p work/new
@@ -330,3 +338,36 @@ The second checks the [effect of four flagged archive gaps](software-sensitivity
 Missing success IDs count as unresolved in the original 500-issue roster.
 The sensitivity analysis refits after omission. Use the same software
 metadata cache without `--fetch` to run it offline.
+
+## Choosing when to apply a coding skill
+
+The [cross-project analysis](../experiments/upstream/gepa/transfer.md)
+matches archived Claude Code runs, recovers AIME selection and checks
+two conflicting ARC-AGI records from the separate optimize_anything
+release. The commands need Git and Python, with network access only for
+the initial fetch. No third-party code runs in this check.
+
+## Replaying an earlier development snapshot
+
+The original experiments used Python 3.13. Replaying the strict Qwen
+selector on Python 3.11 exposed a last-bit difference in the three
+probabilities of one window diagnostic. The counts were 0.05, 8.05
+and 0.05. Python [changed floating-point summation in 3.12](https://docs.python.org/3/library/functions.html#sum).
+The implementation uses [`math.fsum`](https://docs.python.org/3/library/math.html#math.fsum)
+for normalization and other real-valued selector totals. Verification
+continues to require exact equality.
+
+This correction changes the code digest. Preserve any pre-release
+journal and use its original checkout if an older result needs inspection.
+For version 0.1.0 use a fresh library directory and a fresh replay path.
+Never edit an old binding or copy its revocation record onto another
+implementation. [The earlier snapshot](https://github.com/nazeeh111/SkillFoundry/tree/698fc8b45fc17b96b78041b2369ffae012c3016b/evidence)
+retains the prior execution records.
+
+We reran all four conditions with the pinned optimizers and refit all 32
+calendar variants in separate journals. The decision records, optimizer
+searches, trial outcomes, gates, logical costs, estimates and intervals
+matched the earlier snapshot exactly. Differences were confined to
+implementation fingerprints, provenance fields in the packages and hashes
+that include those fields. We checked both Python 3.11 and 3.14 against
+the original fitted selectors and regraded the original reports.

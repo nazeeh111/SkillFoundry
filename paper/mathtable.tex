@@ -1,0 +1,18 @@
+% Generated from sealed evidence by paper/tables.py.
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Local checkpoint transfer with 17 validation and 125 test
+problems. Common restricts the test score to 124 shared problems.
+Invalid counts unrecognized labels. Strict requires a correct final
+answer tag. The last three columns cover all 142 completed calls in
+each row, including cached input tokens and summed worker hours.}
+\label{tab:checkpoint}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Condition & Val & Test & Common & Invalid & Strict & Input & Output & Hours\\
+\midrule
+No skill & 3 & 15 & 15 & 54 & 15 & 116,715 & 1,534 & 27.6 \\
+Checkpoint & 3 & 23 & 23 & 8 & 23 & 210,151 & 1,084 & 32.4 \\
+\bottomrule
+\end{tabular*}
+\end{table}

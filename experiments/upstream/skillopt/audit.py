@@ -36,6 +36,18 @@ def verify_position(detail, grades, checks):
         or grades["recovered"] + grades["regressed"] > n - both - transitions.get("same_valid", 0)
     ):
         raise ValueError("inconsistent transitions")
+    changes = detail["validity_changes"]
+    changed_valid = transitions.get("changed_valid", 0)
+    remaining = 0
+    for outcome, transition in (("recovered", "became_valid"), ("regressed", "became_invalid")):
+        count = changes[outcome]
+        if type(count) is not int or not 0 <= count <= min(
+            grades[outcome], transitions.get(transition, 0)
+        ):
+            raise ValueError("invalid correctness count on validity changes")
+        remaining += grades[outcome] - count
+    if remaining > changed_valid:
+        raise ValueError("too many correctness changes among valid predictions")
     for arm, direction, missing in zip(
         replay.ARMS, ("old_correct", "new_correct"), ("became_valid", "became_invalid"), strict=True
     ):

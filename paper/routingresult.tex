@@ -1,0 +1,19 @@
+There were 99 distinct prompts. The base, generic, domain and composed
+prompts solved 43, 51, 38 and 53 cases, respectively. Two base answers
+were invalid. A vote of the first three solved 41. Against the base,
+composition gained 12 cases and lost two. Across 10,000 paired resamples
+of the 24 practice areas (seed 14224), the difference was $+10$ points
+$[3.70,15.74]$. Against the generic proposal the difference was only
+$+2$ points $[0.00,5.61]$. These stages differ in cost. The 400 calls
+used 29,518 input and 807 output tokens and took 15,872 seconds summed
+across requests. The three editor stages per task were scripted.
+
+All 12 gains and both losses against the base occurred among the
+57 titles starting with a valid label. On these titles the first word
+was correct in 49 cases, the base in 15 and the composition in 25. On
+the remaining 43, the base and composition solved the same 28 cases.
+A post hoc rule taking the first word when valid and otherwise the
+base answer solved 77 of 100. It uses the same title information and
+would require only 43 model calls. A positive composition effect here
+can coexist with a much stronger lexical rule. It gives no estimate of
+improvement on the underlying professional assignments.

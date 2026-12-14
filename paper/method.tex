@@ -1,0 +1,118 @@
+\section{A finite problem of intervention selection}
+\label{sec:problem}
+Let $x_i$ be a public task and $f_\theta(x_i,a)$ the artifact produced by
+a fixed agent under a set of changes $a$. The owner defines a finite set
+of components $B$ and a menu $\Menu\subseteq 2^B$ that includes
+$\varnothing$. Only approved configurations are executable. A separate
+grader assigns $Y_i(a)\in\{0,1\}$ to the entire artifact. Define
+\begin{equation}
+ W_i=\{a\in\Menu:Y_i(a)=1\},\quad
+ \Best_i=\arg\min_{a\in W_i}|a|,\quad
+ F_i=1-Y_i(\varnothing).
+ \label{eq:min}
+\end{equation}
+We set $\Best_i=\varnothing$ when no configuration works. A successful
+unchanged agent has $\Best_i=\{\varnothing\}$. We retain all tied minima.
+A pair demonstrates complementarity on a failed task if it succeeds
+and both individually admissible members fail. If a prerequisite prevents
+a singleton trial, the evidence cannot establish that interaction.
+
+A policy observes a coarse initial signal $s_i$ and requests at most $d$
+distinct diagnostics. Question $b$ returns an observable signed contrast
+$z_{ib}\in\{-1,0,1\}$. A positive sign denotes a change in a specified
+direction, which may be unhelpful. The policy then commits one action
+$a_i$ and its artifact. There is no current correctness bit, including
+for the original attempt. We condition on original failure only at
+analysis time. On a block $I$ with at least one such failure, our
+completion, recovery and minimum-repair rates are
+\begin{align}
+ C&=\frac{\sum_{i\in I}Y_i(a_i)}{|I|},&
+ R&=\frac{\sum_{i\in I}F_iY_i(a_i)}{\sum_{i\in I} F_i},&
+ M&=\frac{\sum_{i\in I}F_i\ind\{a_i\in\Best_i\}}{\sum_{i\in I} F_i}.
+ \label{eq:outcomes}
+\end{align}
+An unnecessary extra edit can preserve $R$ while lowering $M$. The
+completion rate also accounts for breaking previously correct work.
+Cardinality is meaningful within this menu. It does not measure the
+engineering cost of developing a component.
+
+\subsection{A diagnostic ceiling}
+Value-of-information methods choose tests to distinguish hypotheses
+\cite{active}. Here a task can have several valid decisions and two
+tasks need no separating test if one decision solves both. This permits
+a direct calculation of the best achievable score on a finite collection
+with known outcomes. Group indices by identical initial observations.
+For a group $S$, unused questions $Q$ and $d$ further observations, set
+$S_{bz}=\{i\in S:z_{ib}=z\}$ and write
+\begin{align}
+ L(S)&=\max_{a\in\Menu}\sum_{i\in S}Y_i(a),\qquad V_0(S,Q)=L(S),\\
+ V_d(S,Q)&=\max\left\{L(S),\
+ \max_{b\in Q}\sum_{z:S_{bz}\ne\varnothing}
+ V_{d-1}(S_{bz},Q\setminus\{b\})\right\}.
+ \label{eq:ceiling}
+\end{align}
+An empty set of questions permits only the first term.
+\begin{proposition}
+Summing $V_d$ over initial groups gives the maximum number of correct
+reports attainable by an adaptive policy using that observation interface
+on these tasks. Randomization cannot improve this upper bound in expectation.
+\end{proposition}
+\begin{proof}
+With no further observation a policy must take one action for the entire
+group, giving $L(S)$. Any other policy starts with some $b$ and separates
+the group into exactly the indicated children. By induction its best
+continuations attain the sum in (\ref{eq:ceiling}), independently for
+each child. Choosing the better of stopping and every such split gives
+the recursion. A mixture averages deterministic scores.
+\end{proof}
+This is a hindsight optimum. It uses test outcomes and cannot estimate
+out-of-sample performance. Replacing $Y_i(a)$ with
+$F_i\ind\{a\in\Best_i\}$ gives the corresponding objective for minimum repairs.
+
+\subsection{Learning which test to perform}
+Our reporting policy estimates the probability that each component is
+required. Let $T$ be training tasks with at least one successful action.
+For component $b$, a task contributes the fraction of its minimum actions
+that contain $b$. Write $c(s_i)$ for the symptom part of the initial
+signal. With smoothing $\alpha>0$ and $T_u=\{i\in T:c(s_i)=u\}$,
+\begin{equation}
+ w_{ib}=\frac{\sum_{a\in\Best_i}\ind\{b\in a\}}{|\Best_i|},\qquad
+ p_b(u)=\frac{\alpha+\sum_{i\in T_u} w_{ib}}{2\alpha+|T_u|}.
+ \label{eq:prior}
+\end{equation}
+The policy uses the symptom alone and backs off to all $T$ for a new
+symptom. To estimate the reliability of a sign it pools symptoms. Let
+$w_{ib1}=w_{ib}$ and $w_{ib0}=1-w_{ib}$. Each response updates only $p_b$.
+\begin{align}
+ \ell_{bh}(z)&=\frac{\alpha+\sum_{i\in T} w_{ibh}\ind\{z_{ib}=z\}}
+                         {3\alpha+\sum_{i\in T}w_{ibh}},\\
+ q_b(z)&=p_b\ell_{b1}(z)+(1-p_b)\ell_{b0}(z),\qquad
+ p'_b=\frac{p_b\ell_{b1}(z)}{q_b(z)}.
+ \label{eq:update}
+\end{align}
+The components need not be statistically independent. We deliberately
+use a factorized approximation to allow combinations rarely or never
+observed as minimum repairs. With $\lambda\in[0,1]$ the decision score is
+\begin{equation}
+ U(a;p)=(1-0.06|a|)\!
+  \prod_{b\notin a}(1-p_b)
+  \left(1-\lambda+\lambda\prod_{b\in a}p_b\right).
+ \label{eq:decision}
+\end{equation}
+At $\lambda=0$ this rewards coverage of likely requirements. At
+$\lambda=1$ it rewards an exact match under the approximation. The score
+does not model adverse interactions between unnecessary changes.
+Ties favor fewer edits and then the earlier binary mask.
+
+At each step the policy maximizes either $p_b(1-p_b)$ or
+$\sum_z q_b(z)\max_a U(a;p^{b,z})$ over unused tests, where $p^{b,z}$
+denotes the updated vector. The second rule optimizes one step ahead.
+Question ties follow the component order in Table~\ref{tab:menu}.
+Under the first rule the second question is independent of the first
+answer because the queried component is removed. We compare all 24
+combinations of these two rules, $\alpha\in\{0.05,0.25,1,4\}$ and
+$\lambda\in\{0,0.5,1\}$. Validation maximizes the sum of
+$Y_i(a_i)(1-0.06|a_i|)$, taking the first tie in this order of
+smoothing, mixing and then acquisition (value before variance).
+This fixed outer loop learns a strategy from experience. The agent cannot
+modify the criterion, number of trials or permissions.

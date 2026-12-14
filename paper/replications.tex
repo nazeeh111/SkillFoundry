@@ -1,0 +1,201 @@
+\section{What reproduces from prior optimizers?}
+\label{sec:reproduce}
+We separate recomputation of published quantities, execution of upstream
+code on recorded responses, and new local inference. They answer
+different questions. We did not have the hosted model and judging
+resources for a new end-to-end run of every published benchmark.
+All three methods also appear in the controlled procedure comparison in
+Table~\ref{tab:all}. Its uniform action language restricts what each
+optimizer can propose.
+
+\subsection{SkillOpt}
+Re-averaging the rounded GPT-5.5 cells in Table~1 of
+Yang et al.\ \cite{skillopt} gives gains of 23.5 points across six
+direct benchmarks, 24.8 over five Codex tasks and 19.1 over five Claude
+Code tasks. There is no paired uncertainty estimate available from these
+means alone.
+
+The six Table~6 training totals sum to 526.7 million tokens. Dividing
+each by its direct gain over no skill from Table~1 reproduces only one
+of the six costs per point. We allowed each input and reported ratio
+to vary by half a last digit. For OfficeQA, the text associates 20.8
+million tokens with a gain of 39.0 points and a cost of 1.1 million per
+point. The quotient is 0.533 million. We cannot identify the original
+cost denominators from the published entries.
+
+Our adaptation runs the released scheduler, text editor, scoring function
+and validation gate. The proposer ranks a candidate by training utility
+plus half its improvement on misses, less one quarter of its largest
+overlap with a rejected improvement. Overlap sums the componentwise
+minimum of positive reward differences across jobs. The editor applies
+one replacement at a time. Ties fail the validation gate. On the compact
+conditional panel no candidate displaced the seed, even though twenty-three
+replacements were evaluated. With positive-sign composition a validation
+improvement selected procedure 19 but yielded only 55 dated successes.
+
+\paragraph{Checkpoint transfer.}
+We also transfer the published GPT-5.5 skill to the local Qwen model on
+LiveMathematicianBench \cite{livemath}. This is a new short-answer
+experiment with the released checkpoint held fixed. We matched all 177
+unique paper identifiers to the supplied split lists. Regenerating the
+stated ratio produced 35 training, 18 validation and 124 test records.
+The released lists give 35, 17 and 125. We use the lists as primary
+and also report the common 124 test problems.
+If every problem contributes one binary grade, the published direct
+baseline of 37.6\% fits 47 of 125 but no integer count over 124. The
+66.9\% result fits 83 of 124 but no integer count over 125. This
+conditional arithmetic cannot identify the original runs or averaging
+rule.
+
+The upstream editor rebuilt the skill and rejected an attempt to delete
+the protected block. We exercised all five labels of each shuffled
+choice set against the scorer. The two conditions differed only in the
+presence of the checkpoint in the rollout template. We use seed 42 for
+choice order, one CPU thread per stream, an 8,192-token context and
+up to 16 generated tokens. The worker caches only the common system
+prefix. After 88 committed calls we repartitioned the unfinished work
+from two to four streams per condition. The per-request time limit
+increased from 90 to 180 minutes without changing the token budget.
+Two further restarts after 143 and 149 saved calls kept the same partitions.
+The cost totals exclude partial requests. Scoring requires all 284
+calls. The validation gate selects the skill only for a strict
+improvement. We report both test arms regardless of this decision.
+For paired differences, we convolve
+the empirical distribution on $\{-1,0,1\}$ over the original sample
+size and use its exact bootstrap percentiles.
+\input{mathresult}
+
+\subsection{Recursive harness changes}
+Recomputing the one-step contrasts from the published cells of
+Xu et al.\ \cite{h2} gives 11.5 points on WorkBuddy, 4.5 on JobBench
+and 11.8 on LAB. In the released demonstration the two base tasks both
+failed. Each of the sequential and aggregate modes solved both at
+depth two, using 28 unique executions and 32 scripted calls in total.
+Resuming generated no additional calls. This checks scheduling and
+persistence without a learned editor.
+
+A split audit revealed a reproducibility obstacle. The released
+discovery pattern found 92 of 100 cited LAB test identifiers and 23 of
+24 development identifiers. The default selector rejected the incomplete
+catalog. Recursive discovery recovered all 124. The eight missing test
+scenarios account for 789 of 6,310 criteria. This observation concerns
+the released paths and code. It cannot determine which cases contributed
+to the original paper. As a separate check of the reported representation
+failure, we built a paired document test with identical words and different
+revision encodings. Both Pandoc 3.14 with the released reader's
+accepted-change setting and a second local reader omitted the old
+word. Both terms survived an inline representation. This checks
+visibility of text, independent of professional work quality.
+
+For our bounded comparison we use two one-component proposals, compose
+positive signs and fall back to a preselected action if both are
+nonpositive. The implementation matched the upstream one-step scheduler
+with a scripted editor for all nine pairs of signed responses. Additional
+enumeration covered 2,880 combinations of order, signs and fallback.
+This equivalence is limited to the specified editor.
+
+\paragraph{Identifier routing.}
+We used the released parallel scheduler to classify the requested work
+type for the 100 LAB test identifiers with the same frozen Qwen weights.
+Only a practice area and title fragment entered the model. The recorded
+work types were withheld until all selections were complete. A one-step run comprised the base, generic proposal, domain
+proposal and composed answer. This subtask cannot measure the quality
+of legal work. In particular the opening verb can reveal the category.
+\input{routingresult}
+
+\subsection{DSPy and GEPA}
+For the GPT-4.1 Mini AIME experiment in Agrawal et al.\ \cite{gepa},
+the published graph identifies the best of 28 procedures at 27 of 45
+validation hits, up from 21. The test loader repeats 30 questions five
+times. The saved percentages uniquely imply 74, 77 and 89 hits out of
+150 for the seed, MIPROv2 and GEPA. The 10- and 8-point improvements
+reproduce. The raw paired archive was unavailable. Those margins allow
+from 15 to 76 GEPA-only hits against the seed. Treating the 150 evaluations
+as independent questions would overstate the evidence.
+
+The six-benchmark aggregate did not reproduce. The six saved notebook
+cells average 64.44\%, compared with 65.22\% in Table~2. The
+LiveBench-Math cell is 59.43\% in the notebook and 64.13\% in the
+paper. Restricting to five columns common across methods gives yet
+another average, 65.46\%. We leave the discrepancy unresolved.
+In a separate worked example, removing a single validation task changed
+the selected candidate in eight of 60 trials. The example recorded 753
+evaluation rows against a nominal budget of 700, with thirteen of 22
+proposals rejected on a subsample.
+
+We then replayed native optimization using recorded calls, checking the
+ordered requests and the final prompt digest. The GEPA AIME fixture
+went from zero to one of ten validation hits using 32 metric calls for a
+nominal 30 and two reflections. The first proposal failed its minibatch
+check. A final-line integer scorer gives one and two hits. The DSPy
+compiler fixture \cite{dspy} went from zero to one of two hits using
+ten evaluations for a nominal five. It uses the same two tasks for
+training and validation. These are regression tests, with no fresh
+held-out accuracy estimate.
+
+In the matched comparison, GEPA samples parents and minibatches and
+admits strict improvements. A local mutation uses remaining training
+errors to rank unused procedures. A separate run through DSPy's compiler
+recovered every GEPA stage of the two primary comparisons, including
+selected indices, rejected steps and read counts. Treating the two
+entry points as independent successes would double count the same search.
+
+\subsection{When should a coding agent try again?}
+We examined a second release from Agrawal et al.\ \cite{optany}.
+Its two sets of repository instructions were trained with GPT-5-mini.
+The archived test vectors go from 19 to 85 and 38 to 59 passes out of
+100. Their rows lack identifiers. In separate Claude Code evaluations,
+we matched the instructions to the selected text and joined native and
+assisted grades by issue. Model labels come from directory names.
+The Bleve Haiku run contains 58 successes, one more than implied by
+the paper's 98.3\%. For Bleve Sonnet we recover the reported 47\%
+reduction in elapsed time. It falls to 34\% on the 55 problems both
+runs solved. The corresponding Haiku decreases are 24\% and 4\%.
+
+\input{codetable}
+
+We fixed the replay design after seeing published totals but before
+pairing outcomes. A depth-two tree with eight cases required per child
+sees training tertiles of first-run duration, patch length and changed
+line count. It maximizes successes and breaks ties toward keeping
+successful first runs. We froze held-project choices before computing
+their scores. The destination skills already target the destination
+repository. Only the decision rule crosses repositories.
+
+On Haiku the tree recovered all 16 initial failures in 44 retries
+(Table~\ref{tab:code}). Random subsets of the same sizes would average
+51.59 and 62.77 total passes on the two projects. On Sonnet the tree
+learned from a perfect Jinja baseline and skipped three useful retries
+on Bleve. Across all 496 archived executions every nonempty patch
+received a pass and every empty one failed. Simply retrying empty
+patches reached the attainable ceiling with 19 retries in total.
+The saved passing transcripts end at a 5,000-character limit. We could
+check the grade fields but could not independently regrade all tests.
+An unchanged second attempt is missing, so the effect of instructions
+cannot be separated from that of trying again.
+
+We then joined the families by issue to test retirement on these
+known cases. After switching from Haiku to Sonnet, the 66 unassisted
+answers satisfied all 132 workflow requests on Jinja, including those
+that originally called for instructions. On Bleve the native
+total rose from 46 to 55 with ten gains and one loss. Removing the
+instructions would lose three assisted successes, including one on
+that same issue. Applying the original Haiku tree to the new Bleve
+diagnostics preserved all 58 passes using 24 retries. Refitting on
+Sonnet lost three. A post hoc check found two 1,800-second
+timeouts among the Sonnet failures, including the one native loss.
+Excluding those pairs reduces the time saving to 35.4\% and still
+leaves a withdrawal loss. The Jinja result supports a fresh withdrawal test
+with the dependency absent. One archived attempt per condition cannot
+establish safe removal in production.
+
+Two further checks show why matching matters. The second release's
+AIME log contains 33 proposed prompts, 24 rejected, with validation
+improving from 21 to 26 of 45 after eight gains and three losses.
+The test totals of 14 and 18 out of 30 allow four to sixteen recoveries.
+For ARC-AGI, the test log reports 130 and 358 of 400 at USD~26.65 and
+USD~57.82. Among 399 readable pairs we find 230 gains and two losses.
+A truncated seed grade would have to be a pass to match the total.
+The accompanying JSON file covers 80 of the same IDs but disagrees on
+29 of 79 readable seed grades and 11 of 80 selected grades. We leave
+the missing grade unresolved.

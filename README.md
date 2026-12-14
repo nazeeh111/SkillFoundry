@@ -6,6 +6,8 @@ SkillFoundry learns which diagnostic questions to ask, picks a small interventio
 and tests whether it transfers to new work. The base model stays fixed. You
 can inspect the full experiment, including the changes that failed.
 
+[Release 0.1.0](https://github.com/nazeeh111/SkillFoundry/releases/tag/v0.1.0) · [Read the paper](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/agent-repair.pdf) · [LaTeX source](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/agent-repair-source.tar.gz) · [Offline viewer](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-viewer.html)
+
 [Bring your own agent](docs/panels.md) · [Python API](docs/api.md) · [Codex and GGUF](docs/executors.md) · [Reproduce the studies](docs/reproduction.md)
 
 ## Replay a failure in one command
@@ -29,6 +31,16 @@ Look for `"pass": true` and compare the [full receipt](evidence/compact/replay.j
 That example proves a particular repair. The complete study asks how often
 the selector makes the right choice.
 
+For a command you can use outside the checkout, download the
+[wheel](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-py3-none-any.whl)
+and [verify it](docs/releasing.md) before installing it in a fresh environment.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install --no-index --no-deps skillfoundry-0.1.0-py3-none-any.whl
+.venv/bin/skillfoundry replay
+```
+
 ## What transferred?
 
 On the compact planner, learned questions found **more minimum repairs but
@@ -49,9 +61,20 @@ strict Qwen3 0.6B both schedules solved 21 of 110 reports. A separate
 word-based prompt with examples raised those counts to 91 and 89.
 The evidence does not establish a general advantage in completion.
 
+[Retrieving every successful edit set](docs/history.md) also changes the
+comparison. Given the learned policy's exact questions and answers, a
+six-neighbor rule completed 66 compact reports with 27 minimum repairs.
+The learned rule completed 65 with 54 minimum repairs.
+
 [Paired intervals and costs](evidence/compact/accounting.json) · [Analysis notes](docs/analysis.md) · [Independent workload estimates](docs/software-plan.md)
 
 ## Inspect the evidence
+
+Download the [evidence archive](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-evidence.zip)
+for the raw report ledgers and a table of scores. The
+[policy archive](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-policies.zip)
+contains the admitted packages and their verification instructions.
+To build the viewer directly from a checkout, run
 
 ```sh
 python3 -m experiments.inspector --out work/trials.html
@@ -122,7 +145,9 @@ parser and diagnostic alone. None of these commands deletes anything.
 
 ### With Codex or a local language model
 
-The [Codex skill](integrations/codex/skillfoundry) exchanges bound,
+The [Codex skill](integrations/codex/skillfoundry)
+([download ZIP](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-codex.zip))
+exchanges bound,
 typed requests. The [local worker](docs/executors.md#direct-gguf-inference)
 runs pinned Qwen weights without a provider. A [live learned-policy example](docs/executors.md#use-a-learned-policy-with-live-qwen-requests)
 starts from an empty report and recovers **22.10**. The repository contains
@@ -134,15 +159,20 @@ The study records 19 procedures, including fixed rules, fresh search, history
 retrieval and bounded optimizer combinations. All held-out choices are
 sealed before grading. The matched experiments use a finite procedure menu.
 [Exhaustive validation checks](docs/validation.md) expose tied procedures
-that behave differently in use. Separate upstream checks document what could be recomputed, replayed or
-run locally, together with discrepancies and unavailable original runs.
+that behave differently in use. Separate upstream checks document what
+could be recomputed, replayed or run locally, together with discrepancies
+and unavailable original runs.
 
 - [SkillOpt](experiments/upstream/skillopt/README.md) covers validation-gated edits and checkpoint transfer.
 - [Harness²](experiments/upstream/harness2/README.md) covers scheduler behavior, task discovery and routing.
 - [DSPy and GEPA](experiments/upstream/gepa/README.md) cover recorded optimizations and published result tables.
+- [Coding-agent skills](experiments/upstream/gepa/transfer.md) compare 496 archived runs. A post-hoc rule that retried only empty patches needed fewer retries than the learned selector.
+- [Model replacement](docs/coding-upgrade.md) identifies one candidate for a withdrawal trial and three issues where removing the skill would break working solutions.
 - [Software routing](evidence/software/workload.json) uses 500 archived issues and independent human estimates of implementation difficulty. Actual human review time was not measured. The [coverage analysis](docs/software-sensitivity.md) tests four missing records.
 - [Retry decisions](docs/retry-results.md) use 2,512 archived attempts across four fixed model settings. The work left on 59 timed tasks uses independent human baselines. All four workload intervals include zero improvement.
 
+Run `python3 -B tools/verify.py --quick` to regrade the four sealed report
+studies. Omit `--quick` for the [complete offline checks](docs/releasing.md).
 Run `python3 -m unittest discover -s tests -v` for the library checks.
 See [reproduction](docs/reproduction.md) for offline regrading and native
 optimizer runs. Read the [trust boundary](SECURITY.md) before adapting

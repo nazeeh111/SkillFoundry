@@ -1,0 +1,40 @@
+% Generated from sealed evidence by paper/tables.py.
+\begin{table}[htbp]
+\centering\small\tighttab
+\caption{Use over all 130 evaluation jobs, including the independent set.
+Routes count logical planner calls. Tokens charge Qwen input and output
+even when cached. Reads count lookups in precomputed procedure panels.
+A dash denotes a different fitting procedure. The common earlier
+experience is additional.}
+\label{tab:cost}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Compact}&\multicolumn{3}{c}{Qwen, strict}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Procedure & Routes & Reads & Routes & Tokens & Reads\\
+\midrule
+Native & 130 & -- & 130 & 8261 & -- \\
+Fresh search & 279 & -- & 277 & 17534 & -- \\
+Phrase rule & 294 & -- & 292 & 18456 & -- \\
+History retrieval & 282 & -- & 290 & 18400 & -- \\
+\midrule
+SkillOpt & 270 & 1536 & 244 & 15497 & 1536 \\
+GEPA & 270 & 13450 & 244 & 15497 & 13402 \\
+SkillOpt $\to$ GEPA & 270 & 4018 & 244 & 15497 & 4018 \\
+GEPA $\to$ SkillOpt & 270 & 4018 & 244 & 15497 & 4018 \\
+SkillOpt + H & 260 & 1536 & 277 & 17534 & 1536 \\
+GEPA + H & 260 & 13466 & 277 & 17534 & 13418 \\
+SkillOpt $\to$ GEPA + H & 279 & 4082 & 277 & 17534 & 4018 \\
+GEPA $\to$ SkillOpt + H & 260 & 4034 & 277 & 17534 & 4034 \\
+\midrule
+Shuffled outcomes & 274 & -- & 390 & 24729 & -- \\
+No diagnostics & 239 & -- & 260 & 16500 & -- \\
+Fixed strategy & 281 & -- & 378 & 23948 & -- \\
+Default questions & 281 & -- & 295 & 18700 & -- \\
+Learned questions + H & 223 & -- & 322 & 20349 & -- \\
+\midrule
+Random questions & 285 & -- & 304 & 19226 & -- \\
+Learned policy & 283 & -- & 383 & 24247 & -- \\
+\bottomrule
+\end{tabular*}
+\end{table}

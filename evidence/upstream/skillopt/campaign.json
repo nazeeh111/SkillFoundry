@@ -1,0 +1,234 @@
+{
+  "all_earlier_receipts_unchanged": true,
+  "counted_calls": 284,
+  "preserved_before_restart": [
+    143,
+    149
+  ],
+  "records_sha256": "edbda91acf44141f599cd243c640791b43bbfe6564ecb09efb57bf788614a176",
+  "scope": "Completed model calls only. Excludes initialization and uncommitted partial calls at three interruptions.",
+  "stages": [
+    {
+      "calls": 88,
+      "completed": {
+        "checkpoint": [
+          {
+            "calls": 21,
+            "input_tokens": 30042,
+            "output_tokens": 156,
+            "seconds": 16652.558
+          },
+          {
+            "calls": 16,
+            "input_tokens": 24223,
+            "output_tokens": 121,
+            "seconds": 15427.845
+          }
+        ],
+        "no_skill": [
+          {
+            "calls": 30,
+            "input_tokens": 23503,
+            "output_tokens": 300,
+            "seconds": 16968.585
+          },
+          {
+            "calls": 21,
+            "input_tokens": 17003,
+            "output_tokens": 237,
+            "seconds": 13489.921
+          }
+        ]
+      },
+      "initial_process_seconds_summed": {
+        "checkpoint": [
+          16700.7,
+          15478.92
+        ],
+        "no_skill": [
+          17016.8,
+          13546.78
+        ]
+      },
+      "streams_per_condition": 2,
+      "watchdog_seconds": 5400
+    },
+    {
+      "calls": 55,
+      "completed": {
+        "checkpoint": [
+          {
+            "calls": 5,
+            "input_tokens": 7432,
+            "output_tokens": 35,
+            "seconds": 8937.597
+          },
+          {
+            "calls": 5,
+            "input_tokens": 7184,
+            "output_tokens": 44,
+            "seconds": 8749.017
+          },
+          {
+            "calls": 6,
+            "input_tokens": 7978,
+            "output_tokens": 51,
+            "seconds": 8637.506
+          },
+          {
+            "calls": 6,
+            "input_tokens": 8318,
+            "output_tokens": 42,
+            "seconds": 9448.531
+          }
+        ],
+        "no_skill": [
+          {
+            "calls": 11,
+            "input_tokens": 6532,
+            "output_tokens": 149,
+            "seconds": 9099.096
+          },
+          {
+            "calls": 7,
+            "input_tokens": 5797,
+            "output_tokens": 67,
+            "seconds": 8179.666
+          },
+          {
+            "calls": 7,
+            "input_tokens": 6577,
+            "output_tokens": 67,
+            "seconds": 9981.389
+          },
+          {
+            "calls": 8,
+            "input_tokens": 5858,
+            "output_tokens": 83,
+            "seconds": 8407.891
+          }
+        ]
+      },
+      "streams_per_condition": 4,
+      "watchdog_seconds": 10800
+    },
+    {
+      "calls": 6,
+      "completed": {
+        "checkpoint": [
+          {
+            "calls": 1,
+            "input_tokens": 1567,
+            "output_tokens": 7,
+            "seconds": 1358.546
+          },
+          {
+            "calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "seconds": 0.0
+          },
+          {
+            "calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "seconds": 0.0
+          },
+          {
+            "calls": 1,
+            "input_tokens": 1246,
+            "output_tokens": 16,
+            "seconds": 1175.497
+          }
+        ],
+        "no_skill": [
+          {
+            "calls": 2,
+            "input_tokens": 1627,
+            "output_tokens": 32,
+            "seconds": 1250.394
+          },
+          {
+            "calls": 1,
+            "input_tokens": 1332,
+            "output_tokens": 7,
+            "seconds": 1185.307
+          },
+          {
+            "calls": 1,
+            "input_tokens": 653,
+            "output_tokens": 7,
+            "seconds": 585.224
+          },
+          {
+            "calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "seconds": 0.0
+          }
+        ]
+      },
+      "streams_per_condition": 4,
+      "watchdog_seconds": 10800
+    },
+    {
+      "calls": 135,
+      "completed": {
+        "checkpoint": [
+          {
+            "calls": 19,
+            "input_tokens": 27004,
+            "output_tokens": 160,
+            "seconds": 11023.902
+          },
+          {
+            "calls": 23,
+            "input_tokens": 35106,
+            "output_tokens": 170,
+            "seconds": 12076.965
+          },
+          {
+            "calls": 19,
+            "input_tokens": 29564,
+            "output_tokens": 142,
+            "seconds": 11583.038
+          },
+          {
+            "calls": 20,
+            "input_tokens": 30487,
+            "output_tokens": 140,
+            "seconds": 11692.998
+          }
+        ],
+        "no_skill": [
+          {
+            "calls": 8,
+            "input_tokens": 7677,
+            "output_tokens": 83,
+            "seconds": 4361.576
+          },
+          {
+            "calls": 17,
+            "input_tokens": 14650,
+            "output_tokens": 209,
+            "seconds": 10169.22
+          },
+          {
+            "calls": 12,
+            "input_tokens": 10300,
+            "output_tokens": 129,
+            "seconds": 5839.701
+          },
+          {
+            "calls": 17,
+            "input_tokens": 15206,
+            "output_tokens": 164,
+            "seconds": 9719.919
+          }
+        ]
+      },
+      "streams_per_condition": 4,
+      "watchdog_seconds": 10800
+    }
+  ]
+}

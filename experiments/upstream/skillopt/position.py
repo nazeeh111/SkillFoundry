@@ -144,6 +144,7 @@ def analyze(closure, calls, report):
     truth = []
     strict = {arm: Counter() for arm in replay.ARMS}
     transitions = Counter()
+    validity = Counter()
     for item, (choices, gold, _) in keys.items():
         if not item.startswith("test/"):
             continue
@@ -166,6 +167,10 @@ def analyze(closure, calls, report):
         else:
             key = "changed_valid"
         transitions[key] += 1
+        if key == "became_valid" and new == truth[-1]:
+            validity["recovered"] += 1
+        if key == "became_invalid" and old == truth[-1]:
+            validity["regressed"] += 1
     if stats.paired(outcomes) != report["scores"]["test"]:
         raise ValueError("test comparison does not agree with native scorer")
     for arm, stats_map in strict.items():
@@ -180,6 +185,7 @@ def analyze(closure, calls, report):
         "key_position_counts": dict(sorted(Counter(truth).items())),
         "by_condition": {k: describe(v, truth) for k, v in answers.items()},
         "transitions": dict(sorted(transitions.items())),
+        "validity_changes": {k: validity[k] for k in ("recovered", "regressed")},
     }
 
 

@@ -1,0 +1,103 @@
+\section{Results}
+\label{sec:results}
+\subsection{Fewer changes and fewer completions}
+With the compact planner, the learned schedule solved 65 of 110 dated jobs
+against 72 under random diagnostics. The paired difference was $-6.36$
+percentage points (95\% interval $[-12.28,0.00]$). On the 99 original
+failures it found 54 minimum repairs against 40, a difference of $+14.14$
+points $[2.91,26.53]$. Both retained all 11 original successes. Neither
+comparison discards the seven jobs unsolvable within the menu.
+
+The apparent reversal has a simple accounting explanation. The learned policy
+recovered 54 original failures and the random policy recovered 61.
+Their intersection contained 51 cases. On 30 they both used a minimum edit set. On
+the other 21 the learned policy used a minimum set and the random policy
+used an unnecessary extra component. Each side's exclusive successes
+were all minimum repairs, three for learned questions and ten for random
+questions. Thus the net advantage in minimum repairs is $21+3-10=14$.
+The greater accuracy of random questions came from \emph{different} jobs
+than its excess edits.
+
+\input{scoretable}
+
+The comparison depends on which questions are considered routine.
+Against fresh search, the compact learned policy gained four reports
+($+3.64$ points $[0.86,7.62]$). Against history retrieval it gained
+seven ($+6.36$ points $[-0.90,14.29]$). The vocabulary-aware rule
+solved two more reports than the learned policy. A shuffled training
+control solved 56. The fixed strategy solved 61. Choosing a strategy by
+validation therefore changed the outcome, although its advantage did not
+extend to every alternative.
+
+A fixed acquisition strategy still chooses different interventions
+across cases. To isolate the value over a literal constant action, we
+separately selected the best of 16 constant configurations on the
+validation block. Applying $GM$ everywhere solved 33 compact reports
+with four minimum repairs. A stronger control selected one diagnostic
+pair from all ten for a decoder with default hyperparameters. Asking
+about the skill and pagination on every job solved 70, with 37
+minimum repairs. Both comparisons were added after the main analysis
+and used no further test feedback for selection.
+
+With the strict Qwen planner the learned and random schedules solved
+the same 21 cases. Both found ten minimum repairs out of 107 failures,
+but the sets of minimum repairs differed. Three shared successes favored
+each policy on size. Fresh search solved 24. Only 33 reports had any
+correct configuration. A finite intervention set cannot repair an
+arbitrary planner error. Section~\ref{sec:format} examines this limitation.
+
+\paragraph{Ties in procedure search.}
+We subsequently evaluated the entire 24-procedure menu for each decoder.
+Across all four reporting conditions, 29 of the 32 bounded optimizer
+and cascade choices reached a maximum validation reward within their
+menu. On compact reports, ten conditional procedures tied for first.
+They solved 62--70 dated jobs (mean 64.2) and found 29--37 minimum
+repairs. All passed the policy-level gate. Breaking ties with
+leave-one-out training utility still gave 62 successes. The two best
+diagnostic estimator settings made identical decisions. Allowing both
+decoders in one search, with twelve schedules each, gave 62 successes
+with unchanged fallback and 55 with a symptom-specific prior.
+The upper end of a retrospective tie range is unavailable at selection
+time.
+
+\subsection{Recovery, reuse, retention and harder transfer}
+The first compact evaluation block contained 20 native failures. The
+learned policy recovered 15. It solved 19 of 24 fresh reuse jobs and
+11 of 14 later jobs without any update. It then solved 16 of 48 jobs
+on new combinations, versus 24 with random questions
+(Table~\ref{tab:temporal}). On those 48 jobs the compact planner had a
+correct configuration in every case. Forty required two changes.
+The learned policy found eight of those pairs.
+
+\input{phasetable}
+
+The 24 original decisions for every arm reproduced exactly after the
+later blocks. Because learning was disabled, this verifies persistence
+only. In a separate chronological simulation we refitted the compact
+component model on the original training data plus the 24 scored recovery
+jobs, keeping its strategy fixed. On the next twelve jobs it gained
+nothing. It lost one of ten previously correct controls among the
+following twelve. We rejected the update. It also lost two earlier
+successes on replay. A simple accumulation of feedback can alter useful
+decisions even with fixed model weights.
+
+\subsection{Independent work and corrections}
+A separate agent authored 20 jobs without seeing the policies' answers.
+They include an unfamiliar separator and a new field alias. A different
+blinded assessor reconstructed all 130 evaluation references from the
+inputs alone, covering 862 dated readings. It parsed source rows
+independently and matched every reference. Two requests to \emph{roll up}
+a quantity were ambiguous. Interpreting them as means in place of sums
+removes two successes from both compact arms and preserves their
+difference. The independent set is small and shares the task contract.
+Seven of its cases were beyond the compact menu. The learned and random
+policies each solved ten. The strict Qwen policy solved two.
+
+We count one edit to replace a wrong operation or value, plus the
+minimum number of insertions, deletions and substitutions of dated
+entries. The compact native outputs needed 647 edits on the dated jobs,
+against 96 for the learned policy and 93 for random questions. Their
+paired difference was $+2.73$ edits per 100 reports, with interval
+$[-22.43,25.00]$. The corresponding strict Qwen totals were 721, 272
+and 298. Visible corrections omit verification time and the cognitive
+cost of noticing a mistake. No participant timed these report corrections.

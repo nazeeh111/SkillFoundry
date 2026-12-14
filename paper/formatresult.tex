@@ -1,0 +1,25 @@
+
+A second exploratory run held the weights fixed and replaced the
+letter-based system prompt with six statistic names and one example
+per name. We specified this change before the new inference run and
+repeated calibration for all 19 arms. Only two of the 116 replies failed
+the new one-word parser. All 110 dated reports now had a feasible repair.
+The native agent solved 14, fresh search 72, random questions 89 and
+learned questions 91. The learned-minus-random difference was $+1.82$
+points $[-5.41,8.93]$. The exact random expectation was 91.0.
+
+This apparent improvement exposes a weakness of the validation objective.
+It chose $\alpha=1$ and $\lambda=0$ with value-based acquisition. The
+result was two edits on every dated job. Only 28 of the 77 recoveries
+were minimum repairs. The fixed strategy solved 79 with 65 minimum
+repairs. The two interfaces differ in prompt, examples and parser.
+They do not isolate an effect of output spelling alone. The additional
+116 calls used 12,968 logical input and 234 output tokens in 2,384
+seconds of summed worker time, with system-prefix reuse.
+
+For the word condition, a validation-selected constant pair with the
+default decoder solved 81. If we reuse the tuned decoder and perform
+ten additional validation trials, a constant pair of separator and
+window questions solves 99. The latter is an exploratory control with
+34 total proposals. It exceeds the matched cap, illustrating why
+post-selection work must be counted.
