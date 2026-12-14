@@ -1,0 +1,38 @@
+{
+  "files": {
+    "agent-repair-source.tar.gz": {
+      "sha256": "2f3088fc982488d0256b49caf53360c26889411bdf5d89c466bc3fcd01e4ae81",
+      "size": 32875
+    },
+    "agent-repair.pdf": {
+      "sha256": "91d6eea068728b4f986e02b71f716e6fb160c4f8c3d9b580a80cefc82a2ec7c4",
+      "size": 297872
+    },
+    "skillfoundry-0.1.0-codex.zip": {
+      "sha256": "f6b4c242f6bce4e794f1430a49f01574ad5579edd126879da1eecf199ef78c75",
+      "size": 1872
+    },
+    "skillfoundry-0.1.0-evidence.zip": {
+      "sha256": "ba47e997253208f3d5073662a02f1b0c1490e8f1b43b814783599d4ecea7d8fa",
+      "size": 428283
+    },
+    "skillfoundry-0.1.0-policies.zip": {
+      "sha256": "e5de2c83848b2bdb5a74f025a412d43ff5afed75b5d314a2e4bb1124cdfd06cb",
+      "size": 15575
+    },
+    "skillfoundry-0.1.0-py3-none-any.whl": {
+      "sha256": "05d4c4c84e97dc9fa9afe43aa199b42a783e8f292be2a9484e6947291e418c24",
+      "size": 77591
+    },
+    "skillfoundry-0.1.0.tar.gz": {
+      "sha256": "ef06c787d9fb4851612139631f11a3e277c7b719aeecc22042b5b4466d8a316b",
+      "size": 1013327
+    },
+    "skillfoundry-viewer.html": {
+      "sha256": "e54a9ff7e1e2900990488957916f4b60b9091a32e2f297a0bad12f03e15c5cbc",
+      "size": 306210
+    }
+  },
+  "revision": "431a250a0852d962624dca1ba36635c0e1d711fa",
+  "version": "0.1.0"
+}
