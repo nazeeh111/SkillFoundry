@@ -2,8 +2,8 @@
 
 This source uses the standard article class, with typeset mathematics, a
 vector interval figure and an inline bibliography. All TeX inputs sit at
-the root of the [release source archive](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/agent-repair-source.tar.gz).
-The [compiled article](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/agent-repair.pdf)
+the root of the [release source archive](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/agent-repair-source.tar.gz).
+The [compiled article](https://github.com/nazeeh111/SkillFoundry/blob/release-files/v0.1.0/agent-repair.pdf)
 contains no project branding. Authorship and submission metadata are left
 to the submitting researchers.
 

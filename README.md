@@ -6,7 +6,7 @@ SkillFoundry learns which diagnostic questions to ask, picks a small interventio
 and tests whether it transfers to new work. The base model stays fixed. You
 can inspect the full experiment, including the changes that failed.
 
-[Release 0.1.0](https://github.com/nazeeh111/SkillFoundry/releases/tag/v0.1.0) · [Read the paper](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/agent-repair.pdf) · [LaTeX source](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/agent-repair-source.tar.gz) · [Offline viewer](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-viewer.html)
+[Release 0.1.0](https://github.com/nazeeh111/SkillFoundry/releases/tag/v0.1.0) · [Read the paper](https://github.com/nazeeh111/SkillFoundry/blob/release-files/v0.1.0/agent-repair.pdf) · [LaTeX source](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/agent-repair-source.tar.gz) · [Offline viewer](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-viewer.html)
 
 [Bring your own agent](docs/panels.md) · [Python API](docs/api.md) · [Codex and GGUF](docs/executors.md) · [Reproduce the studies](docs/reproduction.md)
 
@@ -32,7 +32,7 @@ That example proves a particular repair. The complete study asks how often
 the selector makes the right choice.
 
 For a command you can use outside the checkout, download the
-[wheel](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-py3-none-any.whl)
+[wheel](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-0.1.0-py3-none-any.whl)
 and [verify it](docs/releasing.md) before installing it in a fresh environment.
 
 ```sh
@@ -70,9 +70,9 @@ The learned rule completed 65 with 54 minimum repairs.
 
 ## Inspect the evidence
 
-Download the [evidence archive](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-evidence.zip)
+Download the [evidence archive](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-0.1.0-evidence.zip)
 for the raw report ledgers and a table of scores. The
-[policy archive](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-policies.zip)
+[policy archive](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-0.1.0-policies.zip)
 contains the admitted packages and their verification instructions.
 To build the viewer directly from a checkout, run
 
@@ -146,7 +146,7 @@ parser and diagnostic alone. None of these commands deletes anything.
 ### With Codex or a local language model
 
 The [Codex skill](integrations/codex/skillfoundry)
-([download ZIP](https://github.com/nazeeh111/SkillFoundry/releases/download/v0.1.0/skillfoundry-0.1.0-codex.zip))
+([download ZIP](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-0.1.0-codex.zip))
 exchanges bound,
 typed requests. The [local worker](docs/executors.md#direct-gguf-inference)
 runs pinned Qwen weights without a provider. A [live learned-policy example](docs/executors.md#use-a-learned-policy-with-live-qwen-requests)

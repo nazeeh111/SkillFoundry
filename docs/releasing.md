@@ -7,7 +7,18 @@ the project.
 
 ## Check a downloaded wheel
 
-Download `SHA256SUMS` and the wheel from the
+The [distribution branch](https://github.com/nazeeh111/SkillFoundry/tree/release-files/v0.1.0)
+contains the ten files. The release notes link to their exact commit.
+The source tag identifies the tested checkout. To retrieve the whole
+distribution in one step, run
+
+```sh
+git clone --depth 1 --single-branch --branch release-files/v0.1.0 https://github.com/nazeeh111/SkillFoundry.git skillfoundry-downloads
+cd skillfoundry-downloads
+shasum -a 256 -c SHA256SUMS
+```
+
+Alternatively, download `SHA256SUMS` and the wheel from the
 [release](https://github.com/nazeeh111/SkillFoundry/releases/tag/v0.1.0).
 From that directory, check the file before installing it. The following
 example is for macOS. On Linux substitute `sha256sum -c` for
