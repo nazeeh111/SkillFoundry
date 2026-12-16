@@ -6,7 +6,7 @@ SkillFoundry learns which diagnostic questions to ask, picks a small interventio
 and tests whether it transfers to new work. The base model stays fixed. You
 can inspect the full experiment, including the changes that failed.
 
-[Release 0.1.0](https://github.com/nazeeh111/SkillFoundry/releases/tag/v0.1.0) · [Read the paper](https://github.com/nazeeh111/SkillFoundry/blob/release-files/v0.1.0/agent-repair.pdf) · [LaTeX source](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/agent-repair-source.tar.gz) · [Offline viewer](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-viewer.html)
+[v0.1.0 files](https://github.com/nazeeh111/SkillFoundry/tree/release-files/v0.1.0) · [Read the paper](https://github.com/nazeeh111/SkillFoundry/blob/release-files/v0.1.0/agent-repair.pdf) · [LaTeX source](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/agent-repair-source.tar.gz) · [Offline viewer](https://github.com/nazeeh111/SkillFoundry/raw/refs/heads/release-files/v0.1.0/skillfoundry-viewer.html)
 
 [Bring your own agent](docs/panels.md) · [Python API](docs/api.md) · [Codex and GGUF](docs/executors.md) · [Reproduce the studies](docs/reproduction.md)
 
