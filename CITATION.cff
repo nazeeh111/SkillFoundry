@@ -5,6 +5,9 @@ type: software
 version: 0.1.0
 authors:
   - name: SkillFoundry contributors
+  - family-names: "Abdul-Hadi"
+    given-names: "Nazeeh"
+    orcid: "https://orcid.org/0009-0002-8713-2577"
 repository-code: https://github.com/nazeeh111/SkillFoundry
 license: MIT
 keywords:
@@ -12,3 +15,10 @@ keywords:
   - active diagnosis
   - transfer learning
   - reproducibility
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25342097"
+    description: "Zenodo version DOI: Selecting Minimal Repairs for Frozen Agents"
+  - type: doi
+    value: "10.5281/zenodo.25342096"
+    description: "Zenodo concept DOI: Selecting Minimal Repairs for Frozen Agents"
